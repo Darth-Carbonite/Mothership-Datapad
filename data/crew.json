@@ -6,10 +6,23 @@
     "status": "DETAINED",
     "knowledge": "KNOWN",
     "recordId": "CRW-EAR-101",
-    "facts": { "class": "Marine", "location": "THE BLOCKADE // INTERROGATION" },
+    "facts": {
+      "class": "Marine",
+      "location": "THE BLOCKADE // INTERROGATION"
+    },
     "desc": "Crew file. Marine. Detained with the rest of the crew for questioning by {{kilroy}}.",
-    "notes": ["Trauma Response: whenever Early Panics, every Close friendly crewmember makes a Fear Save."],
-    "links": ["willhelmina", "steven", "squint", "kilroy-interrogation"]
+    "notes": [
+      "Trauma Response: whenever Early Panics, every Close friendly crewmember makes a Fear Save.",
+      "Seeking {{dr-webber|Doctor Webber}}, a shadowy figure from Early's past."
+    ],
+    "links": [
+      "willhelmina",
+      "steven",
+      "squint",
+      "kilroy-interrogation",
+      "jart",
+      "dr-webber"
+    ]
   },
   {
     "id": "willhelmina",
@@ -18,10 +31,21 @@
     "status": "DETAINED",
     "knowledge": "KNOWN",
     "recordId": "CRW-WIL-102",
-    "facts": { "class": "Android", "location": "THE BLOCKADE // INTERROGATION" },
+    "facts": {
+      "class": "Android",
+      "location": "THE BLOCKADE // INTERROGATION"
+    },
     "desc": "Crew file. Android. Detained with the rest of the crew for questioning by {{kilroy}}.",
-    "notes": ["Trauma Response: Fear Saves made by Close friendly crewmembers are at [-]."],
-    "links": ["early", "steven", "squint", "kilroy-interrogation"]
+    "notes": [
+      "Trauma Response: Fear Saves made by Close friendly crewmembers are at [-]."
+    ],
+    "links": [
+      "early",
+      "steven",
+      "squint",
+      "kilroy-interrogation",
+      "jart"
+    ]
   },
   {
     "id": "steven",
@@ -30,10 +54,23 @@
     "status": "DETAINED",
     "knowledge": "KNOWN",
     "recordId": "CRW-STE-103",
-    "facts": { "class": "Scientist", "location": "THE BLOCKADE // INTERROGATION" },
+    "facts": {
+      "class": "Scientist",
+      "location": "THE BLOCKADE // INTERROGATION"
+    },
     "desc": "Crew file. Scientist. Detained with the rest of the crew for questioning by {{kilroy}}.",
-    "notes": ["Trauma Response: whenever Steven fails a Sanity Save, all Close friendly crewmembers gain 1 Stress."],
-    "links": ["early", "willhelmina", "squint", "kilroy-interrogation"]
+    "notes": [
+      "Trauma Response: whenever Steven fails a Sanity Save, all Close friendly crewmembers gain 1 Stress.",
+      "Hacked the {{diy-retina-scanner|DIY retina scanner}} on Floor 1 of THE DEEP."
+    ],
+    "links": [
+      "early",
+      "willhelmina",
+      "squint",
+      "kilroy-interrogation",
+      "jart",
+      "diy-retina-scanner"
+    ]
   },
   {
     "id": "squint",
@@ -42,9 +79,51 @@
     "status": "DETAINED",
     "knowledge": "KNOWN",
     "recordId": "CRW-SQU-104",
-    "facts": { "class": "Teamster", "location": "THE BLOCKADE // INTERROGATION" },
+    "facts": {
+      "class": "Teamster",
+      "location": "THE BLOCKADE // INTERROGATION"
+    },
     "desc": "Crew file. Teamster. Detained with the rest of the crew for questioning by {{kilroy}}.",
-    "notes": ["Trauma Response: once per session, Squint may take Advantage on a Panic Check."],
-    "links": ["early", "willhelmina", "steven", "kilroy-interrogation"]
+    "notes": [
+      "Trauma Response: once per session, Squint may take Advantage on a Panic Check."
+    ],
+    "links": [
+      "early",
+      "willhelmina",
+      "steven",
+      "kilroy-interrogation",
+      "jart"
+    ]
+  },
+  {
+    "id": "jart",
+    "name": "J8392-RT (JART)",
+    "subtitle": "Teamster",
+    "status": "DECEASED",
+    "deceased": true,
+    "knowledge": "KNOWN",
+    "recordId": "CRW-JAR-105",
+    "facts": {
+      "class": "Teamster",
+      "designation": "J8392-RT",
+      "died": "Session 11"
+    },
+    "desc": "Crew file. Teamster. Died in session 11.",
+    "notes": [
+      "A shrine to JART stands among the shrines to dead Divers in the Garden of Utnapishtim aboard {{the-bell}}."
+    ],
+    "log": [
+      {
+        "session": 11,
+        "text": "Died."
+      }
+    ],
+    "links": [
+      "early",
+      "willhelmina",
+      "steven",
+      "squint",
+      "the-bell"
+    ]
   }
 ]

@@ -34,7 +34,7 @@
       "label": "CREW",
       "prefix": "CRW",
       "file": "data/crew.json",
-      "blurb": "Active crew files."
+      "blurb": "Crew files, active and lost."
     },
     {
       "id": "contacts",
@@ -76,7 +76,14 @@
       "label": "ARTIFACTS",
       "prefix": "ART",
       "file": "data/artifacts.json",
-      "blurb": "Recovered objects and unidentified devices."
+      "blurb": "Recovered Artifacts."
+    },
+    {
+      "id": "items",
+      "label": "ITEMS & ODDITIES",
+      "prefix": "ITM",
+      "file": "data/items.json",
+      "blurb": "Objects, fixtures and devices of note that aren't Artifacts."
     },
     {
       "id": "events",

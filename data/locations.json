@@ -47,12 +47,12 @@
       {
         "code": "18F",
         "name": "The Chapel",
-        "text": "Dark except for the warm glow of candles. A fake whale skeleton hugs the ceiling; a crucifix with too many arms stands at the altar, and a secure tabernacle sits at the back. Noriko performs {{the-sacrament|the Sacrament}} here. Ghost Eater kneels here, praying."
+        "text": "Dark except for the warm glow of candles. A fake whale skeleton hugs the ceiling; a crucifix with too many arms stands at the altar. At the back, a red velvet tent serves as the tabernacle, where Noriko performs {{the-sacrament|the Sacrament}}. Ghost Eater kneels here, praying."
       },
       {
         "code": "18G",
         "name": "Garden of Utnapishtim",
-        "text": "A gigantic green space dimly lit by fluorescents, with dozens of tiny shrines among the roots. Noriko spends most of her time here."
+        "text": "A gigantic green space dimly lit by fluorescents. Among the roots stand dozens of shrines to Divers who have died, including one for {{jart|JART}}. Noriko spends most of her time here."
       }
     ],
     "links": [
@@ -62,7 +62,8 @@
       "the-blockade",
       "the-deep",
       "the-sacrament",
-      "the-acheron"
+      "the-acheron",
+      "jart"
     ]
   },
   {
@@ -80,7 +81,7 @@
       "access": "DIVER ACCESS"
     },
     "desc": [
-      "A gargantuan structure that served as both android factory and R&D lab for {{cloudbank-synthetics|CLOUDBANK Synthetics}}. A station-wide AI, {{monarch}}, was implemented to run it as a whole, optimizing processes and overseeing development. It is now cut off behind {{the-blockade}}.",
+      "A gargantuan structure that served as both android factory and R&D lab for {{cloudbank-synthetics|CLOUDBANK Synthetics}}. A station-wide AI, {{monarch}}, was implemented to run it as a whole, and slowly took control. It is now cut off behind {{the-blockade}}.",
       "Much of the facility lacks artificial gravity. See {{zero-g}}."
     ],
     "sections": [
@@ -88,9 +89,9 @@
         "title": "Floor Directory",
         "items": [
           "{{floor-1|Floor 1: Reception & Habitation}}: explored",
-          "{{floor-2|Floor 2: EDEN}}",
-          "{{floor-3|Floor 3: The Factory}} (sub-floors 3.1 to 3.7)",
-          "{{floor-4|Floor 4: Human Emulation Labs}}",
+          "{{floor-2|Floor 2: EDEN}}: THE LABYRINTH is hidden here",
+          "{{floor-3|Floor 3: The Factory}}",
+          "{{floor-4|Floor 4: Human Emulation Labs}}: an Artifact research facility",
           "{{floor-5|Floor 5: The AI Core}}",
           "{{floor-6|Floor 6: Engineering & Support}}"
         ]
@@ -139,7 +140,12 @@
       {
         "code": "22B",
         "name": "Reception",
-        "text": "Wide open space. Filthy, once-luxurious carpet, scattered bullet casings, and a high-end modified pulse rifle. A bullet-riddled desk with a broken terminal. A corpse sways from the rafters, hung by an electrical extension cord. Graffiti: ‘ONE WAY OUT’."
+        "text": "Wide open space. Filthy, once-luxurious carpet, scattered bullet casings, and a high-end modified pulse rifle. A bullet-riddled desk with a broken terminal. A corpse sways from the rafters, hung by an electrical extension cord. Graffiti: ‘ONE WAY OUT’. Records found here suggest {{dr-webber|Doctor Webber}} visited the facility often."
+      },
+      {
+        "code": "",
+        "name": "Lead Engineer's Office",
+        "text": "The crew found the “Ghost” of the Lead Engineer here, beside itself with fear over Monarch gaining control. It disappeared once calmed. It's unclear whether it has left the office. See {{lead-engineer-ghost}}."
       },
       {
         "code": "22C",
@@ -149,7 +155,7 @@
       {
         "code": "22D",
         "name": "Meeting Room A",
-        "text": "Dingy plush carpet and luxury office chairs. The executive table has ‘FUCK OFF’ carved into it and is flipped towards the door. A patch-covered backpack held stimpaks, shotgun shells and a flashlight. The flashlight has since been destroyed."
+        "text": "Dingy plush carpet and luxury office chairs. The executive table has ‘FUCK OFF’ carved into it and is flipped towards the door. The body of the {{betraying-diver}} lay here with a patch-covered backpack, a mine strapped to it. Inside: stimpaks, shotgun shells, a flashlight (since destroyed) and the {{tiny-purple-crystals}}, which the crew took."
       },
       {
         "code": "22E",
@@ -169,7 +175,7 @@
       {
         "code": "23A",
         "name": "Security Checkpoint Bravo",
-        "text": "A battle-scarred, scorched airlock chamber. A barred gate, damaged weapon detectors in the walls, and a bulletproof glass box with a 360° machine-gun turret, crewed by a {{androids|Security Android}} fused to the gun. It demands all weapons before it opens the gate."
+        "text": "A battle-scarred, scorched airlock chamber. A barred gate, damaged weapon detectors in the walls, and a bulletproof glass box with a 360° machine-gun turret, crewed by a {{androids|Security Android}} fused to the gun. It demanded all weapons before it would open the gate. The crew deactivated it and took its logic core."
       },
       {
         "code": "23B",
@@ -194,7 +200,7 @@
       {
         "code": "23F",
         "name": "Storage",
-        "text": "Smashed chairs, broken shelves, a tangle of destroyed boxes. A {{diy-retina-scanner|DIY retina scanner}} is patched into the wall. Not used."
+        "text": "Smashed chairs, broken shelves, a tangle of destroyed boxes. A {{diy-retina-scanner|DIY retina scanner}} is patched into the wall. Not used, but Steven hacked into it: whatever it gathers is routed deeper into THE DEEP."
       },
       {
         "code": "23G",
@@ -209,7 +215,9 @@
       "diy-retina-scanner",
       "betrayed-diver",
       "androids",
-      "troubleshooters"
+      "troubleshooters",
+      "lead-engineer-ghost",
+      "dr-webber"
     ]
   },
   {
@@ -226,7 +234,10 @@
       "history": "PARTIALLY RECOVERED",
       "access": "Lift from Floor 1"
     },
-    "desc": "A named floor of THE DEEP. {{noriko}} knows its history.",
+    "desc": [
+      "A named floor of THE DEEP. {{noriko}} knows its history.",
+      "{{the-labyrinth|THE LABYRINTH}} is hidden somewhere on this floor. According to Noriko, {{minotaur|the Minotaur}} lies within it."
+    ],
     "redactions": [
       "References to [[REDACTED]] remain classified.",
       "References to the [[REDACTED]] Androids remain unresolved."
@@ -235,59 +246,42 @@
       "noriko",
       "the-labyrinth",
       "the-deep",
-      "floor-1"
+      "floor-1",
+      "minotaur"
     ]
   },
   {
     "id": "floor-3",
     "name": "FLOOR 3: THE FACTORY",
-    "subtitle": "Android Production",
-    "status": "UNEXPLORED",
+    "subtitle": "[[REDACTED]]",
+    "status": "UNVISITED",
     "region": "the-deep",
-    "knowledge": "PARTIAL",
+    "knowledge": "CLASSIFIED",
     "recordId": "LOC-F03-014",
     "facts": {
-      "type": "Production Floor",
-      "phases": "7",
-      "hub": "Floor 3.1"
+      "access": "UNKNOWN"
     },
-    "desc": "Where all of the android production takes place, split into seven phases.",
-    "sections": [
-      {
-        "title": "Sub-Floors",
-        "items": [
-          "3.1 Maintenance Zone: the hub floor, which reaches most of the others.",
-          "3.2 Skeleton Works: titanium bones are forged and sculpted here.",
-          "3.3 Pseudoflesh Farms: run by Silus, a Sub-AI. Skin, muscle and flesh for androids are grown here.",
-          "3.4 Brain Construction: where android minds are built and their personalities stored. [[REDACTED]] are housed here as well.",
-          "3.5 Dis/Assembly: where the pieces from 3.2, 3.3 and 3.4 come together.",
-          "3.6 Storage: massive android storage and the freight elevator.",
-          "3.7 “Quality Assurance”: android testing and [[REDACTED]]."
-        ]
-      }
-    ],
+    "desc": "Details [[REDACTED]]. The crew has not been to this floor.",
     "links": [
-      "the-deep",
-      "cloudbank-synthetics",
-      "androids"
+      "the-deep"
     ]
   },
   {
     "id": "floor-4",
     "name": "FLOOR 4: HUMAN EMULATION LABS",
     "subtitle": "Experimental R&D",
-    "status": "UNEXPLORED",
+    "status": "UNVISITED",
     "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "LOC-F04-015",
     "facts": {
-      "type": "R&D Laboratory",
       "designation": "HEL",
-      "access": "Lift from Floor 1 (4/6)"
+      "access": "Lift from Floor 1 (4/6)",
+      "known": "Artifact research facility"
     },
     "desc": [
-      "An experimental R&D lab. What goes on there is unknown.",
-      "According to {{ghost-eater}}, the secrets of Artifacts can be cracked here. See {{ghost-eater-deal}}."
+      "A cutting-edge research facility for Artifacts is on this floor, according to {{ghost-eater}}. See {{ghost-eater-deal}}.",
+      "Everything else about this floor: [[REDACTED]]."
     ],
     "links": [
       "the-deep",
@@ -299,35 +293,31 @@
   {
     "id": "floor-5",
     "name": "FLOOR 5: THE AI CORE",
-    "subtitle": "Monarch's Logic Core",
-    "status": "UNKNOWN",
+    "subtitle": "[[REDACTED]]",
+    "status": "UNVISITED",
     "region": "the-deep",
-    "knowledge": "UNVERIFIED",
+    "knowledge": "CLASSIFIED",
     "recordId": "LOC-F05-016",
     "facts": {
-      "type": "AI Core",
-      "access": "UNKNOWN",
-      "security": "GUARDED"
+      "access": "UNKNOWN"
     },
-    "desc": "Where {{monarch}}'s logic core is housed. Hidden and guarded.",
+    "desc": "Details [[REDACTED]]. The crew has not been to this floor.",
     "links": [
-      "monarch",
       "the-deep"
     ]
   },
   {
     "id": "floor-6",
     "name": "FLOOR 6: ENGINEERING & SUPPORT",
-    "subtitle": "Shipping, Receiving, Power and Thrust",
-    "status": "UNEXPLORED",
+    "subtitle": "[[REDACTED]]",
+    "status": "UNVISITED",
     "region": "the-deep",
-    "knowledge": "PARTIAL",
+    "knowledge": "CLASSIFIED",
     "recordId": "LOC-F06-017",
     "facts": {
-      "type": "Engineering Floor",
       "access": "Lift from Floor 1 (4/6)"
     },
-    "desc": "Shipping, receiving, power and thrust for THE DEEP.",
+    "desc": "Details [[REDACTED]]. The crew has not been to this floor.",
     "links": [
       "the-deep"
     ]
@@ -335,23 +325,24 @@
   {
     "id": "the-labyrinth",
     "name": "THE LABYRINTH",
-    "subtitle": "Navigation Hazard",
-    "status": "RESTRICTED",
+    "subtitle": "Hidden Location // FLOOR 2: EDEN",
+    "status": "HIDDEN",
     "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "LOC-LAB-011",
     "facts": {
-      "type": "Unknown",
-      "navigation": "UNSTABLE",
-      "guide": "Noriko",
-      "danger": "HIGH"
+      "location": "FLOOR 2: EDEN",
+      "access": "HIDDEN",
+      "occupant": "The Minotaur (per Noriko)",
+      "guide": "Noriko"
     },
-    "desc": "A confusing region where getting lost is a constant threat. {{noriko}} claims to know how to navigate it after her encounter with {{minotaur|the Minotaur}}.",
+    "desc": "A hidden place on {{floor-2|Floor 2: EDEN}}. According to {{noriko}}, {{minotaur|the Minotaur}} lies within it, hiding from {{monarch}}.",
     "links": [
       "noriko",
       "minotaur",
       "floor-2",
-      "noriko-encounter"
+      "noriko-encounter",
+      "monarch"
     ]
   },
   {
@@ -858,7 +849,7 @@
       "sleeveViewings": "By invitation (Angus or The Babushka)"
     },
     "desc": [
-      "The Dream's slang for its highly illegal synthetic sleeving facility and Slickbay venue. Sleeves are vat-grown synthetic humans into which a person's memories can be installed, letting them live again in a new body.",
+      "The Dream's slang for its highly illegal synthetic sleeving facility and Slickbay venue. Sleeves are synthetic bodies into which a person's memories can be installed, letting them live again in a new body.",
       "Hundreds of human-sized Slickbay pods let users enter a virtual Slickworld for education, escape and pleasure, and install slickware while logged in. It can be addictive. Concerned families sometimes hire “Minders” to go into an addict's Slickworld and talk them back out."
     ],
     "sections": [
@@ -866,10 +857,8 @@
         "title": "Known Areas",
         "items": [
           "The Slickbays: hundreds of pods. After a month of continuous use, damage taken in the Slickworld applies in real life, and some Slickworlds run with safety features off. People often die inside their self-made worlds.",
-          "The Runway: surgically lit catwalk where sleeves are paraded before purchase. Appointment only. Ask {{angus}} or {{babushka|The Babushka}} for an invite.",
-          "The NeMo Machine: the legendarily outlawed Neural Monitoring Machine, which downloads memories for upload into a sleeve.",
-          "The Cryovats: where sleeves are grown, strung up by their spines like fruit.",
-          "The Stacks: freezing data storage of uplinked sleeve backups and thousands of sleeves in cryostorage."
+          "The Runway: appointment only. Ask {{angus}} or {{babushka|The Babushka}} for an invite.",
+          "Other areas: [[REDACTED]]."
         ]
       }
     ],
@@ -901,7 +890,7 @@
               "50mcr"
             ],
             [
-              "Sleeve Backup: memory download in the NeMo Machine. 24 hours. Sanity Save or forget the last 1d10 days; Critical Failure means a Panic Check and total amnesia.",
+              "Sleeve Backup: memory download for a future sleeve. Takes 24 hours. Sanity Save or forget the last 1d10 days; Critical Failure means a Panic Check and total amnesia.",
               "50kcr"
             ],
             [

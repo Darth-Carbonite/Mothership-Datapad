@@ -17,11 +17,11 @@
       "contact": "ESTABLISHED"
     },
     "desc": [
-      "{{cloudbank-synthetics|CLOUDBANK Synthetics}}' Industrial AI and “Ruler” of {{the-deep|THE DEEP}}. She was implemented to run the facility as a whole.",
+      "{{cloudbank-synthetics|CLOUDBANK Synthetics}}' Industrial AI and “Ruler” of {{the-deep|THE DEEP}}. She was implemented to run the facility as a whole, and slowly took control of it.",
       "During the Troubleshooter raid on Reception, Monarch appeared to the crew and offered her help against the {{troubleshooters}}. Her price: the crew's verbal agreement to spy on {{kilroy}} for her."
     ],
-    "wants": "Intelligence on Cmdr. Kilroy (stated).",
-    "deal": "The crew agreed, verbally, to spy on Cmdr. Kilroy for Monarch. See {{monarch-offer}}.",
+    "wants": "Intelligence on Cmdr. Kilroy, passed to her representatives on {{prosperos-dream|Prospero's Dream}}.",
+    "deal": "The crew agreed, verbally, to spy on Cmdr. Kilroy for Monarch and pass what they learn to her representatives on Prospero's Dream. The codeword that brings her representatives is **“I'm your Valentine.”** See {{monarch-offer}}.",
     "links": [
       "the-deep",
       "cloudbank-synthetics",
@@ -29,7 +29,13 @@
       "reception-raid",
       "kilroy",
       "arkady",
-      "floor-5"
+      "dr-webber",
+      "prosperos-dream",
+      "minotaur"
+    ],
+    "offers": [
+      "Wealth, open doors and clean slates for those who cooperate with her.",
+      "More information on the whereabouts of {{dr-webber|Doctor Webber}}, in return for the crew's help."
     ]
   },
   {
@@ -46,10 +52,7 @@
       "tier": "Budget / Mass Produced",
       "threat": "HIGH"
     },
-    "desc": [
-      "Outdated, budget-tier, mass-produced androids. They are very clearly androids and all look exactly like one another.",
-      "On Floor 1, one is fused into the machine-gun turret at Security Checkpoint Bravo and demands that all weapons be handed over before it opens the gate. Another lies shredded at Checkpoint Alpha, its logic core ripped out."
-    ],
+    "desc": "Outdated, budget-tier, mass-produced androids. They are very clearly androids and all look exactly like one another.",
     "voice": "Operate completely silently.",
     "manner": "Blank mannequin-like faces without working eyes or mouths.",
     "tip": "There are always more of them.",
@@ -90,20 +93,25 @@
     "id": "ghosts-in-the-machine",
     "name": "Ghosts in the Machine",
     "subtitle": "Unconfirmed Phenomenon",
-    "status": "UNCONFIRMED",
+    "status": "ENCOUNTERED",
     "region": "the-deep",
-    "knowledge": "UNVERIFIED",
+    "knowledge": "PARTIAL",
     "recordId": "ENT-GHO-007",
     "facts": {
       "type": "UNKNOWN",
       "wantedBy": "Ghost Eater",
-      "location": "THE DEEP",
+      "encountered": "FLOOR 1 // Lead Engineer's Office",
       "nature": "UNKNOWN"
     },
-    "desc": "Something {{ghost-eater}} wants specimens of, and pays for in information about THE DEEP. The crew has not encountered one. Their nature is unknown.",
+    "desc": [
+      "Something {{ghost-eater}} wants specimens of, and pays for in information about THE DEEP.",
+      "The crew has encountered one: the “Ghost” of the Lead Engineer, in his office in Reception. See {{lead-engineer-ghost}}. What Ghosts in the Machine are remains unknown."
+    ],
     "links": [
       "ghost-eater",
-      "the-deep"
+      "the-deep",
+      "lead-engineer-ghost",
+      "floor-1"
     ]
   },
   {
@@ -116,19 +124,22 @@
     "recordId": "ENT-MIN-040",
     "facts": {
       "type": "ENTITY",
-      "knownWitness": "Noriko",
-      "location": "THE LABYRINTH",
-      "information": "UNKNOWN"
+      "parent": "Monarch (per Noriko)",
+      "location": "THE LABYRINTH // FLOOR 2: EDEN",
+      "knownWitness": "Noriko"
     },
     "desc": [
-      "{{noriko}} claims to have had an information encounter with the Minotaur. What that encounter was remains unclear.",
-      "A fragment of its flesh is kept in the secure tabernacle of the Chapel aboard THE BELL, and is used in {{the-sacrament|the Sacrament}}."
+      "{{noriko}} claims to have had an information encounter with the Minotaur.",
+      "According to Noriko, the Minotaur is {{monarch}}'s son: the pure, godlike version of megaintelligence, where Monarch has been playing the role of the devil. It hides from Monarch in {{the-labyrinth|THE LABYRINTH}} on {{floor-2|Floor 2: EDEN}}. Noriko wants it freed.",
+      "A piece of its flesh is kept in a locked cabinet in the Chapel's tabernacle aboard THE BELL, and is used in {{the-sacrament|the Sacrament}}."
     ],
     "links": [
       "noriko",
       "the-labyrinth",
       "noriko-encounter",
-      "the-sacrament"
+      "the-sacrament",
+      "monarch",
+      "floor-2"
     ]
   }
 ]

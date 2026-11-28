@@ -73,6 +73,7 @@ Text formatting inside any string:
 
 Special fields:
 - `body`: blocks (as described for Field Manual entries below) can also be used on any record, e.g. a price list on a location.
+- `deceased: true`: the record's card is crossed out in its index (for dead crew or contacts). Also set `status` to DECEASED.
 - `pinnedFlag`: a flag that never ages out (Monarch's COMPROMISED).
 - `special: "monarch"`: Monarch's flicker and AUTHORITY OVERRIDE treatment.
 - Rumors (`layout: "rumor"`) use `quote`. Field Manual entries (`layout: "reference"`) use `body` blocks: `{"h"}`, `{"p"}`, `{"list"}`, `{"table": {"head", "rows"}}`, `{"house", "title"}`.

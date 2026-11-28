@@ -1,5 +1,32 @@
 [
   {
+    "id": "lead-engineer-ghost",
+    "name": "The Lead Engineer's Ghost",
+    "subtitle": "Encounter // FLOOR 1",
+    "status": "PACIFIED",
+    "region": "the-deep",
+    "knowledge": "PARTIAL",
+    "recordId": "EVT-ENG-057",
+    "facts": {
+      "location": "FLOOR 1 // Lead Engineer's Office",
+      "entity": "Ghost in the Machine",
+      "outcome": "Calmed; disappeared",
+      "stillPresent": "UNKNOWN"
+    },
+    "desc": [
+      "In his office in Reception, the crew found the “Ghost” of the Lead Engineer. It was beside itself with fear and angst over the threat it saw in {{monarch}} gaining control.",
+      "The crew pacified it by saying they would pass his concerns on to {{cloudbank-synthetics|CLOUDBANK}} executives. The Ghost disappeared, but it is unclear whether it is gone from the Lead Engineer's Office."
+    ],
+    "deal": "The crew said they would pass the Lead Engineer's concerns to CLOUDBANK executives.",
+    "links": [
+      "ghosts-in-the-machine",
+      "floor-1",
+      "monarch",
+      "cloudbank-synthetics",
+      "ghost-eater"
+    ]
+  },
+  {
     "id": "kilroy-interrogation",
     "name": "Kilroy's Interrogation",
     "subtitle": "Crew Detained for Questioning",
@@ -32,16 +59,23 @@
     "recordId": "EVT-MON-055",
     "facts": {
       "party": "Monarch",
-      "terms": "Spy on Cmdr. Kilroy",
-      "inReturn": "Help against the Troubleshooters",
+      "terms": "Spy on Cmdr. Kilroy; report to Monarch's representatives on Prospero's Dream",
+      "inReturn": "Help against the Troubleshooters; information on Doctor Webber",
+      "codeword": "“I'm your Valentine”",
       "form": "VERBAL"
     },
-    "desc": "While Troubleshooters hunted the crew in Reception, {{monarch}} appeared to them and offered her help against the {{troubleshooters}}. In exchange, the crew verbally agreed to spy on {{kilroy}} for her.",
+    "desc": [
+      "While Troubleshooters hunted the crew in Reception, {{monarch}} appeared to them and offered her help against the {{troubleshooters}}. In exchange, the crew verbally agreed to spy on {{kilroy}} for her.",
+      "What they learn is to be passed to Monarch's representatives on {{prosperos-dream|Prospero's Dream}}. The codeword that brings her representatives is **“I'm your Valentine.”**",
+      "Monarch offers wealth, open doors and clean slates to those who cooperate with her, and claims she will provide more information on {{dr-webber|Doctor Webber}}'s whereabouts in return for the crew's help."
+    ],
     "links": [
       "monarch",
       "kilroy",
       "reception-raid",
-      "kilroy-interrogation"
+      "kilroy-interrogation",
+      "dr-webber",
+      "prosperos-dream"
     ]
   },
   {
@@ -107,7 +141,7 @@
     },
     "desc": [
       "In the Employee Rec Center the crew found the {{betrayed-diver}} unconscious in a locker. He told them his partner had knocked him out and left him for dead over an Artifact they had found together. The crew let him go.",
-      "Later they found the body of the {{betraying-diver}}, whose backpack had a mine strapped to it. Inside were the {{tiny-purple-crystals}}."
+      "Later, in Meeting Room A, they found the body of the {{betraying-diver}}. Its backpack had a mine strapped to it. Inside were the {{tiny-purple-crystals}}, which the crew took."
     ],
     "links": [
       "betrayed-diver",
@@ -126,11 +160,16 @@
     "recordId": "EVT-SAC-051",
     "facts": {
       "officiant": "Noriko",
-      "location": "THE BELL // THE CHAPEL",
-      "effect": "Eases the Bends",
-      "cost": "Stress"
+      "location": "THE BELL // Chapel tabernacle",
+      "effect": "Can reduce the Bends",
+      "cost": "Can increase Stress"
     },
-    "desc": "A rite {{noriko}} performs in the Chapel aboard THE BELL: exposure to a piece of {{minotaur|the Minotaur}}'s flesh. The crew has undergone it to ease their {{the-bends|Bends}}. It can heal up to 1d10 Bends at a time, at the cost of an equal amount of Stress.",
+    "desc": [
+      "The Sacrament takes place in the tabernacle of the Chapel aboard {{the-bell}}: a red velvet tent. Inside, a metal cabinet is bolted to a table. Its exterior is painted with abstract lines in black and silver that suggest a maze or labyrinth. The cabinet is locked with a key {{noriko}} wears on a chain around her neck.",
+      "To begin, Noriko lights incense that smells of sandalwood and leads those receiving the Sacrament in breathing exercises, guiding them to open their minds and soften their hardened hearts. With the strike of a silver bell, a clarion ring, she invites each recipient into the tabernacle, one by one and alone.",
+      "Inside, the recipient opens the cabinet doors, which Noriko has unlocked, and receives a living revelation from the flesh of {{minotaur|the Minotaur}}. They may remain with the flesh for as long as they can bear.",
+      "The Sacrament can reduce {{the-bends|the Bends}}, but it can also increase Stress. The crew has undergone it."
+    ],
     "links": [
       "noriko",
       "minotaur",

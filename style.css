@@ -239,6 +239,10 @@ main { max-width: 1280px; width: 100%; padding: 24px 45px 35px; margin: 0 auto; 
 .house b { display: block; font: 12px var(--ui); letter-spacing: 1.8px; color: var(--warn); font-weight: 400; margin-bottom: 4px; }
 .house p { margin: 0; }
 
+/* Deceased records: crossed out in the index */
+.card.deceased h3 { text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: var(--danger); color: #7d8681; }
+.card.deceased .subtitle { color: #4d5954; }
+
 /* Region filters */
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: -4px 0 16px; }
 .filter {

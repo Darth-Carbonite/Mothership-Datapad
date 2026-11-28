@@ -1,0 +1,62 @@
+[
+  {
+    "id": "verified-human-patch",
+    "name": "“VERIFIED HUMAN” Patch",
+    "subtitle": "CLOUDBANK Identification Patch",
+    "status": "CONFIRMED",
+    "region": "the-deep",
+    "knowledge": "KNOWN",
+    "recordId": "ITM-HUM-301",
+    "facts": {
+      "text": "CLOUDBANK SYNTHETIC PRODUCTION FACILITY VERIFIED HUMAN",
+      "wearer": "Arkady",
+      "origin": "UNKNOWN",
+      "significance": "UNKNOWN"
+    },
+    "desc": "A worn patch on {{arkady}}'s clothing. Its wording suggests a link between human identity and {{cloudbank-synthetics|CLOUDBANK}}'s synthetic production operations. What it implies is unknown.",
+    "links": [
+      "arkady",
+      "cloudbank-synthetics"
+    ]
+  },
+  {
+    "id": "golden-rat",
+    "name": "Golden Rat Statue",
+    "subtitle": "Kitchen Fixture // FLOOR 1",
+    "status": "IN PLACE",
+    "region": "the-deep",
+    "knowledge": "PARTIAL",
+    "recordId": "ITM-RAT-302",
+    "facts": {
+      "location": "FLOOR 1 // Kitchen",
+      "mechanism": "UNKNOWN"
+    },
+    "desc": "A small golden rat statue on the kitchen prep table. As long as it stays there, the plate beside it is regularly restocked with canned goods, cigarettes and magazines of ammunition. No one knows who or what restocks it.",
+    "links": [
+      "floor-1"
+    ]
+  },
+  {
+    "id": "diy-retina-scanner",
+    "name": "DIY Retina Scanner",
+    "subtitle": "Unidentified Device // FLOOR 1",
+    "status": "HACKED",
+    "region": "the-deep",
+    "knowledge": "PARTIAL",
+    "recordId": "ITM-RET-303",
+    "facts": {
+      "location": "FLOOR 1 // Storage",
+      "label": "“ACCESS”",
+      "dataRoutedTo": "Deeper into THE DEEP",
+      "function": "[[REDACTED]]"
+    },
+    "desc": [
+      "A crude retina scanner patched into the Storage wall with thick cabling and duct tape. A label reads “ACCESS.” The crew has not used it.",
+      "{{steven}} hacked into it and found that information gathered by the scanner is routed deeper into THE DEEP. What that information is, and why, is unknown."
+    ],
+    "links": [
+      "floor-1",
+      "steven"
+    ]
+  }
+]

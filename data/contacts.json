@@ -60,15 +60,16 @@
     },
     "desc": [
       "No one is sure where she came from, but she had an information encounter with {{minotaur|the Minotaur}}, and since then it is almost all she talks about.",
+      "She has told the crew that {{minotaur|the Minotaur}} is {{monarch}}'s son: the pure, godlike version of megaintelligence, where Monarch has been playing the role of the devil. The Minotaur hides from Monarch in {{the-labyrinth|THE LABYRINTH}} on {{floor-2|Floor 2: EDEN}}.",
       "Tends the floating LED candles that are the only light inside THE BELL. Spends most of her time in the Garden of Utnapishtim."
     ],
     "voice": "Cheery and bright.",
     "manner": "Earnestly friendly, despite an air of automatic suspicion.",
     "offers": [
-      "Performs {{the-sacrament|the Sacrament}} for crewmembers who visit her in the Chapel. The crew has undergone it."
+      "Performs {{the-sacrament|the Sacrament}} in the Chapel's tabernacle. The crew has undergone it."
     ],
     "canTalkAbout": [
-      "How to navigate {{the-labyrinth|THE LABYRINTH}} without getting lost",
+      "How to navigate {{the-labyrinth|THE LABYRINTH}}",
       "How to find the Minotaur",
       "The history of {{floor-2|FLOOR 2: EDEN}}",
       "The [[REDACTED]] and the [[REDACTED]] Androids"
@@ -79,8 +80,10 @@
       "the-sacrament",
       "the-labyrinth",
       "floor-2",
-      "noriko-encounter"
-    ]
+      "noriko-encounter",
+      "monarch"
+    ],
+    "wants": "To see the Minotaur freed."
   },
   {
     "id": "ghost-eater",
@@ -112,19 +115,19 @@
   {
     "id": "kilroy",
     "name": "Cmdr. Rachel Kilroy",
-    "subtitle": "Troubleshooter Commander // Tianming Tactical",
+    "subtitle": "Commander, Tianming Tactical // Troubleshooters",
     "status": "ACTIVE",
     "region": "the-system",
     "knowledge": "PARTIAL",
     "recordId": "CON-KIL-004",
     "facts": {
-      "role": "Commanding Officer, Troubleshooters",
-      "employer": "Tianming Tactical",
+      "role": "Commander, Tianming Tactical (this system)",
+      "commands": "Troubleshooters, the Blockade of THE DEEP",
       "posting": "THE BLOCKADE",
       "objectives": "UNKNOWN"
     },
     "desc": [
-      "Commander of the {{troubleshooters}}, the boarding force {{tianming-tactical}} deploys to enforce {{the-blockade}}.",
+      "Commands {{tianming-tactical}} in this system: its {{troubleshooters}} and {{the-blockade|the Blockade}} of THE DEEP.",
       "After the crew escaped a Troubleshooter raid on Reception, her troops collected the crew from THE BELL and brought them in for questioning. The interrogation is ongoing. See {{kilroy-interrogation}}."
     ],
     "voice": "Serious, direct, slightly urgent.",
@@ -174,11 +177,11 @@
     "knowledge": "PARTIAL",
     "recordId": "CON-BET-006",
     "facts": {
-      "found": "FLOOR 1",
+      "found": "FLOOR 1 // Meeting Room A",
       "name": "UNKNOWN",
       "causeOfDeath": "UNKNOWN"
     },
-    "desc": "The partner who knocked out the {{betrayed-diver}} and took their Artifact. The crew found the body with a backpack that had a mine strapped to it. Inside the pack: the {{tiny-purple-crystals}}.",
+    "desc": "The partner who knocked out the {{betrayed-diver}} and took their Artifact. The crew found the body in Meeting Room A with a patch-covered backpack that had a mine strapped to it. Inside were stimpaks, shotgun shells, a flashlight and the {{tiny-purple-crystals}}, which the crew took.",
     "links": [
       "betrayed-diver",
       "divers-betrayal",
@@ -416,6 +419,31 @@
     "links": [
       "stellar-burn",
       "sem"
+    ]
+  },
+  {
+    "id": "dr-webber",
+    "name": "Doctor Webber",
+    "subtitle": "Figure from Early's Past",
+    "status": "UNKNOWN",
+    "region": "the-deep",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-WEB-018",
+    "facts": {
+      "whereabouts": "UNKNOWN",
+      "soughtBy": "Early",
+      "lastTrace": "THE DEEP // Reception records"
+    },
+    "desc": [
+      "A shadowy figure from {{early}}'s past, and someone he would very much like to locate.",
+      "Her current whereabouts are unknown. Records found in Reception on {{floor-1|Floor 1}} of THE DEEP suggest she visited the facility often.",
+      "{{monarch}} claims to know more about her, and has offered that information in return for the crew's help. See {{monarch-offer}}."
+    ],
+    "links": [
+      "early",
+      "monarch",
+      "monarch-offer",
+      "floor-1"
     ]
   }
 ]
