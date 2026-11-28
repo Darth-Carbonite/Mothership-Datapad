@@ -468,7 +468,8 @@
     "facts": {
       "district": "02",
       "bartender": "Sem",
-      "security": "Gundrones and Tempest Co. Probies"
+      "security": "Gundrones and Tempest Co. Probies",
+      "housing": "Miranda Stack (78 decks)"
     },
     "desc": "Dark, smoky, full of strobing lights and flashing lasers. The Stellar Burn is the place to unwind and do much of the station's “business.”",
     "sections": [
@@ -592,6 +593,48 @@
             [
               "XP slick: recording of time with a companion",
               "40cr/hr your own, 5kcr/hr someone else's"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Miranda Stack"
+      },
+      {
+        "p": "A 78-deck housing tower in the same ring segment as The Stellar Burn. It's where the club crowd, dock crews and Tempest Probies actually sleep, sorted by money: the poorer you are, the lower you live."
+      },
+      {
+        "table": {
+          "head": [
+            "Level",
+            "Lodging",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "Lowest decks",
+              "The Beat (hostels)",
+              "1cr/night"
+            ],
+            [
+              "",
+              "Sleepland and Stop 'n' Pop (capsule hotels). Rest Saves at [-]",
+              "100cr/night"
+            ],
+            [
+              "",
+              "Elysium Dreams and Pyramid (arco-ops)",
+              "500cr/month plus 20 hours of work a week"
+            ],
+            [
+              "",
+              "House 42, in The Upper District (apartments)",
+              "1d5kcr/month to rent; 1d10 x 100kcr to buy"
+            ],
+            [
+              "Highest decks",
+              "TopRing and The Golden Triangle (penthouses). Rest Saves at [+]",
+              "10kcr/month; 1d10mcr to buy"
             ]
           ]
         }
