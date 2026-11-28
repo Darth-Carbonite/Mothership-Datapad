@@ -39,6 +39,7 @@ Where something exists but the crew doesn't know what it is, say UNKNOWN, or use
 - Ghost Eater's and Arkady's knowledge of hidden entrances, unless they shared it.
 - Artifact functions, values and drawbacks until the crew identifies them (e.g. via the Floor 4 labs).
 - What Ghosts in the Machine are made from.
+- What happens on Floor 4 (the Human Emulation Labs' android children), until the crew goes there.
 
 When A Pound of Flesh content is added, extend this list with that module's secrets first (for example: who is secretly an android, true identities, Infiltrator and infection reveals).
 

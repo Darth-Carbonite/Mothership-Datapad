@@ -23,16 +23,16 @@
     "id": "troubleshooter-troopship",
     "name": "Troubleshooter Troopship",
     "subtitle": "Tianming Tactical Deployment Craft",
-    "status": "UNKNOWN",
+    "status": "REPOSSESSED",
     "knowledge": "PARTIAL",
     "recordId": "VES-TRO-202",
     "facts": {
       "type": "Troopship",
       "operator": "Tianming Tactical",
       "name": "UNKNOWN",
-      "currentLocation": "UNKNOWN"
+      "currentLocation": "Repossessed by Tianming Tactical"
     },
-    "desc": "After the {{reception-raid}}, the crew escaped THE DEEP aboard the {{troubleshooters}}' own ship and flew it back to {{the-bell}}. Its current whereabouts are unknown.",
+    "desc": "After the {{reception-raid}}, the crew escaped THE DEEP aboard the {{troubleshooters}}' own ship and flew it back to {{the-bell}}. {{tianming-tactical}} has since repossessed it.",
     "links": [
       "troubleshooters",
       "tianming-tactical",
