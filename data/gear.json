@@ -786,6 +786,35 @@
         }
       },
       {
+        "h": "Wristcomms"
+      },
+      {
+        "table": {
+          "head": [
+            "Wristcomm",
+            "Cost",
+            "Details"
+          ],
+          "rows": [
+            [
+              "DVK ‘Micro-80X’ Printable Timepiece",
+              "25cr",
+              "Able to hack doors/airlocks only."
+            ],
+            [
+              "Macrogram ‘MX Tattler’",
+              "1.5kcr",
+              "1 Software Slot"
+            ],
+            [
+              "König-Seidel ‘Series 6’",
+              "25kcr",
+              "2 Software Slots"
+            ]
+          ]
+        }
+      },
+      {
         "h": "Hardware"
       },
       {
@@ -1181,8 +1210,8 @@
   },
   {
     "id": "ksr-93-strider",
-    "name": "‘KSR-93 Strider’",
-    "subtitle": "Custom Weapon",
+    "name": "‘KSR-93 Strider’ SMG",
+    "subtitle": "Custom Weapon // SMG",
     "status": "AVAILABLE",
     "knowledge": "KNOWN",
     "recordId": "GEA-KSR-421",
