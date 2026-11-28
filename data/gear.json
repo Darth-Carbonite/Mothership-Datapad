@@ -1,0 +1,1240 @@
+[
+  {
+    "id": "standard-weapons",
+    "name": "Standard Weapons",
+    "subtitle": "Weapons Catalog",
+    "status": "CATALOG",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-WPN-401",
+    "image": false,
+    "desc": "List prices for common weapons. Local shops set their own terms: the Lost & Found on THE BELL charges 10x, and a Prospero's Dream armory has a given weapon in stock 30% of the time. Combat rules: {{combat}}.",
+    "body": [
+      {
+        "table": {
+          "head": [
+            "Weapon",
+            "Cost",
+            "Range",
+            "Damage",
+            "Shots",
+            "Wound",
+            "Special"
+          ],
+          "rows": [
+            [
+              "Ammo",
+              "50cr",
+              "—",
+              "—",
+              "Per magazine or container",
+              "—",
+              "—"
+            ],
+            [
+              "Boarding Axe",
+              "150cr",
+              "Adjacent",
+              "2d10",
+              "—",
+              "Gore [+]",
+              "—"
+            ],
+            [
+              "Combat Shotgun",
+              "1.4kcr",
+              "Close",
+              "4d10",
+              "4",
+              "Gunshot",
+              "1d10 DMG at Long Range or greater."
+            ],
+            [
+              "Crowbar",
+              "25cr",
+              "Adjacent",
+              "1d5",
+              "—",
+              "Blunt Force [+]",
+              "Grants [+] on Strength Checks to open jammed airlocks, lift heavy objects, etc."
+            ],
+            [
+              "Flamethrower",
+              "4kcr",
+              "Close",
+              "2d10",
+              "4",
+              "Fire/Explosives [+]",
+              "Body Save [-] or be set on fire (2d10 DMG / round)."
+            ],
+            [
+              "Flare Gun",
+              "25cr",
+              "Long",
+              "1d5",
+              "2",
+              "Fire/Explosives [-]",
+              "High intensity flare visible day and night from Long Range."
+            ],
+            [
+              "Foam Gun",
+              "500cr",
+              "Close",
+              "1",
+              "3",
+              "Blunt Force",
+              "Body Save or become stuck. Strength Check [-] to escape."
+            ],
+            [
+              "Frag Grenade",
+              "400cr ea.",
+              "Close",
+              "3d10",
+              "1",
+              "Fire/Explosives",
+              "On a hit, damages all Adjacent to enemy."
+            ],
+            [
+              "General-Purpose Machine Gun",
+              "4.5kcr",
+              "Long",
+              "4d10",
+              "5",
+              "Gunshot [+]",
+              "Two-handed. Heavy. Barrel can be maneuvered to fire around corners."
+            ],
+            [
+              "Hand Welder",
+              "250cr",
+              "Adjacent",
+              "1d10",
+              "—",
+              "Bleeding",
+              "Can cut through airlock doors."
+            ],
+            [
+              "Laser Cutter",
+              "1.2kcr",
+              "Long",
+              "1d100",
+              "6",
+              "Bleeding [+] or Gore [+]",
+              "Two-handed. Heavy. 1 round recharge between shots."
+            ],
+            [
+              "Nail Gun",
+              "150cr",
+              "Close",
+              "1d5",
+              "32",
+              "Bleeding",
+              "—"
+            ],
+            [
+              "Pulse Rifle",
+              "2.4kcr",
+              "Long",
+              "3d10",
+              "5",
+              "Gunshot",
+              "—"
+            ],
+            [
+              "Revolver",
+              "750cr",
+              "Close",
+              "1d10+1",
+              "6",
+              "Gunshot",
+              "—"
+            ],
+            [
+              "Rigging Gun",
+              "350cr",
+              "Close",
+              "1d10 + 2d10 when removed",
+              "1",
+              "Bleeding [+]",
+              "100m micro-filament. Body Save or become entangled."
+            ],
+            [
+              "Scalpel",
+              "50cr",
+              "Adjacent",
+              "1d5",
+              "—",
+              "Bleeding [+]",
+              "—"
+            ],
+            [
+              "Smart Rifle",
+              "5kcr",
+              "Extreme",
+              "4d10 (AA)",
+              "3",
+              "Gunshot [+]",
+              "[-] on Combat Check when fired at Close Range."
+            ],
+            [
+              "SMG",
+              "1kcr",
+              "Long",
+              "2d10",
+              "5",
+              "Gunshot",
+              "Can be fired one-handed."
+            ],
+            [
+              "Stun Baton",
+              "150cr",
+              "Adjacent",
+              "1d5",
+              "—",
+              "Blunt Force",
+              "Body Save or stunned 1 round."
+            ],
+            [
+              "Tranq Pistol",
+              "250cr",
+              "Close",
+              "1d5",
+              "6",
+              "Blunt Force",
+              "If DMG dealt: enemy must Body Save or be unconscious 1d10 rounds."
+            ],
+            [
+              "Unarmed",
+              "Free",
+              "Adjacent",
+              "Str/10",
+              "—",
+              "Blunt Force",
+              "—"
+            ],
+            [
+              "Vibechete",
+              "1kcr",
+              "Adjacent",
+              "3d10 (AA)",
+              "—",
+              "Bleeding + Gore",
+              "When dealing a Wound, roll on BOTH the Bleeding AND Gore columns."
+            ],
+            [
+              "EMP Grenade",
+              "500cr ea.",
+              "Close",
+              "Fries all Nearby Electronics + 4d10 to Androids",
+              "1",
+              "Shock",
+              "—"
+            ],
+            [
+              "EMP Mine",
+              "1kcr ea.",
+              "Close",
+              "Fries all Nearby Electronics + 4d10 to Androids",
+              "1",
+              "Shock",
+              "—"
+            ],
+            [
+              "Plastic Explosive",
+              "1.2kcr",
+              "Close",
+              "Body Save or Wound (Explosive)",
+              "1",
+              "Explosive",
+              "Scavenging/Explosives Check to shape charge (reduce DMG to 3d10 and set ‘safe zone’)"
+            ]
+          ]
+        }
+      }
+    ],
+    "links": [
+      "brand-models",
+      "combat",
+      "armor-catalog"
+    ]
+  },
+  {
+    "id": "brand-models",
+    "name": "Brand-Name Models",
+    "subtitle": "Weapons Catalog",
+    "status": "CATALOG",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-BRD-402",
+    "image": false,
+    "desc": "Named commercial models of the standard weapons, with the same stats as their type. See {{standard-weapons}}.",
+    "body": [
+      {
+        "table": {
+          "head": [
+            "Model",
+            "Type",
+            "Cost",
+            "Range",
+            "Damage",
+            "Shots",
+            "Wound",
+            "Special"
+          ],
+          "rows": [
+            [
+              "SK 109 SEEKER",
+              "Smart Rifle",
+              "5kcr",
+              "Extreme",
+              "4d10 (AA)",
+              "3",
+              "Gunshot [+]",
+              "[-] on Combat Check when fired at Close Range"
+            ],
+            [
+              "F20 “ARBITER”",
+              "Pulse Rifle",
+              "2.4kcr",
+              "Long",
+              "3d10",
+              "5",
+              "Gunshot",
+              "—"
+            ],
+            [
+              "KANO X9",
+              "Combat Shotgun",
+              "1.4kcr",
+              "Close",
+              "4d10",
+              "4",
+              "Gunshot",
+              "1d10 DMG at Long Range or greater"
+            ],
+            [
+              "ARMA 29",
+              "Submachine Gun",
+              "1kcr",
+              "Long",
+              "2d10",
+              "5",
+              "Gunshot",
+              "Can be fired one-handed"
+            ],
+            [
+              "FN SLUG",
+              "Revolver",
+              "750cr",
+              "Close",
+              "1d10+1",
+              "6",
+              "Gunshot",
+              "—"
+            ],
+            [
+              "PEABODY",
+              "Flare Gun",
+              "25cr",
+              "Long",
+              "1d5",
+              "2",
+              "Fire/Explosives [-]",
+              "High intensity flare. Visible day and night."
+            ],
+            [
+              "D&C 7",
+              "Tranq Pistol",
+              "250cr",
+              "Close",
+              "1d5",
+              "6",
+              "Blunt Force",
+              "If DMG: Body Save or 1d10 rounds unconscious."
+            ],
+            [
+              "HAN-290",
+              "Rigging Gun",
+              "350cr",
+              "Close",
+              "1d10 + 2d10 when removed.",
+              "1",
+              "Bleeding [+]",
+              "100m micro-filament. Body Save or become entangled."
+            ],
+            [
+              "MNC Mode A",
+              "Laser Cutter",
+              "1.2kcr",
+              "Long",
+              "1d100",
+              "6",
+              "Bleeding [+] or Gore [+]",
+              "Two handed. Heavy. 1 round recharge between shots."
+            ],
+            [
+              "RAMHORN 1",
+              "Flamethrower",
+              "4kcr",
+              "Close",
+              "2d10",
+              "4",
+              "Fire/Explosives [+]",
+              "Body Save [-] or be set on fire (2d10 DMG / round)."
+            ],
+            [
+              "ROSCO SS6",
+              "Nail Gun",
+              "150cr",
+              "Close",
+              "1d5",
+              "32",
+              "Bleeding",
+              "—"
+            ],
+            [
+              "EVA MK II",
+              "Hand Welder",
+              "250cr",
+              "Adjacent",
+              "1d10",
+              "Infinite",
+              "Bleeding",
+              "Can cut through airlock doors"
+            ],
+            [
+              "HALLS B SERIES",
+              "Foam Gun",
+              "500cr",
+              "Close (1 sq m quick-hardening foam)",
+              "1",
+              "3",
+              "Blunt Force",
+              "Body Save or become stuck. Strength Check [-] to escape."
+            ]
+          ]
+        }
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "armor-catalog",
+    "name": "Armor",
+    "subtitle": "Armor Catalog",
+    "status": "CATALOG",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-ARM-403",
+    "image": false,
+    "desc": "Damage below a suit's AP is ignored; a hit equal to or above it destroys the armor and the rest goes through. See {{combat}}.",
+    "body": [
+      {
+        "table": {
+          "head": [
+            "Armor",
+            "Cost",
+            "AP",
+            "O2",
+            "Speed",
+            "Special"
+          ],
+          "rows": [
+            [
+              "Standard Crew Attire: Basic clothing.",
+              "100cr",
+              "1",
+              "None",
+              "Normal",
+              "—"
+            ],
+            [
+              "Vaccsuit: Designed for outer space operations.",
+              "10kcr",
+              "3",
+              "12 hrs",
+              "[-]",
+              "Includes short-range comms, headlamp, and radiation shielding. Decompression within 1d5 rounds if punctured."
+            ],
+            [
+              "Hazard Suit: Environmental protection while exploring unknown planets.",
+              "4kcr",
+              "5",
+              "1 hr",
+              "Normal",
+              "Includes air filter, extreme heat/cold protection, hydration reclamation (1L of water lasts 4 days), short-range comms, headlamp, and radiation shielding."
+            ],
+            [
+              "Standard Battle Dress: Lightly-plated armor worn by most marines.",
+              "2kcr",
+              "7",
+              "None",
+              "Normal",
+              "Includes short-range comms."
+            ],
+            [
+              "Advanced Battle Dress: Heavy armor for marines deployed in high combat offworld engagements.",
+              "12kcr",
+              "10",
+              "1 hr",
+              "[-]",
+              "Includes short-range comms, body cam, headlamp, HUD, exoskeletal weave (Strength Checks [+]), and radiation shielding. Damage Reduction: 3."
+            ]
+          ]
+        }
+      }
+    ],
+    "links": [
+      "combat",
+      "standard-weapons",
+      "equipment-catalog"
+    ]
+  },
+  {
+    "id": "equipment-catalog",
+    "name": "Equipment",
+    "subtitle": "Equipment Catalog",
+    "status": "CATALOG",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-EQP-404",
+    "image": false,
+    "desc": "General equipment at list price.",
+    "body": [
+      {
+        "table": {
+          "head": [
+            "Item",
+            "Cost",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Assorted Tools",
+              "20cr",
+              "Wrenches, spanners, screwdrivers, etc. Can be used as weapons in a pinch (1d5 DMG)."
+            ],
+            [
+              "Automed (x5)",
+              "1.5kcr",
+              "Nanotech pills that assist your body in repairing Damage by granting Advantage to Body Saves meant to repel disease and poison, as well as attempts to heal from rest."
+            ],
+            [
+              "Battery (High Power)",
+              "500cr",
+              "Heavy duty battery used for powering laser cutters, salvage drones, and other items. Can be recharged in 1 hour if connected to power or in 6 hours with solar power. Add waterproofing (+500cr)."
+            ],
+            [
+              "Binoculars",
+              "150cr",
+              "20x magnification. Add night vision (+300cr) or thermal vision (+1kcr)."
+            ],
+            [
+              "Bioscanner",
+              "3kcr",
+              "Long Range. Allows the user to scan for signs of life. Can tell the location of signs of life, but not what that life is. Blocked by some materials at the Warden’s discretion."
+            ],
+            [
+              "Body Cam",
+              "50cr",
+              "A camera worn on your clothing that can stream video back to a control center so your other crewmembers can see what you’re seeing. Add night vision (+300cr) or thermal vision (+1kcr)."
+            ],
+            [
+              "Chemlight (x5)",
+              "5cr",
+              "Small disposable glowsticks capable of dim illumination in a 1m radius."
+            ],
+            [
+              "Crowbar",
+              "25cr",
+              "Grants Advantage on Strength Checks to open jammed airlocks, lift heavy objects, etc."
+            ],
+            [
+              "Cybernetic Diagnostic Scanner",
+              "2kcr",
+              "Allows the user to scan androids and other cybernetic organisms in order to diagnose any physical or mental issues they may be having. Often distrusted by androids."
+            ],
+            [
+              "Electronic Tool Set",
+              "100cr",
+              "A full set of tools for doing detailed repair or construction work on electronics."
+            ],
+            [
+              "Emergency Beacon",
+              "2kcr",
+              "A small device that sends up a flare and then emits a loud beep every few seconds. Additionally, sends out a call on all radio channels to ships or vehicles in the area, but can be blocked by a radio jammer."
+            ],
+            [
+              "Exoloader",
+              "100kcr",
+              "Open-air mechanical exoskeleton used for heavy lifting (up to 5000kg). Loader claws deal 1 Wound. User can only wear Standard Crew Attire or Standard Battle Dress while operating. Battery operated (48 hours of use)."
+            ],
+            [
+              "Explosives & Detonator",
+              "500cr",
+              "Explosive charge powerful enough to blow open an airlock. All organisms in Close Range must make a Body Save or take a Wound (Explosive). Detonator works at Long Range, but can be blocked by a radio jammer."
+            ],
+            [
+              "First Aid Kit",
+              "75cr",
+              "An assortment of dressings and treatments to help stop bleeding, bandage cuts, and treat other minor injuries."
+            ],
+            [
+              "Flashlight",
+              "30cr",
+              "Handheld or shoulder mounted. Illuminates 10m ahead of the user."
+            ],
+            [
+              "Foldable Stretcher",
+              "150cr",
+              "Portable stretcher that can fit within a rucksack. Allows the user to safely strap down the patient and carry them to a location where their wounds can be better treated. Unfolds to roughly 2m."
+            ],
+            [
+              "Geiger Counter",
+              "20cr",
+              "Detects radiation and displays radiation levels."
+            ],
+            [
+              "Heads-Up Display (HUD)",
+              "100cr",
+              "Often worn by marines, the HUD allows the wearer to see through the body cams of others in their unit, and connect to any smart-link upgraded weapon."
+            ],
+            [
+              "Infrared Goggles",
+              "1.5kcr",
+              "Allows the wearer to see heat signatures, sometimes up to several hours old. Add night vision (+300cr)."
+            ],
+            [
+              "Jetpack",
+              "75kcr",
+              "Allows wearer to fly up to 100m high and up to a speed of 100km/hr for 2 hours on a tank of fuel. Deals 1d100[+] DMG if destroyed. Fuel can be refilled for 200cr."
+            ],
+            [
+              "Lockpick Set",
+              "40cr",
+              "A highly advanced set of tools meant for hacking basic airlock and electronic door systems."
+            ],
+            [
+              "Long-range Comms",
+              "1kcr",
+              "Rucksack-sized communication device for use in surface-to-ship communication."
+            ],
+            [
+              "Mag-boots",
+              "350cr",
+              "Grants a magnetic grip to the wearer, allowing them to easily walk on the exterior of a ship (in space, while docked, or free-floating), metal-based asteroids, or any other magnetic surface."
+            ],
+            [
+              "Medscanner",
+              "8kcr",
+              "Allows the user to scan a living or dead body to analyze it for disease or abnormalities, without having to do a biopsy or autopsy. Results may not be instantaneous and may require a lab for complete analysis."
+            ],
+            [
+              "MoHab Unit",
+              "1kcr",
+              "Tent, canteen, stove, rucksack, compass, and sleeping bag."
+            ],
+            [
+              "MRE (x7)",
+              "70cr",
+              "“Meal, Ready-to-Eat.” Self-contained, individual field rations in lightweight packaging. Each has sufficient sustenance for a single person for one day (does not include water)."
+            ],
+            [
+              "Mylar Blanket",
+              "10cr",
+              "Lightweight blanket made of heat-reflective material. Often used for thermal regulation of patients suffering from extreme cold or other trauma."
+            ],
+            [
+              "Oxygen Tank",
+              "50cr",
+              "When attached to a vaccsuit provides up to 12 hours of oxygen under normal circumstances, 4 hours under stressful circumstances. Explosive."
+            ],
+            [
+              "Paracord (50m)",
+              "10cr",
+              "General purpose lightweight nylon rope."
+            ],
+            [
+              "Patch Kit (x3)",
+              "200cr",
+              "Repairs punctured and torn vaccsuits, restoring their space readiness. Patched vaccsuits have an AP of 1."
+            ],
+            [
+              "Personal Locator",
+              "200cr",
+              "Allows crewmembers at a control center (or on the bridge of a ship) to track the location of the wearer."
+            ],
+            [
+              "Pet (Organic)",
+              "200kcr",
+              "Small to medium-sized organic pet animal. Larger or rare pets cost 2d10x base pet cost."
+            ],
+            [
+              "Pet (Synthetic)",
+              "15kcr",
+              "Small to medium-sized synthetic pet animal. Larger or rare pets cost 2d10x base pet cost."
+            ],
+            [
+              "Portable Computer Terminal",
+              "1.5kcr",
+              "Flat computer monitor, keyboard and interface which allows the user to hack into pre-existing computers and networks, as well as perform standard computer tasks."
+            ],
+            [
+              "Radiation Pills (x5)",
+              "200cr",
+              "Take 1d5 DMG and reduce your Radiation Level by 1 for 2d10 minutes."
+            ],
+            [
+              "Radio Jammer",
+              "4kcr",
+              "Rucksack-sized device which, when activated, renders all radio signals within 100km incomprehensible."
+            ],
+            [
+              "Rebreather",
+              "500cr",
+              "When worn, filters toxic air and/or allows for underwater breathing for up to 20 minutes at a time without resurfacing. Can be connected to an oxygen tank."
+            ],
+            [
+              "Rucksack",
+              "50cr",
+              "Large, durable, waterproof backpack."
+            ],
+            [
+              "Salvage Drone",
+              "10kcr",
+              "Battery operated remote controlled drone. Requires two hands to operate receiver. Can fly up to 450m high, to a distance of 3km from operator. Can run for 2 hours. Can record and transmit footage to receiver. If purchased separately, can be equipped with up to two of the following: binoculars, radio jammer, Geiger counter, laser cutter, medscanner, personal locator, infrared goggles, emergency beacon, cybernetic diagnostic scanner, bioscanner. Can carry up to 20-30kg."
+            ],
+            [
+              "Sample Collection Kit",
+              "50cr",
+              "Used to research xenoflora and xenofauna in the field. Can take vital signs, DNA samples, and collect other data on foreign material. Results may not be instantaneous and may require a lab for complete analysis."
+            ],
+            [
+              "Short-range Comms",
+              "100cr",
+              "Allows communication from ship-to-ship within a reasonable distance, as well as surface-to-surface within a dozen kilometers. Blocked by radio jammer."
+            ],
+            [
+              "Smart-link Add-On",
+              "10kcr",
+              "Grants remote viewing, recording, and operation of a ranged weapon as well as +5 DMG to the weapon."
+            ],
+            [
+              "Stimpak",
+              "1kcr ea.",
+              "Cures cryosickness, reduces Stress by 1, restores 1d10 Health, and grants [+] to all rolls for 1d10 min. Roll 1d10. If you roll under the amount of doses you’ve taken in the past 24 hours, make a Death Save."
+            ],
+            [
+              "Water Filtration Device",
+              "50cr",
+              "Can pump 4 liters of filtered water per hour from even the most brackish swamps."
+            ]
+          ]
+        }
+      }
+    ],
+    "links": [
+      "armor-catalog",
+      "hacking-gear"
+    ]
+  },
+  {
+    "id": "hacking-gear",
+    "name": "Hacking Gear",
+    "subtitle": "Decks, Hardware and Software",
+    "status": "CATALOG",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-HCK-405",
+    "image": false,
+    "desc": "Hacking rules and house rules: {{hacking}}. Single-use software is installed into a deck's or wristcomm's Software Slots.",
+    "body": [
+      {
+        "h": "Decks"
+      },
+      {
+        "table": {
+          "head": [
+            "Deck",
+            "Cost",
+            "Details"
+          ],
+          "rows": [
+            [
+              "KOMPAN-88 Lomo PX ‘Burndeck’",
+              "450cr",
+              "1 Software Slot. All Hack Failure Responses +1"
+            ],
+            [
+              "Fedorova-Turner ‘Onika’ Workstation",
+              "1.5kcr",
+              "2 Software Slots"
+            ],
+            [
+              "Bao-Neumann Orion ZX “Superdeck”",
+              "3.5kcr",
+              "5 Software Slots"
+            ],
+            [
+              "Sato Bliss",
+              "20kcr",
+              "3 Software Slots. Treats Hardened Nodes as Secure"
+            ],
+            [
+              "Sinclair 2",
+              "75kcr",
+              "3 Software Slots. Treats Hacking as a Master Skill"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Wristcomms"
+      },
+      {
+        "table": {
+          "head": [
+            "Wristcomm",
+            "Cost",
+            "Details"
+          ],
+          "rows": [
+            [
+              "DVK ‘Micro-80X’ Printable Timepiece",
+              "25cr",
+              "Able to hack doors/airlocks only."
+            ],
+            [
+              "Macrogram ‘MX Tattler’",
+              "1.5kcr",
+              "1 Software Slot"
+            ],
+            [
+              "König-Seidel ‘Series 6’",
+              "25kcr",
+              "2 Software Slots"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Hardware"
+      },
+      {
+        "table": {
+          "head": [
+            "Gear",
+            "Cost",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Brickboy",
+              "300cr",
+              "Portable dongle which fries hardware on triggering event (e.g., door is opened, PDA receives a message, user logs into terminal)."
+            ],
+            [
+              "Faraday Bag",
+              "75cr",
+              "Small bag that blocks contents from all signals."
+            ],
+            [
+              "Node Detector",
+              "750cr",
+              "Detects all Nodes within a 50m radius. Scout upgrade (+500cr): also detects each node's Security and Response."
+            ],
+            [
+              "Snatcher",
+              "150cr",
+              "Copies an entire databank while deleting the original. Takes 1d10 rounds."
+            ],
+            [
+              "Swiper System",
+              "200cr",
+              "Printer that duplicates any swiped keycard. Blank keycards: 50cr per 10-pack. Credstick upgrade (+2kcr): steal credits. Remote upgrade (+4kcr): works up to 20m away."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Single-Use Software"
+      },
+      {
+        "table": {
+          "head": [
+            "Software",
+            "Cost",
+            "Description"
+          ],
+          "rows": [
+            [
+              "CoyBoy",
+              "2kcr",
+              "Reduces Response of node by 1d5."
+            ],
+            [
+              "Icebreaker",
+              "500cr",
+              "Converts Secure Node into Unsecure Node."
+            ],
+            [
+              "Icebreaker IB++ upgrade",
+              "+2kcr",
+              "Converts Hardened Node into Unsecure Node."
+            ],
+            [
+              "Keylogger",
+              "1kcr",
+              "Records all keystrokes, inputs, or button presses on a node. Installation: 1d5 rounds."
+            ],
+            [
+              "Maze",
+              "500cr",
+              "Ignores one NetSec Response roll."
+            ],
+            [
+              "Ripper2",
+              "1kcr",
+              "Brute force password cracker. Takes 3d10 rounds."
+            ],
+            [
+              "Xmap",
+              "2kcr",
+              "Map of every node on the network."
+            ]
+          ]
+        }
+      }
+    ],
+    "links": [
+      "hacking",
+      "equipment-catalog"
+    ]
+  },
+  {
+    "id": "nervehook",
+    "name": "‘Nervehook’ Stun Gun",
+    "subtitle": "Custom Weapon // Stun Gun",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-NER-411",
+    "facts": {
+      "cost": "350cr",
+      "range": "Close",
+      "damage": "—",
+      "shots": "2",
+      "wound": "Blunt Force",
+      "attachmentPoints": "Optics"
+    },
+    "desc": [
+      "Originally designed for zero-G boarding parties and containment teams, the Nervehook delivers a high-frequency neural disruptor pulse that locks up the target's motor functions.",
+      "Victims don't scream, they drop, twitch, and drool as their nervous system reboots. It's not lethal, usually.",
+      "When used against unknown life forms, however, results tend to vary. Some seize, some spasm, some just get angrier."
+    ],
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "If hit, Body Save or unconscious for 1d5 rounds.",
+          "4d10 DMG on a critical success."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "boltmaw",
+    "name": "‘Boltmaw’ Handgun",
+    "subtitle": "Custom Weapon // Handgun",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-BOL-412",
+    "facts": {
+      "cost": "1.2kcr",
+      "range": "Close",
+      "damage": "1d10+1",
+      "shots": "6",
+      "wound": "Gunshot",
+      "attachmentPoints": "Optics"
+    },
+    "desc": "Originally designed for riot suppression on mining colonies, the Boltmaw is a brutal hybrid sidearm that combines the precision of a semi-automatic handgun with the gut punch of a built-in micro shotgun. It fires a burst of four standard rounds with reliable accuracy, then, when things get personal, unleashes a single devastating slug from its under-barrel chamber. Compact, ugly, and loud as hell, the Boltmaw earned its name from the way it chews through anything stupid enough to stand too close.",
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "Fixed under-barrel mini shotgun: 1 shot, 3d10 DMG, Adjacent Range only."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "daggerline-x9",
+    "name": "‘Daggerline X9’ Handgun",
+    "subtitle": "Custom Weapon // Handgun",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-DAG-413",
+    "facts": {
+      "cost": "2kcr",
+      "range": "Close",
+      "damage": "1d10+1",
+      "shots": "6",
+      "wound": "Gunshot",
+      "attachmentPoints": "Optics, Stock"
+    },
+    "desc": "Precision-engineered for operatives who need versatility without sacrificing stopping power, the Daggerline X9 is a sleek, semi-automatic handgun built with modularity in mind. Outfitted with rails for both optics and a stabilizing stock, it thrives in both tight corridors and long hallways. Compact enough for a sidearm, steady enough for mid-range engagements, this sidekick punches above its weight.",
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "Can reroll damage dice once per engagement."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "radiant-9c",
+    "name": "‘Radiant 9C’ Handgun",
+    "subtitle": "Custom Weapon // Handgun",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-RAD-414",
+    "facts": {
+      "cost": "1kcr",
+      "range": "Close",
+      "damage": "1d10+2",
+      "shots": "4",
+      "wound": "Gunshot",
+      "attachmentPoints": "Muzzle"
+    },
+    "desc": "Originally issued to deep space engineering crews and breach teams, the Radiant 9C is built for clarity in the darkest corners of abandoned stations and derelict ships. Its integrated flashlight cuts through smoke, coolant fog, and pitch-black voids with clinical precision. With a rail-ready muzzle for tactical upgrades, it's the sidearm of choice when you need to see what's about to kill you before it gets the chance.",
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "Fixed under-barrel flashlight."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "shattercall",
+    "name": "‘Shattercall’ Handgun",
+    "subtitle": "Custom Weapon // Handgun",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-SHA-415",
+    "facts": {
+      "cost": "1.7kcr",
+      "range": "Close",
+      "damage": "1d10+1",
+      "shots": "5",
+      "wound": "Gunshot",
+      "attachmentPoints": "Optics, Muzzle"
+    },
+    "desc": "Originally designed for forced-entry teams and zero-G boarding units, the Shattercall fires standard semi-auto rounds but hides a nasty trick: a gas tank under the barrel can charge a single shot with concussive force, launching enemies off their feet or through a wall. It's not elegant, but when things go loud, this is the gun you want making the first noise.",
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "Under-barrel gas tank can charge a single shot with concussive force, pushing the target 1d10 meters (unless the target makes a Body Save [-]). Once per rest."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "sunless-king",
+    "name": "‘Sunless King’ Revolver",
+    "subtitle": "Custom Weapon // Revolver",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-SUN-416",
+    "facts": {
+      "cost": "2.1kcr",
+      "range": "Close",
+      "damage": "2d10",
+      "shots": "4",
+      "wound": "Gunshot [+]"
+    },
+    "desc": "The Sunless King is a heavy-frame revolver built for maximum stopping power. Its reinforced chamber handles high-caliber loads with precision and brutal force. Known for its reliability and sheer impact, it's often issued to security forces in low-sec zones where one shot needs to end a fight.",
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "Reloading takes a full turn (no movement).",
+          "Fanning: spend 2 shots to attack two different targets, 1d10+3 DMG each."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "harc-72",
+    "name": "‘HARC-72’ “Helios Arc” Laser Gun",
+    "subtitle": "Custom Weapon // Laser Sidearm",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-HAR-417",
+    "facts": {
+      "cost": "4kcr",
+      "range": "Close",
+      "damage": "1d100",
+      "shots": "4",
+      "wound": "Bleeding or Gore"
+    },
+    "desc": "The HARC-72 “Helios Arc” is a compact laser sidearm that fires searing bursts hot enough to rupture hull plating or turn flesh into gore. Slow to recharge and useless against armor, but devastatingly overpowered in close quarters, like holding a sliver of the sun in your hand.",
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "Requires 2 rounds to recharge between shots.",
+          "Not rated for anti-armor, but high energy output may cause hull breaches."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "ex-lzr-91",
+    "name": "‘EX-LZR 91’ Prototype Laser",
+    "subtitle": "Custom Weapon // Prototype Laser",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-EXL-418",
+    "facts": {
+      "cost": "7kcr",
+      "range": "Long",
+      "damage": "1d100+10",
+      "shots": "2",
+      "wound": "Bleeding [+] or Gore [+]"
+    },
+    "desc": "Originally scrapped for safety violations, the EX-LZR 91 was never meant to leave the lab. Its unstable plasma-channeling core delivers devastating pulses of coherent energy, when it works. Every shot is a gamble; overheat the capacitors, and you're holding a small star trying to escape its casing. Handle with extreme caution. Or don't.",
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "Requires 1 round to recharge between shots.",
+          "Not rated for anti-armor, but high energy output may cause hull breaches.",
+          "500cr per magazine.",
+          "Prototype design, prone to damage at the Warden's discretion.",
+          "On a critical failure, it explodes in the hand of the wielder: 1d100 DMG."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "vx-9-quillstorm",
+    "name": "‘VX-9 Quillstorm’ SMG",
+    "subtitle": "Custom Weapon // SMG",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-QUI-419",
+    "facts": {
+      "cost": "2.3kcr",
+      "range": "Close",
+      "damage": "2d10",
+      "shots": "6",
+      "wound": "Gunshot",
+      "attachmentPoints": "Optics"
+    },
+    "desc": "Designed for zero-G security sweeps and crowd suppression, the VX-9 Quillstorm earned its name from the stinging burst of high-velocity flechettes it spits out in controlled microbursts. Compact enough to fire one-handed, yet stable enough to lay down withering Close Range fire, it's the preferred weapon of station enforcers who like to end breaches before they begin.",
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "Can be fired one-handed.",
+          "At Adjacent Range, spend 3 shots to gain Advantage [+]."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "mir-2-barrage",
+    "name": "‘MIR-2 Barrage’ SMG",
+    "subtitle": "Custom Weapon // SMG",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-MIR-420",
+    "facts": {
+      "cost": "2.5kcr",
+      "range": "Long",
+      "damage": "2d10+1",
+      "shots": "5",
+      "wound": "Gunshot",
+      "attachmentPoints": "Optics, Stock"
+    },
+    "desc": "Designed for zero-visibility breaches and corridor lockdowns, the MIR-2 Barrage floods the area with suppressive bursts that keep enemy heads down and nerves frayed. It doesn't aim to kill, it aims to dominate space with noise, flash, and the constant threat of lead. When this thing sings, you either hug the floor or regret it.",
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "Can be fired one-handed.",
+          "At Long Range, you can spend 3 shots to attack a target. The attack deals normal damage, and whether it hits or misses, the target suffers Disadvantage [-] for 1 round."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  },
+  {
+    "id": "ksr-93-strider",
+    "name": "‘KSR-93 Strider’ SMG",
+    "subtitle": "Custom Weapon // SMG",
+    "status": "AVAILABLE",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-KSR-421",
+    "facts": {
+      "cost": "2kcr",
+      "range": "Long",
+      "damage": "2d10",
+      "shots": "5",
+      "wound": "Gunshot",
+      "attachmentPoints": "Optics, Muzzle, Stock"
+    },
+    "desc": "Reliable, adaptable, and compact, the Strider is a favorite among security contractors and deep space patrol units. With full support for optics, muzzle, and stock attachments, it's built to fit any mission profile. Whether clearing tight corridors or laying down fire in open habitats, the KSR-93 moves with you and gets the job done.",
+    "sections": [
+      {
+        "title": "Special",
+        "items": [
+          "Can be fired one-handed."
+        ]
+      }
+    ],
+    "links": [
+      "standard-weapons",
+      "combat"
+    ]
+  }
+]

@@ -217,7 +217,7 @@ function category(cat, region) {
 }
 
 function imageBlock(x) {
-  if (CATS[x.cat].images === false) return "";
+  if (CATS[x.cat].images === false || x.image === false) return "";
   const sources = x.image ? [x.image] : IMAGE_EXTENSIONS.map(ext => `images/${x.cat}/${x.id}.${ext}`);
   const first = sources.shift();
   return `<div class="image-frame">
