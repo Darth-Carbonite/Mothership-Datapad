@@ -106,16 +106,17 @@
     "facts": {
       "class": "Teamster",
       "designation": "J8392-RT",
-      "died": "Session 11"
+      "died": "Session 11",
+      "causeOfDeath": "Troubleshooter fire and friendly fire"
     },
-    "desc": "Crew file. Teamster. Died in session 11.",
+    "desc": "Crew file. Teamster. Died in session 11 during the {{reception-raid|Troubleshooter raid on Reception}}, from a combination of damage from the {{troubleshooters}} and accidental friendly fire from {{early}}.",
     "notes": [
       "A shrine to JART stands among the shrines to dead Divers in the Garden of Utnapishtim aboard {{the-bell}}."
     ],
     "log": [
       {
         "session": 11,
-        "text": "Died."
+        "text": "Killed during the Troubleshooter raid on Reception."
       }
     ],
     "links": [
@@ -123,7 +124,9 @@
       "willhelmina",
       "steven",
       "squint",
-      "the-bell"
+      "the-bell",
+      "reception-raid",
+      "troubleshooters"
     ]
   }
 ]

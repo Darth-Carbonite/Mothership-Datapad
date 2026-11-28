@@ -90,11 +90,13 @@
       "location": "FLOOR 1 // Reception",
       "hostiles": "Troubleshooters",
       "intervention": "Monarch",
-      "escape": "Stolen Troubleshooter troopship"
+      "escape": "Stolen Troubleshooter troopship",
+      "casualties": "JART (crew)"
     },
     "desc": [
       "A {{troubleshooters|Troubleshooter}} squad hunted the crew down in Reception. {{monarch}} appeared and offered her help in exchange for the crew's agreement to spy on Cmdr. Kilroy. See {{monarch-offer}}.",
-      "The crew fought the Troubleshooters, barely survived, and escaped THE DEEP aboard a {{troubleshooter-troopship|Troubleshooter troopship}}, back to {{the-bell}}."
+      "The crew fought the Troubleshooters, barely survived, and escaped THE DEEP aboard a {{troubleshooter-troopship|Troubleshooter troopship}}, back to {{the-bell}}.",
+      "{{jart|JART}} died in the fighting, from a combination of Troubleshooter fire and accidental friendly fire from {{early}}."
     ],
     "links": [
       "troubleshooters",
@@ -103,7 +105,15 @@
       "floor-1",
       "the-bell",
       "kilroy-interrogation",
-      "troubleshooter-troopship"
+      "troubleshooter-troopship",
+      "jart",
+      "early"
+    ],
+    "log": [
+      {
+        "session": 11,
+        "text": "JART killed."
+      }
     ]
   },
   {
