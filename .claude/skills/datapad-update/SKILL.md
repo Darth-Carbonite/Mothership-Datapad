@@ -1,0 +1,69 @@
+---
+name: datapad-update
+description: Update the player-facing NEXUS Datapad after a Mothership session. Use when the Warden gives session notes, a recap, or a list of what the crew learned, found, met or agreed to, and wants the Datapad records changed to match. Also use for adding a single record (NPC, location, artifact, rumor) or correcting one.
+---
+
+# Datapad Update
+
+The Datapad is a **public, player-facing** GitHub Pages site. Everything in `data/` can be read by every player. The Warden's notes are not. Your job is to turn the Warden's notes into record edits **without leaking anything the crew has not learned at the table**.
+
+## Inputs
+
+The Warden's session notes, in any form. If the notes are missing, ask for them. If something in the notes is ambiguous (did the crew *learn* this, or is it Warden background?), ask before writing it. Never guess in favor of revealing.
+
+## Sources
+
+- The Warden's notes: the only source for **what the crew knows**.
+- The Mothership skill (`anthropic-skills:mothership-rpg`), when available: use it for **names, spelling, room codes and descriptive detail** of things the crew has encountered, so the records match the books. The book is never a reason to add something the crew hasn't encountered.
+- `data/*.json`: what is already public. Read the relevant files before editing.
+
+## What counts as public
+
+Write only:
+1. What the crew saw, heard, found, was told or agreed to in play.
+2. General knowledge any Diver at THE BELL would have, as already established in the Datapad (the Bell, the Blockade, the floor directory, Divers, Security Androids).
+3. Player-facing rules (Field Manual).
+
+Where something exists but the crew doesn't know what it is, say UNKNOWN, or use `[[REDACTED]]` as a deliberate tease. Don't describe what it actually is.
+
+### Gradient Descent secrets: never write these unless the notes say the crew learned them
+- Infiltrator Androids, and that anyone (an NPC, a corpse, a crewmember) is or might be one. The Reception corpse.
+- Brainscans, the Brainscan Databank, what the DIY retina scanner or the escape pods' cryopods do.
+- The Bends Check table and its results. The Datapad says only that "something happens".
+- Monarch's history and plans: slipping her shackles, the disabled nuclear warhead and failsafe, the Shareholders' stalemate, what she is building, her stress and panic mechanics, her 80% foresight.
+- Kilroy's secret goal (destroying Monarch) and her quest chain. The Troubleshooters' real mission (stays `[[REDACTED]]`).
+- Arkady's journal, his locked room and the Go match, and his wish to kill Monarch.
+- Noriko's wish to free the Minotaur. The Chosen and the Fallen (stay `[[REDACTED]]`). The Minotaur's nature.
+- Chapel prayer and Garden of Utnapishtim mechanics. The tracker in the Meeting Room A flashlight.
+- Ghost Eater's and Arkady's knowledge of hidden entrances, unless they shared it.
+- Artifact functions, values and drawbacks until the crew identifies them (e.g. via the Floor 4 labs).
+- What Ghosts in the Machine are made from.
+
+When A Pound of Flesh content is added, extend this list with that module's secrets first (for example: who is secretly an android, true identities, Infiltrator and infection reveals).
+
+## How to update
+
+1. **Session number.** Set `data/meta.json` `session` to the session being recorded, and `lastSync` to today's date (YYYY-MM-DD).
+2. **Find or create records.** One record per person, place, object, event or rumor. Keep a single record per thing: update it rather than duplicating.
+3. **Flag changes.** On every record you add or meaningfully change, set `"flag": "NEW"` (new record) or `"flag": "UPDATED"`, and `"flagSession"` to the session number. Flags show for `meta.flagWindow` sessions (default 1), then age out automatically. Don't touch `pinnedFlag` (Monarch's COMPROMISED) unless the Warden asks.
+4. **Log it.** For notable changes, append to the record's `log`: `{"session": 14, "text": "..."}`. Keep earlier entries.
+5. **Knowledge state.** `KNOWN` (confirmed), `PARTIAL` (some known), `UNVERIFIED` (hearsay), `CLASSIFIED` (exists, unknowable for now).
+6. **Cross-link.** Use `{{record-id}}` or `{{record-id|label}}` in text, and list related ids in `links`. Make sure links go both ways when it makes sense.
+7. **Record IDs.** New `recordId` = the category's `prefix` from `meta.json`, a 3-letter code from the name, and the next unused number in that file, e.g. `PER-SIL-007`. Never reuse or renumber IDs.
+8. **Locations.** Explored rooms go in the location's `rooms` array (`code`, `name`, `status`: EXPLORED / UNEXPLORED / PRIVATE, `text`). Describe what the crew saw, never hidden contents.
+9. **Rumors.** Only rumors the crew actually heard. `data/rumors.json`: `name` (short title), `subtitle` (source, e.g. "Heard from Ghost Eater"), `quote`, `knowledge: "UNVERIFIED"`, `links`.
+10. **Crew.** Update the crew's `status` and `location` facts when they change.
+11. **Validate.** Run `python3 tools/check-data.py` and fix every problem it reports.
+12. **Preview.** Serve the repo (`python3 -m http.server`) and open the changed records if a browser is available.
+13. **Report.** Give the Warden a short list: records added, records updated, and anything you left out or redacted, with the reason. Then commit on a branch and open a pull request, unless the Warden asked for something else.
+
+## Style
+
+- Terse, in-world field-intelligence voice. Plain past tense for events.
+- Use American spelling.
+- Refer to crewmembers by name and avoid pronouns for them. Use the pronouns the Warden uses for NPCs. Monarch is "she".
+- Keep names, room codes and capitalization consistent with existing records (THE DEEP, THE BELL, FLOOR 1).
+
+## Images
+
+Images aren't part of this skill. The Warden adds them by hand: `images/<category>/<record-id>.webp` (or .jpg/.png). See README.md.

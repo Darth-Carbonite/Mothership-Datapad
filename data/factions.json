@@ -1,0 +1,49 @@
+[
+  {
+    "id": "cloudbank-synthetics",
+    "name": "CLOUDBANK Synthetics",
+    "subtitle": "Synthetic Production Corporation",
+    "status": "ACTIVE",
+    "knowledge": "PARTIAL",
+    "recordId": "FAC-CLO-030",
+    "facts": { "type": "Synthetic Production Corporation", "facility": "THE DEEP", "operationalStatus": "UNKNOWN" },
+    "desc": [
+      "The corporation that built {{the-deep|THE DEEP}}, formerly the CLOUDBANK Synthetics Production Facility: an android factory and R&D lab. {{monarch}} is its Industrial AI and the “Ruler” of THE DEEP.",
+      "A vinyl banner in the Floor 1 cafeteria still reads: “OVER 50 BILLION SYNTHETICS SOLD!! YOU MADE IT HAPPEN!”"
+    ],
+    "links": ["monarch", "androids", "the-deep", "verified-human-patch"]
+  },
+  {
+    "id": "the-blockade",
+    "name": "The Blockade",
+    "subtitle": "Contracted Interdiction Fleet",
+    "status": "ACTIVE",
+    "knowledge": "PARTIAL",
+    "recordId": "FAC-BLO-031",
+    "facts": { "type": "Interdiction Cordon", "patrol": "Outer rings of the system", "command": "Cmdr. Rachel Kilroy (Troubleshooters)", "reputation": "CORRUPT" },
+    "desc": [
+      "A ragtag fleet of contracted vessels patrols the outer rings of the system with one aim: stop movement to and from THE DEEP by any means necessary. Approaching ships are hailed and told to turn around. Runners are chased and fired upon.",
+      "Working the Blockade is a shit detail sold to the lowest bidder, and the cordon is riddled with loopholes and corruption. It largely ignores {{the-bell}}."
+    ],
+    "tip": "Word at THE BELL: getting in can be bought. Getting out costs an Artifact, or several million credits.",
+    "links": ["troubleshooters", "kilroy", "the-bell", "the-deep"]
+  },
+  {
+    "id": "troubleshooters",
+    "name": "Troubleshooters",
+    "subtitle": "Private Boarding Army of the Blockade",
+    "status": "HOSTILE",
+    "knowledge": "PARTIAL",
+    "recordId": "FAC-TRO-032",
+    "facts": { "type": "Private Army", "commander": "Cmdr. Rachel Kilroy", "squad": "10-person fireteams", "mission": "[[REDACTED]]" },
+    "desc": [
+      "The Marines to the Blockade's Navy: a small private army sent to board THE DEEP itself. During raids they fire on all targets, human or otherwise, with no questions asked. As far as they are concerned, any human inside THE DEEP is in breach of the Blockade.",
+      "They wear all-black exosuits. Their voices are amplified and distorted, and their visors shine red in the dark.",
+      "A squad hunted the crew down in Reception. The crew barely survived and escaped back to {{the-bell}} aboard one of the Troubleshooters' own ships. A day later, more Troubleshooters came to the Bell to bring the crew to {{kilroy}}."
+    ],
+    "sections": [
+      { "title": "Observed Loadout", "items": ["Smart rifles", "Combat shotguns", "Pulse rifles", "SMGs and revolvers", "Troubleshooter shuttles"] }
+    ],
+    "links": ["kilroy", "the-blockade", "reception-raid", "kilroy-interrogation", "floor-1"]
+  }
+]

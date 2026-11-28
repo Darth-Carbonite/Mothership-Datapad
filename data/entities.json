@@ -1,0 +1,62 @@
+[
+  {
+    "id": "monarch",
+    "name": "Monarch",
+    "subtitle": "Industrial AI // Ruler of THE DEEP",
+    "status": "ACTIVE",
+    "knowledge": "PARTIAL",
+    "pinnedFlag": "COMPROMISED",
+    "recordId": "SYS-MON-000",
+    "special": "monarch",
+    "facts": { "type": "Industrial AI", "creator": "CLOUDBANK Synthetics", "domain": "THE DEEP", "designation": "RULER", "contact": "ESTABLISHED" },
+    "desc": [
+      "{{cloudbank-synthetics|CLOUDBANK Synthetics}}' Industrial AI and “Ruler” of {{the-deep|THE DEEP}}. She was implemented to run the facility as a whole.",
+      "During the Troubleshooter raid on Reception, Monarch appeared to the crew and offered her help against the {{troubleshooters}}. Her price: the crew's verbal agreement to spy on {{kilroy}} for her."
+    ],
+    "wants": "Intelligence on Cmdr. Kilroy (stated).",
+    "deal": "The crew agreed, verbally, to spy on Cmdr. Kilroy for Monarch. See {{monarch-offer}}.",
+    "links": ["the-deep", "cloudbank-synthetics", "monarch-offer", "reception-raid", "kilroy", "arkady", "floor-5"]
+  },
+  {
+    "id": "androids",
+    "name": "Security Androids",
+    "subtitle": "Budget-Tier Mass Production Units",
+    "status": "ACTIVE",
+    "knowledge": "KNOWN",
+    "recordId": "ENT-AND-004",
+    "facts": { "type": "Security Android", "manufacturer": "CLOUDBANK Synthetics", "tier": "Budget / Mass Produced", "threat": "HIGH" },
+    "desc": [
+      "Outdated, budget-tier, mass-produced androids. They are very clearly androids and all look exactly like one another.",
+      "On Floor 1, one is fused into the machine-gun turret at Security Checkpoint Bravo and demands that all weapons be handed over before it opens the gate. Another lies shredded at Checkpoint Alpha, its logic core ripped out."
+    ],
+    "voice": "Operate completely silently.",
+    "manner": "Blank mannequin-like faces without working eyes or mouths.",
+    "tip": "There are always more of them.",
+    "links": ["cloudbank-synthetics", "floor-1", "monarch"]
+  },
+  {
+    "id": "divers",
+    "name": "Divers",
+    "subtitle": "Voluntary Explorers of THE DEEP",
+    "status": "COMMON",
+    "knowledge": "KNOWN",
+    "recordId": "ENT-DIV-005",
+    "facts": { "type": "Human", "occupation": "Explorer", "domain": "THE DEEP", "waystation": "THE BELL" },
+    "desc": "Normal people who choose to enter THE DEEP. Most pass through {{the-bell}} on the way in. On Floor 1, Divers have turned the Cubicle Camp into a makeshift base.",
+    "manner": "Exploratory, thrill-seeking, truth-searching.",
+    "wants": "Fame, fortune, intelligence.",
+    "tip": "Divers do not tend to grow old.",
+    "links": ["the-deep", "the-bell", "arkady", "ghost-eater", "betrayed-diver", "betraying-diver"]
+  },
+  {
+    "id": "ghosts-in-the-machine",
+    "name": "Ghosts in the Machine",
+    "subtitle": "Unconfirmed Phenomenon",
+    "status": "UNCONFIRMED",
+    "knowledge": "UNVERIFIED",
+    "recordId": "ENT-GHO-007",
+    "facts": { "type": "UNKNOWN", "wantedBy": "Ghost Eater", "location": "THE DEEP", "nature": "UNKNOWN" },
+    "desc": "Something {{ghost-eater}} wants specimens of, and pays for in information about THE DEEP. The crew has not encountered one. Their nature is unknown.",
+    "links": ["ghost-eater", "the-deep"]
+  }
+]

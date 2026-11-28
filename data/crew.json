@@ -1,0 +1,50 @@
+[
+  {
+    "id": "early",
+    "name": "Early",
+    "subtitle": "Marine",
+    "status": "DETAINED",
+    "knowledge": "KNOWN",
+    "recordId": "CRW-EAR-101",
+    "facts": { "class": "Marine", "location": "THE BLOCKADE // INTERROGATION" },
+    "desc": "Crew file. Marine. Detained with the rest of the crew for questioning by {{kilroy}}.",
+    "notes": ["Trauma Response: whenever Early Panics, every Close friendly crewmember makes a Fear Save."],
+    "links": ["willhelmina", "steven", "squint", "kilroy-interrogation"]
+  },
+  {
+    "id": "willhelmina",
+    "name": "Willhelmina",
+    "subtitle": "Android",
+    "status": "DETAINED",
+    "knowledge": "KNOWN",
+    "recordId": "CRW-WIL-102",
+    "facts": { "class": "Android", "location": "THE BLOCKADE // INTERROGATION" },
+    "desc": "Crew file. Android. Detained with the rest of the crew for questioning by {{kilroy}}.",
+    "notes": ["Trauma Response: Fear Saves made by Close friendly crewmembers are at [-]."],
+    "links": ["early", "steven", "squint", "kilroy-interrogation"]
+  },
+  {
+    "id": "steven",
+    "name": "Steven",
+    "subtitle": "Scientist",
+    "status": "DETAINED",
+    "knowledge": "KNOWN",
+    "recordId": "CRW-STE-103",
+    "facts": { "class": "Scientist", "location": "THE BLOCKADE // INTERROGATION" },
+    "desc": "Crew file. Scientist. Detained with the rest of the crew for questioning by {{kilroy}}.",
+    "notes": ["Trauma Response: whenever Steven fails a Sanity Save, all Close friendly crewmembers gain 1 Stress."],
+    "links": ["early", "willhelmina", "squint", "kilroy-interrogation"]
+  },
+  {
+    "id": "squint",
+    "name": "Squint",
+    "subtitle": "Teamster",
+    "status": "DETAINED",
+    "knowledge": "KNOWN",
+    "recordId": "CRW-SQU-104",
+    "facts": { "class": "Teamster", "location": "THE BLOCKADE // INTERROGATION" },
+    "desc": "Crew file. Teamster. Detained with the rest of the crew for questioning by {{kilroy}}.",
+    "notes": ["Trauma Response: once per session, Squint may take Advantage on a Panic Check."],
+    "links": ["early", "willhelmina", "steven", "kilroy-interrogation"]
+  }
+]

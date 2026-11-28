@@ -1,0 +1,185 @@
+[
+  {
+    "id": "checks-and-saves",
+    "name": "Checks & Saves",
+    "subtitle": "Rolling Under on d100",
+    "recordId": "REF-CHK-090",
+    "desc": "Source: Player's Survival Guide pp.17-19.",
+    "body": [
+      { "h": "The Roll" },
+      { "list": [
+        "**Stat Check**: roll d100 under the relevant Stat (Strength, Speed, Intellect, Combat) when you act and failure would cost a lot.",
+        "**Save**: roll d100 under the relevant Save (Sanity, Fear, Body) to resist danger or trauma.",
+        "Any failed Check or Save: gain 1 Stress.",
+        "**90-99 always fails.**",
+        "Skills add +10 (Trained), +15 (Expert) or +20 (Master) before you roll."
+      ] },
+      { "h": "Criticals" },
+      { "list": [
+        "Any doubles (00, 11, 22 ... 99) is a Critical.",
+        "Critical Success: something very good happens.",
+        "Critical Failure: something bad happens, and you must make a {{stress-and-panic|Panic Check}}."
+      ] },
+      { "h": "Advantage and Disadvantage" },
+      { "p": "**[+]** roll twice and keep the best. **[-]** roll twice and keep the worst. Works on any roll, including Damage and Panic. [+] and [-] cancel out." }
+    ]
+  },
+  {
+    "id": "stress-and-panic",
+    "name": "Stress & Panic",
+    "subtitle": "Stress, Rest and the Panic Table",
+    "recordId": "REF-STR-091",
+    "desc": "Source: Player's Survival Guide pp.20-21.",
+    "body": [
+      { "h": "Stress" },
+      { "list": [
+        "Gain 1 Stress per failed Check or Save. Some places and entities inflict Stress too.",
+        "Maximum Stress is 20. Stress above 20 reduces the most relevant Stat or Save instead.",
+        "**Rest Save**: in a relatively safe place, roll your worst Save. On a success, reduce Stress by the ones digit rolled. On a failure, gain 1 Stress. Leisure (drinking, prayer, and so on) gives [+]."
+      ] },
+      { "h": "Panic Check" },
+      { "p": "Roll d20. Roll **greater than** your current Stress to keep it together. Roll equal to or under it and you Panic: look up the number rolled below. You always make one on a Critical Failure. The Warden may call for one when a crewmember dies, when facing something horrifying, or when all hope is lost." },
+      { "table": { "head": ["d20", "Result"], "rows": [
+        ["1", "ADRENALINE RUSH. [+] on all rolls for 2d10 min. Reduce Stress by 1d5."],
+        ["2", "NERVOUS. Gain 1 Stress."],
+        ["3", "JUMPY. Gain 1 Stress. All Close crewmembers gain 2 Stress."],
+        ["4", "OVERWHELMED. [-] on all rolls for 1d10 min. Minimum Stress +1."],
+        ["5", "COWARD. Condition: Fear Save to engage in violence, otherwise flee."],
+        ["6", "FRIGHTENED. Condition: when encountering what frightened you, Fear Save [-] or gain 1d5 Stress."],
+        ["7", "NIGHTMARES. Condition: [-] on Rest Saves."],
+        ["8", "LOSS OF CONFIDENCE. Condition: choose one Skill and lose its bonus."],
+        ["9", "DEFLATED. Condition: whenever a Close crewmember fails a Save, gain 1 Stress."],
+        ["10", "DOOMED. Condition: all Critical Successes become Critical Failures."],
+        ["11", "SUSPICIOUS. For a week, whenever someone joins the crew, Fear Save or gain 1 Stress."],
+        ["12", "HAUNTED. Condition: something visits you at night, in dreams, at the corner of your eye... and soon makes demands."],
+        ["13", "DEATH WISH. For 24 hrs, on meeting a stranger or known enemy, Sanity Save or attack them immediately."],
+        ["14", "PROPHETIC VISION. Intense hallucination of an impending terror. Minimum Stress +2."],
+        ["15", "CATATONIC. Unresponsive for 2d10 min. Reduce Stress by 1d10."],
+        ["16", "RAGE. [+] on all Damage rolls for 1d10 hrs. All crewmembers gain 1 Stress."],
+        ["17", "SPIRALING. Condition: Panic Checks at [-]."],
+        ["18", "COMPOUNDING PROBLEMS. Roll twice on this table. Minimum Stress +1."],
+        ["19", "HEART ATTACK / SHORT CIRCUIT (androids). Max Wounds -1. [-] on all rolls for 1d10 hrs. Minimum Stress +1."],
+        ["20", "RETIRE. Roll up a new character."]
+      ] } },
+      { "p": "Conditions last until treated." }
+    ]
+  },
+  {
+    "id": "combat",
+    "name": "Combat",
+    "subtitle": "Rounds, Range, Damage and Armor",
+    "recordId": "REF-CBT-092",
+    "desc": "Source: Player's Survival Guide pp.26-28.",
+    "body": [
+      { "h": "Rounds" },
+      { "list": [
+        "A round is about 10 seconds. Everyone declares, everyone commits, and the Warden resolves all actions at once.",
+        "Each round: move within Close Range and do one thing (attack, reload, bandage, open an airlock, use a terminal...). If you only run, you can move within Long Range.",
+        "Surprise: Fear Save. Those who fail can't react until next round."
+      ] },
+      { "table": { "head": ["Range", "Distance"], "rows": [
+        ["Adjacent", "Under 1m. It can touch you."],
+        ["Close", "About 5-10m. It can get to you."],
+        ["Long", "About 20-100m. You can shoot it."],
+        ["Extreme", "Over 100m. You can hear them scream."]
+      ] } },
+      { "h": "Attacks and Armor" },
+      { "list": [
+        "Attack: Combat Check. On a success, roll Damage and subtract it from the target's Health. On a failure, the situation gets worse and you gain 1 Stress.",
+        "**Armor (AP)**: ignore any hit whose Damage is less than AP. A hit equal to or above AP destroys the armor, and the remaining Damage goes through.",
+        "**Anti-Armor (AA)** weapons ignore and destroy armor.",
+        "**Damage Reduction (DR)** is always subtracted first.",
+        "Cover works like armor: Insignificant AP 5, Light AP 10, Heavy AP 20 and DR 5."
+      ] }
+    ]
+  },
+  {
+    "id": "wounds-and-death",
+    "name": "Wounds, Death & Healing",
+    "subtitle": "When Health Runs Out",
+    "recordId": "REF-WND-093",
+    "desc": "Source: Player's Survival Guide pp.28-29, 32, 34.",
+    "body": [
+      { "h": "Wounds" },
+      { "list": [
+        "At 0 Health, gain a Wound and roll d10 on the Wounds Table for the damage type. Then reset Health to max, minus any leftover Damage.",
+        "Reaching your Max Wounds triggers a Death Save.",
+        "**Bleeding**: 1 Damage per round per point, cumulative. Ignores armor and DR. Lasts until stopped."
+      ] },
+      { "table": { "head": ["d10", "Severity"], "rows": [
+        ["0", "Flesh Wound"],
+        ["1-4", "Minor Injury"],
+        ["5-6", "Major Injury"],
+        ["7-8", "Lethal Injury: Death Save in 1d10 rounds unless treated"],
+        ["9", "Fatal Injury: Death Save"]
+      ] } },
+      { "h": "Death Save" },
+      { "p": "The Warden rolls it hidden. Someone has to spend a turn checking vitals to find out the result." },
+      { "h": "Healing" },
+      { "list": [
+        "Short-term: once per day, after 6+ hours of rest, make a Body Save. On a success, Health resets to max. Wounds remain.",
+        "Wounds, Conditions and lost Stats need medical treatment (medpods, surgery, therapy)."
+      ] }
+    ]
+  },
+  {
+    "id": "the-bends",
+    "name": "The Bends",
+    "subtitle": "Prolonged Exposure to THE DEEP",
+    "recordId": "REF-BND-094",
+    "desc": "A condition that comes from prolonged exposure to THE DEEP and its denizens. It causes humans to believe they are androids with implanted memories. {{arkady}} is slowly losing himself to it.",
+    "body": [
+      { "h": "Your Bends Score" },
+      { "list": [
+        "Gained the first time you enter THE DEEP. It starts at 5, or 0 if you still have your original Trinket from character creation.",
+        "+1d10 every time you enter THE DEEP, and for every 24 hours you stay inside.",
+        "-1d5 for every week spent away from THE DEEP.",
+        "It can never drop below 5, unless you have never lost your original Trinket. **Don't lose it.**"
+      ] },
+      { "h": "Bends Checks" },
+      { "p": "The Warden may call for a Bends Check. Roll d100. If you roll **under** your Bends score, something happens." },
+      { "h": "Relief" },
+      { "p": "{{the-sacrament|The Sacrament}}, performed by {{noriko}} in the Chapel aboard THE BELL, can heal up to 1d10 Bends at a time, at the cost of an equal amount of Stress." }
+    ]
+  },
+  {
+    "id": "zero-g",
+    "name": "Zero-G",
+    "subtitle": "Moving Without Gravity",
+    "recordId": "REF-ZRG-095",
+    "desc": "Much of THE DEEP lacks artificial gravity, and THE BELL has none at all.",
+    "body": [
+      { "list": [
+        "Rolls are only needed when the stakes are high.",
+        "Anyone with the Zero-G Skill moves freely. Anyone without it has [-].",
+        "Momentum doesn't go anywhere. It has to be cancelled.",
+        "Up and down are relative: think “towards the floor” and “towards the ceiling.”",
+        "In a pinch, pressurized gas can be used to speed up or slow down."
+      ] }
+    ]
+  },
+  {
+    "id": "hacking",
+    "name": "Hacking",
+    "subtitle": "Doors, Terminals and Networks",
+    "recordId": "REF-HCK-096",
+    "desc": "Source: Player's Survival Guide and the Hacker's Handbook. Hacking is an Expert Skill (+15); it requires Computers.",
+    "body": [
+      { "h": "Simple Hacks" },
+      { "p": "A single door, airlock or terminal is one Intellect (Hacking) Check. Success opens it." },
+      { "h": "Networks" },
+      { "p": "Bigger targets are Networks of connected Nodes (access points, data storage, routers, firewalls, infrastructure controls, uplinks, terminals). The Warden tells you each node's Security level." },
+      { "table": { "head": ["Security", "To get in"], "rows": [
+        ["Unsecured", "Free. No check."],
+        ["Secured", "Hacking Check."],
+        ["Hardened", "Hacking Check at [-]."],
+        ["Encrypted", "Can't be hacked. You need the Private Encryption Key (PEK) of a user with access."]
+      ] } },
+      { "p": "A failed Hacking Check makes the network respond. Responses range from warnings and lockouts to blackouts and armed response teams." },
+      { "h": "User Accounts" },
+      { "p": "Stolen or extorted credentials (password, ID badge, PEK) skip the Hacking Check but are limited to that account's permissions: Guest, Employee, Admin or Super User. Crewmembers without Hacking can still help this way." },
+      { "house": "A deck's or wristcomm's Software Slots are how many single-use programs (CoyBoy, Icebreaker, Keylogger, Maze, Ripper2, Xmap) you can have installed on it at once.", "title": "HOUSE RULE // SOFTWARE SLOTS" },
+      { "house": "Hacking a node, using a piece of software, or bypassing security takes 1 round (about 10 seconds). Items with a listed duration (Snatcher 1d10 rounds, Keylogger 1d5 rounds, Ripper2 3d10 rounds) use that instead.", "title": "HOUSE RULE // TIME PER ACTION" }
+    ]
+  }
+]

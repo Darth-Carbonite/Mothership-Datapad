@@ -1,0 +1,85 @@
+[
+  {
+    "id": "kilroy-interrogation",
+    "name": "Kilroy's Interrogation",
+    "subtitle": "Crew Detained for Questioning",
+    "status": "ONGOING",
+    "knowledge": "PARTIAL",
+    "recordId": "EVT-KIL-056",
+    "facts": { "interrogator": "Cmdr. Rachel Kilroy", "subjects": "The crew", "outcome": "PENDING", "agreements": "NONE" },
+    "desc": "After the crew rested a day aboard THE BELL following the {{reception-raid}}, more {{troubleshooters}} arrived to bring them to {{kilroy}} for interrogation. The interrogation is ongoing. No deal has been struck.",
+    "links": ["kilroy", "troubleshooters", "reception-raid", "the-bell", "monarch-offer"]
+  },
+  {
+    "id": "monarch-offer",
+    "name": "Monarch's Offer",
+    "subtitle": "Verbal Agreement",
+    "status": "AGREED",
+    "knowledge": "KNOWN",
+    "recordId": "EVT-MON-055",
+    "facts": { "party": "Monarch", "terms": "Spy on Cmdr. Kilroy", "inReturn": "Help against the Troubleshooters", "form": "VERBAL" },
+    "desc": "While Troubleshooters hunted the crew in Reception, {{monarch}} appeared to them and offered her help against the {{troubleshooters}}. In exchange, the crew verbally agreed to spy on {{kilroy}} for her.",
+    "links": ["monarch", "kilroy", "reception-raid", "kilroy-interrogation"]
+  },
+  {
+    "id": "reception-raid",
+    "name": "Troubleshooter Raid: Reception",
+    "subtitle": "Hostile Engagement",
+    "status": "SURVIVED",
+    "knowledge": "KNOWN",
+    "recordId": "EVT-REC-054",
+    "facts": { "location": "FLOOR 1 // Reception", "hostiles": "Troubleshooters", "intervention": "Monarch", "escape": "Stolen Troubleshooter ship" },
+    "desc": [
+      "A {{troubleshooters|Troubleshooter}} squad hunted the crew down in Reception. {{monarch}} appeared and offered her help in exchange for the crew's agreement to spy on Cmdr. Kilroy. See {{monarch-offer}}.",
+      "The crew fought the Troubleshooters, barely survived, and escaped THE DEEP aboard the Troubleshooters' own ship, back to {{the-bell}}."
+    ],
+    "links": ["troubleshooters", "monarch", "monarch-offer", "floor-1", "the-bell", "kilroy-interrogation"]
+  },
+  {
+    "id": "ghost-eater-deal",
+    "name": "Ghost Eater's Bargain",
+    "subtitle": "Standing Arrangement",
+    "status": "ACTIVE",
+    "knowledge": "KNOWN",
+    "recordId": "EVT-GHO-053",
+    "facts": { "party": "Ghost Eater", "terms": "15% of Artifact profits", "inReturn": "Cracking Artifact secrets on Floor 4" },
+    "desc": "{{ghost-eater}} agreed to teach the crew how to crack the secrets of their Artifacts on {{floor-4|Floor 4}}, in exchange for 15% of any profits from those Artifacts.",
+    "links": ["ghost-eater", "floor-4", "tiny-purple-crystals"]
+  },
+  {
+    "id": "divers-betrayal",
+    "name": "The Divers' Betrayal",
+    "subtitle": "Recovered Account",
+    "status": "RESOLVED",
+    "knowledge": "PARTIAL",
+    "recordId": "EVT-BET-052",
+    "facts": { "location": "FLOOR 1", "artifact": "Tiny Purple Crystals", "survivor": "Released" },
+    "desc": [
+      "In the Employee Rec Center the crew found the {{betrayed-diver}} unconscious in a locker. He told them his partner had knocked him out and left him for dead over an Artifact they had found together. The crew let him go.",
+      "Later they found the body of the {{betraying-diver}}, whose backpack had a mine strapped to it. Inside were the {{tiny-purple-crystals}}."
+    ],
+    "links": ["betrayed-diver", "betraying-diver", "tiny-purple-crystals", "floor-1"]
+  },
+  {
+    "id": "the-sacrament",
+    "name": "The Sacrament",
+    "subtitle": "Rite of the Chapel",
+    "status": "PERFORMED",
+    "knowledge": "KNOWN",
+    "recordId": "EVT-SAC-051",
+    "facts": { "officiant": "Noriko", "location": "THE BELL // THE CHAPEL", "effect": "Eases the Bends", "cost": "Stress" },
+    "desc": "A rite {{noriko}} performs in the Chapel aboard THE BELL: exposure to a piece of {{minotaur|the Minotaur}}'s flesh. The crew has undergone it to ease their {{the-bends|Bends}}. It can heal up to 1d10 Bends at a time, at the cost of an equal amount of Stress.",
+    "links": ["noriko", "minotaur", "the-bell", "the-bends"]
+  },
+  {
+    "id": "noriko-encounter",
+    "name": "Noriko's Information Encounter",
+    "subtitle": "Unresolved Event",
+    "status": "UNRESOLVED",
+    "knowledge": "PARTIAL",
+    "recordId": "EVT-NOR-050",
+    "facts": { "witness": "Noriko", "entity": "The Minotaur", "location": "THE LABYRINTH", "result": "UNKNOWN" },
+    "desc": "An encounter between {{noriko}} and {{minotaur|the Minotaur}}. Since then, Noriko has talked about little else.",
+    "links": ["noriko", "minotaur", "the-labyrinth"]
+  }
+]
