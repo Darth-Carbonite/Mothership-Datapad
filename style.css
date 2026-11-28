@@ -66,6 +66,12 @@ header {
 .brand { font-size: 22px; color: #d1d7d2; letter-spacing: 3px; }
 .brand-sub, .status { color: var(--muted); font-size: 13px; letter-spacing: 1.5px; }
 .status b { color: var(--accent); font-weight: 400; }
+.header-right { display: flex; align-items: center; gap: 20px; min-width: 0; }
+.xlink {
+  flex: none; padding: 6px 12px; border: 1px solid #3a4a3a; color: var(--accent);
+  font-size: 13px; letter-spacing: 2px; background: #0d1210; transition: background .15s, border-color .15s, color .15s;
+}
+.xlink:hover, .xlink:focus-visible { background: #141c17; border-color: var(--accent); color: #d1d7d2; outline: none; }
 
 .layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); min-height: calc(100vh - 94px); }
 .layout > * { min-width: 0; }
