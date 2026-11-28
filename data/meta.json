@@ -109,6 +109,13 @@
       "blurb": "Recovered texts, recordings and data fragments."
     },
     {
+      "id": "gear",
+      "label": "WEAPONS & EQUIPMENT",
+      "prefix": "GEA",
+      "file": "data/gear.json",
+      "blurb": "Catalogs of weapons, armor, equipment and hacking gear at list price, plus custom weapons."
+    },
+    {
       "id": "rules",
       "label": "FIELD MANUAL",
       "prefix": "REF",

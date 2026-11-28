@@ -209,6 +209,10 @@
           "Cover works like armor: Insignificant AP 5, Light AP 10, Heavy AP 20 and DR 5."
         ]
       }
+    ],
+    "links": [
+      "standard-weapons",
+      "armor-catalog"
     ]
   },
   {
@@ -376,6 +380,9 @@
         "house": "Hacking a node, using a piece of software, or bypassing security takes 1 round (about 10 seconds). Items with a listed duration (Snatcher 1d10 rounds, Keylogger 1d5 rounds, Ripper2 3d10 rounds) use that instead.",
         "title": "HOUSE RULE // TIME PER ACTION"
       }
+    ],
+    "links": [
+      "hacking-gear"
     ]
   },
   {
