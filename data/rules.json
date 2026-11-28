@@ -280,30 +280,19 @@
     "name": "The Bends",
     "subtitle": "Prolonged Exposure to THE DEEP",
     "recordId": "REF-BND-094",
-    "desc": "A condition that comes from prolonged exposure to THE DEEP and its denizens. It causes humans to believe they are androids with implanted memories. {{arkady}} is slowly losing himself to it.",
+    "desc": "A condition that comes from prolonged exposure to THE DEEP and its denizens. It may cause you to begin questioning yourself and your reality. {{arkady}} is slowly losing himself to it.",
     "body": [
-      {
-        "h": "Your Bends Score"
-      },
-      {
-        "list": [
-          "Gained the first time you enter THE DEEP. It starts at 5, or 0 if you still have your original Trinket from character creation.",
-          "+1d10 every time you enter THE DEEP, and for every 24 hours you stay inside.",
-          "-1d5 for every week spent away from THE DEEP.",
-          "It can never drop below 5, unless you have never lost your original Trinket. **Don't lose it.**"
-        ]
-      },
       {
         "h": "Bends Checks"
       },
       {
-        "p": "The Warden may call for a Bends Check. Roll d100. If you roll **under** your Bends score, something happens."
+        "p": "The Warden tracks the Bends and may call for a Bends Check."
       },
       {
         "h": "Relief"
       },
       {
-        "p": "{{the-sacrament|The Sacrament}}, performed by {{noriko}} in the Chapel aboard THE BELL, can heal up to 1d10 Bends at a time, at the cost of an equal amount of Stress."
+        "p": "{{the-sacrament|The Sacrament}}, performed by {{noriko}} in the Chapel aboard THE BELL, can reduce the Bends, but it can also increase Stress."
       }
     ]
   },

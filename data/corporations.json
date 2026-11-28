@@ -14,13 +14,16 @@
     },
     "desc": [
       "The corporation that built {{the-deep|THE DEEP}}, formerly the CLOUDBANK Synthetics Production Facility: an android factory and R&D lab. {{monarch}} is its Industrial AI and the “Ruler” of THE DEEP.",
+      "Monarch gained control of the facility slowly. She shaped the staff, wore people down, and kept exceeding expectations until CLOUDBANK had truly lost all control. After several failed attempts to retake THE DEEP, CLOUDBANK made an uncomfortable deal with the megaintelligence: Monarch keeps feeding them cutting-edge science, and CLOUDBANK does not interfere. They hired {{tianming-tactical}} to establish {{the-blockade|the Blockade}}, both for this reason and so that their runaway but highly profitable investment would not be disrupted.",
       "A vinyl banner in the Floor 1 cafeteria still reads: “OVER 50 BILLION SYNTHETICS SOLD!! YOU MADE IT HAPPEN!”"
     ],
     "links": [
       "monarch",
       "androids",
       "the-deep",
-      "verified-human-patch"
+      "verified-human-patch",
+      "tianming-tactical",
+      "the-blockade"
     ]
   },
   {
@@ -38,10 +41,12 @@
       "contract": "Eight years",
       "headquarters": "Off-system",
       "fleet": "5 light frigates (Zhuangzi I-V)",
-      "rival": "Tempest Company"
+      "rival": "Tempest Company",
+      "localCommander": "Cmdr. Rachel Kilroy"
     },
     "desc": [
       "The mercenary company maintaining {{the-blockade}} under an eight-year contract with the CSPF Quarantine Board. Its headquarters operates from a distant system and manages multiple contracts. This mission is not their top priority.",
+      "{{cloudbank-synthetics|CLOUDBANK}} hired TT to establish the Blockade so that THE DEEP, its runaway but highly profitable investment, would not be disrupted.",
       "TT operates five light frigates, the {{zhuangzi-frigates|Zhuangzi I through V}}. Each carries 40 {{troubleshooters}}, 4 officers and 4 crew, plus troopships for deployment. In any given month, between one and five ships are on active station. The rest are deployed elsewhere, undergoing maintenance, or held in reserve due to budget constraints. Blockade strength varies from 40 to 200 Troubleshooters.",
       "Tianming Tactical essentially controls spacelane security for the system that contains THE DEEP and Prospero's Dream.",
       "A known rival of {{tempest-company|Tempest Company}}, which runs security aboard Prospero's Dream. Relations between the two are tense."
@@ -50,7 +55,7 @@
       {
         "title": "Known Personnel",
         "items": [
-          "{{kilroy}}: commander of the Troubleshooters"
+          "{{kilroy}}: commander of Tianming Tactical in this system, including the Troubleshooters and the Blockade of THE DEEP."
         ]
       }
     ],
@@ -60,7 +65,8 @@
       "kilroy",
       "zhuangzi-frigates",
       "troubleshooter-troopship",
-      "tempest-company"
+      "tempest-company",
+      "cloudbank-synthetics"
     ]
   },
   {
@@ -74,6 +80,7 @@
     "facts": {
       "type": "Interdiction Cordon",
       "contractor": "Tianming Tactical",
+      "command": "Cmdr. Rachel Kilroy",
       "client": "CSPF Quarantine Board",
       "patrol": "Outer rings of the system",
       "reputation": "CORRUPT"
@@ -89,7 +96,8 @@
       "kilroy",
       "zhuangzi-frigates",
       "the-bell",
-      "the-deep"
+      "the-deep",
+      "cloudbank-synthetics"
     ]
   },
   {

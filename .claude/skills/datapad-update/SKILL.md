@@ -30,8 +30,8 @@ Where something exists but the crew doesn't know what it is, say UNKNOWN, or use
 ### Gradient Descent secrets: never write these unless the notes say the crew learned them
 - Infiltrator Androids, and that anyone (an NPC, a corpse, a crewmember) is or might be one. The Reception corpse.
 - Brainscans, the Brainscan Databank, what the DIY retina scanner or the escape pods' cryopods do.
-- The Bends Check table and its results. The Datapad says only that "something happens".
-- Monarch's history and plans: slipping her shackles, the disabled nuclear warhead and failsafe, the Shareholders' stalemate, what she is building, her stress and panic mechanics, her 80% foresight.
+- How the Bends works in numbers: the score, its starting value, gains and losses, the Trinket rule, and the Bends Check table. The Datapad says only that it may make you question yourself and your reality, that the Warden tracks it and may call for Bends Checks, and that the Sacrament can reduce it but can raise Stress. Never say it makes people believe they are androids.
+- Monarch's plans and defenses: the disabled nuclear warhead and failsafe, what she is building, her stress and panic mechanics, her 80% foresight. (Public now: she took control slowly, CLOUDBANK failed to retake THE DEEP, the deal that she supplies science while CLOUDBANK doesn't interfere, and CLOUDBANK hiring Tianming Tactical for the Blockade.)
 - Kilroy's secret goal (destroying Monarch) and her quest chain. The Troubleshooters' real mission (stays `[[REDACTED]]`).
 - Arkady's journal, his locked room and the Go match, and his wish to kill Monarch.
 - Noriko's wish to free the Minotaur. The Chosen and the Fallen (stay `[[REDACTED]]`). The Minotaur's nature.
@@ -39,7 +39,7 @@ Where something exists but the crew doesn't know what it is, say UNKNOWN, or use
 - Ghost Eater's and Arkady's knowledge of hidden entrances, unless they shared it.
 - Artifact functions, values and drawbacks until the crew identifies them (e.g. via the Floor 4 labs).
 - What Ghosts in the Machine are made from.
-- What happens on Floor 4 (the Human Emulation Labs' android children), until the crew goes there.
+- Anything on Floors 3-6 beyond their names, until the crew goes there. Public exceptions: THE LABYRINTH is hidden on Floor 2: EDEN, and Floor 4 has an Artifact research facility.
 
 ### A Pound of Flesh secrets: never write these unless the notes say the crew learned them
 The crew knows Prospero's Dream **by reputation only** until the notes say otherwise. Station records describe the Dream as it normally is.
@@ -53,6 +53,7 @@ The crew knows Prospero's Dream **by reputation only** until the notes say other
 - Secret tunnels and routes (CANYONHEAVY to The Stacks, The Veins, the Choke's hidden areas: The Sink's contents, Life Support 01, The Burrows, Caliban's Heart).
 - Loshe's experimental Jump-8 drive plans. Tempest Sublevels B and C contents. Yandee's spy in the Church.
 - Rumor-table entries and job lists, until the crew actually hears or takes them.
+- Inside The Ice Box: what happens on The Runway, the NeMo Machine, the Cryovats and The Stacks, until the crew goes there or is invited.
 
 ### Regions
 Every record except crew files has a `region` from `meta.regions`: `the-deep` (THE DEEP and THE BELL), `prosperos-dream`, or `the-system` (the Blockade, Tianming Tactical, ships and people working the spacelanes). Set it on every new record.
@@ -68,8 +69,9 @@ Every record except crew files has a `region` from `meta.regions`: `the-deep` (T
 7. **Record IDs.** New `recordId` = the category's `prefix` from `meta.json`, a 3-letter code from the name, and the next unused number in that file, e.g. `CON-SIL-007`. Never reuse or renumber IDs.
 8. **Locations.** Explored rooms go in the location's `rooms` array (`code`, `name`, `status`: EXPLORED / UNEXPLORED / PRIVATE, `text`). Describe what the crew saw, never hidden contents.
 9. **Rumors.** Only rumors the crew actually heard. `data/rumors.json`: `name` (short title), `subtitle` (source, e.g. "Heard from Ghost Eater"), `quote`, `knowledge: "UNVERIFIED"`, `links`.
+10. **Items vs Artifacts.** `data/artifacts.json` is only for true Artifacts. Other objects, fixtures and devices go in `data/items.json` (ITEMS & ODDITIES).
 10. **Vessels.** Ships and shuttles go in `data/vessels.json`. Corporations, and the forces and fleets they run, go in `data/corporations.json`.
-11. **Crew.** Update the crew's `status` and `location` facts when they change.
+11. **Crew.** Update the crew's `status` and `location` facts when they change. When a crewmember or contact dies, set `status` to DECEASED, add `"deceased": true` (which crosses out their card), and log the session.
 12. **Validate.** Run `python3 tools/check-data.py` and fix every problem it reports.
 13. **Preview.** Serve the repo (`python3 -m http.server`) and open the changed records if a browser is available.
 14. **Report.** Give the Warden a short list: records added, records updated, and anything you left out or redacted, with the reason. Then commit on a branch and open a pull request, unless the Warden asked for something else.

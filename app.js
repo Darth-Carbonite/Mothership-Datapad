@@ -162,7 +162,7 @@ function regionLabel(id) { return (META.regions || []).find(r => r.id === id)?.l
 
 function card(x) {
   const c = CATS[x.cat];
-  const special = x.special === "monarch" ? "monarch-card" : "";
+  const special = [x.special === "monarch" ? "monarch-card" : "", x.deceased ? "deceased" : ""].join(" ");
   const extra = c.layout === "rumor" ? `<p class="rumor-quote">“${fmt(x.quote)}”</p>` : "";
   return `<a class="card ${special}" href="${href(x.cat, x.id)}">
     <div class="meta">${esc(x.recordId || "")} // ${esc(c.label)}${x.region ? ` // <span class="region-tag">${esc(regionLabel(x.region))}</span>` : ""}</div>
