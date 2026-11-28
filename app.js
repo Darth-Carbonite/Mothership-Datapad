@@ -148,19 +148,24 @@ function buildNav() {
 }
 
 function route() {
-  const [cat, id] = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+  const [path, query] = location.hash.replace(/^#\/?/, "").split("?");
+  const [cat, id] = path.split("/").map(decodeURIComponent);
+  const region = new URLSearchParams(query || "").get("r");
   if (search.value) { search.value = ""; }
   if (cat && DATA[cat] && id) return entry(cat, id);
-  if (cat && DATA[cat]) return category(cat);
+  if (cat && DATA[cat]) return category(cat, region);
   overview();
 }
+
+/* Regions: meta.regions lists {id, label}; records carry "region": id. */
+function regionLabel(id) { return (META.regions || []).find(r => r.id === id)?.label || ""; }
 
 function card(x) {
   const c = CATS[x.cat];
   const special = x.special === "monarch" ? "monarch-card" : "";
   const extra = c.layout === "rumor" ? `<p class="rumor-quote">“${fmt(x.quote)}”</p>` : "";
   return `<a class="card ${special}" href="${href(x.cat, x.id)}">
-    <div class="meta">${esc(x.recordId || "")} // ${esc(c.label)}</div>
+    <div class="meta">${esc(x.recordId || "")} // ${esc(c.label)}${x.region ? ` // <span class="region-tag">${esc(regionLabel(x.region))}</span>` : ""}</div>
     <h3>${esc(x.name)}</h3>
     <div class="subtitle">${fmt(x.subtitle || "")}</div>${extra}
     <div class="card-badges">${badges(x)}</div>
@@ -193,14 +198,21 @@ function overview() {
   window.scrollTo(0, 0);
 }
 
-function category(cat) {
+function category(cat, region) {
   const c = CATS[cat];
-  const recs = DATA[cat].map(x => ({ ...x, cat }));
+  const allRecs = DATA[cat].map(x => ({ ...x, cat }));
+  const regions = (META.regions || []).filter(r => allRecs.some(x => x.region === r.id));
+  if (region && !regions.some(r => r.id === region)) region = null;
+  const recs = region ? allRecs.filter(x => x.region === region) : allRecs;
   setActiveNav(cat);
-  setBreadcrumb([["DATAPAD", "#/"], [c.label]]);
+  setBreadcrumb([["DATAPAD", "#/"], [c.label, region ? href(cat) : null], ...(region ? [[regionLabel(region)]] : [])].map(p => p[1] === null ? [p[0]] : p));
   setTitle(c.label, c.blurb || `${recs.length} indexed record(s). Select an entry to access the crew network.`);
   count.textContent = `${recs.length} RECORDS`;
-  content.innerHTML = `<div class="section">${esc(c.label)} // INDEX</div><div class="grid">${recs.map(card).join("")}</div>`;
+  const filters = regions.length > 1 ? `<div class="filters">
+    <a class="filter ${region ? "" : "active"}" href="${href(cat)}">ALL</a>
+    ${regions.map(r => `<a class="filter ${region === r.id ? "active" : ""}" href="${href(cat)}?r=${r.id}">${esc(r.label)}</a>`).join("")}
+  </div>` : "";
+  content.innerHTML = `<div class="section">${esc(c.label)} // INDEX</div>${filters}<div class="grid">${recs.map(card).join("")}</div>`;
   window.scrollTo(0, 0);
 }
 
@@ -297,6 +309,7 @@ function entry(cat, id) {
       ${c.layout === "rumor" ? `<p class="rumor-quote">“${fmt(x.quote)}”</p>` : ""}
       <div class="section">FIELD NOTES</div>
       ${paragraphs(x.desc)}${reds}${details}
+      ${x.body ? refBody(x.body) : ""}
       ${roomsBlock(x.rooms)}
       ${logBlock(x.log)}`;
   }
@@ -305,7 +318,7 @@ function entry(cat, id) {
     <div class="record-topline"><span>${monarch ? "SYSTEM AUTHORITY RECORD" : c.layout === "reference" ? "REFERENCE FILE" : "FIELD ARCHIVE RECORD"}</span><span>${esc(x.recordId || "UNASSIGNED")}</span></div>
     <div class="entryhead">
       <div>
-        <div class="meta">${[x.status, x.flagSession != null ? "SESSION " + x.flagSession : ""].filter(Boolean).map(esc).join(" // ")}</div>
+        <div class="meta">${[x.status, regionLabel(x.region), x.flagSession != null ? "SESSION " + x.flagSession : ""].filter(Boolean).map(esc).join(" // ")}</div>
         <h2>${esc(x.name)}</h2>
         <div class="entry-subtitle">${fmt(x.subtitle || "")}</div>
       </div>

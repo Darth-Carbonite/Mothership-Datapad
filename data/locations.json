@@ -4,6 +4,7 @@
     "name": "THE BELL",
     "subtitle": "Diver Waystation",
     "status": "ACTIVE",
+    "region": "the-deep",
     "knowledge": "KNOWN",
     "recordId": "LOC-BEL-009",
     "facts": {
@@ -69,6 +70,7 @@
     "name": "THE DEEP",
     "subtitle": "Former CLOUDBANK Synthetics Production Facility",
     "status": "ACTIVE",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "LOC-DEP-010",
     "facts": {
@@ -115,6 +117,7 @@
     "name": "FLOOR 1: RECEPTION & HABITATION",
     "subtitle": "Lobbies and Offices",
     "status": "EXPLORED",
+    "region": "the-deep",
     "knowledge": "KNOWN",
     "recordId": "LOC-F01-013",
     "facts": {
@@ -214,6 +217,7 @@
     "name": "FLOOR 2: EDEN",
     "subtitle": "Facility Floor",
     "status": "UNKNOWN",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "LOC-EDE-012",
     "facts": {
@@ -239,6 +243,7 @@
     "name": "FLOOR 3: THE FACTORY",
     "subtitle": "Android Production",
     "status": "UNEXPLORED",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "LOC-F03-014",
     "facts": {
@@ -272,6 +277,7 @@
     "name": "FLOOR 4: HUMAN EMULATION LABS",
     "subtitle": "Experimental R&D",
     "status": "UNEXPLORED",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "LOC-F04-015",
     "facts": {
@@ -295,6 +301,7 @@
     "name": "FLOOR 5: THE AI CORE",
     "subtitle": "Monarch's Logic Core",
     "status": "UNKNOWN",
+    "region": "the-deep",
     "knowledge": "UNVERIFIED",
     "recordId": "LOC-F05-016",
     "facts": {
@@ -313,6 +320,7 @@
     "name": "FLOOR 6: ENGINEERING & SUPPORT",
     "subtitle": "Shipping, Receiving, Power and Thrust",
     "status": "UNEXPLORED",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "LOC-F06-017",
     "facts": {
@@ -329,6 +337,7 @@
     "name": "THE LABYRINTH",
     "subtitle": "Navigation Hazard",
     "status": "RESTRICTED",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "LOC-LAB-011",
     "facts": {
@@ -343,6 +352,995 @@
       "minotaur",
       "floor-2",
       "noriko-encounter"
+    ]
+  },
+  {
+    "id": "prosperos-dream",
+    "name": "PROSPERO'S DREAM",
+    "subtitle": "X-Class Space Station",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "LOC-PRO-030",
+    "facts": {
+      "class": "X-Class Port",
+      "operator": "Golyanovo II Bratva",
+      "security": "Tempest Company",
+      "population": "5.6m city level, 3.1m in the Choke",
+      "diameter": "12.98km (40.77km around)",
+      "decks": "23 outer ring, ~78 ring structures, 430 center spire"
+    },
+    "desc": [
+      "A massive space station of over 8 million people, far from the prying eyes of the law. Haphazard, disorganized, overcrowded, and teeming with hustlers and criminals of all stripes. Known as “The Dream.”",
+      "It is run by the {{golyanovo-bratva|Golyanovo II Bratva}} (the Novos, or “Yandee's People”), a powerful criminal syndicate headed by {{yandee}}, and backed by the {{tempest-company|Tempest Mercenary Company}}. Together they sell the lucrative drug Sycorax, supplied by the {{solarian-church|Solarian Church}} and distributed by {{teamsters-32819l|Teamsters Local 32819L}}.",
+      "Spacelane security for the system is controlled by {{tianming-tactical}}, a known rival of Tempest Company.",
+      "Known to the crew by reputation only. See {{station-law}} for arrival, laws and fees, and {{living-on-the-dream}} for the cost of living."
+    ],
+    "sections": [
+      {
+        "title": "Arrival",
+        "items": [
+          "Ships of Class-III or lower enter through the {{pd-dry-dock|Dry Dock}} and are craned into the stacks. Class-IV or larger moor at the piers and are met by a shuttle.",
+          "Every ship needs an up-to-date manifest of captain, crew and cargo. IDs are checked on entry. Discrepancies can mean invasive searches, an impounded ship, or arrest.",
+          "New arrivals are sent to a Clean Room, where a hazmat-clad Q-Team strip-searches them and sprays them with disinfectant.",
+          "Each arrival is issued an O2 credstick: wallet, passport and locator in one. Taxes and fees are deducted from it daily."
+        ]
+      },
+      {
+        "title": "District Directory",
+        "items": [
+          "01 {{pd-dry-dock|Dry Dock}}: docking and repairs.",
+          "02 {{stellar-burn|The Stellar Burn}}: rumors, drinks and R&R. Ask for Sem.",
+          "03 {{chop-shop|The Chop Shop}}: cybermod installation and repair by Zhenya and The Babushka.",
+          "04 {{ice-box|The Ice Box}}: slickware installation and resleeving.",
+          "05 {{the-farm|The Farm}}: the Dream's food supply, run by the Solarian Church. Easy place to buy drugs.",
+          "06 {{canyonheavy|CANYONHEAVY.market}}: information market run by an elite hacking crew.",
+          "07 {{the-court|The Court}}: disputes resolved through brutal arena combat. Easiest place to find the Dream's top power brokers.",
+          "08 {{tempest-hq|Tempest Co. HQ}}: powerful mercenary company, security onboard the Dream.",
+          "09 {{doptown|Doptown}}: guarded debtors' prison for those who can't pay the O2 tax.",
+          "10 {{the-choke|The Choke}}: abandoned, quarantined wasteland. Houses Doptown."
+        ]
+      },
+      {
+        "title": "Getting Around",
+        "items": [
+          "Shuttles cross the station for 50cr a ride.",
+          "Directions from strangers cost 10cr, a day of oxygen."
+        ]
+      }
+    ],
+    "links": [
+      "station-law",
+      "living-on-the-dream",
+      "golyanovo-bratva",
+      "yandee",
+      "tempest-company",
+      "tianming-tactical",
+      "solarian-church",
+      "teamsters-32819l"
+    ]
+  },
+  {
+    "id": "pd-dry-dock",
+    "name": "DRY DOCK",
+    "subtitle": "District 01 // Docking and Repairs",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "LOC-DRY-031",
+    "facts": {
+      "district": "01",
+      "dockmaster": "Loshe",
+      "docking": "1kcr + 10kcr/week"
+    },
+    "desc": [
+      "Sparks fly as metal screeches against metal. Dozens of shipbuilders scurry over scaffolding above massive ships. The Dry Dock is actually hundreds of small ports that all look roughly the same.",
+      "The mechanics work fast and hard, but not always cheaply or reliably. Dockmaster {{loshe}} personally oversees every ship that comes in."
+    ],
+    "sections": [
+      {
+        "title": "Repairs",
+        "items": [
+          "Major repairs cost 2x normal.",
+          "Upgrades cost 2x normal.",
+          "50% down payment required.",
+          "Turnaround takes one to five times as long as normal.",
+          "Cargo theft from docked ships is common. Guards can be hired from {{tempest-company|Tempest Co.}}"
+        ]
+      },
+      {
+        "title": "Known Areas",
+        "items": [
+          "Clean Room: spartan concrete room with rusty floor drains, where Q-Teams in green hazard suits strip-search and foam new arrivals.",
+          "Repair Bays: giant robotic limbs dismantle and upgrade ships.",
+          "Hangar Bays: where a visiting crew's ship is kept during their stay.",
+          "Loshe's Office: cramped, greasy, littered with tools."
+        ]
+      }
+    ],
+    "tip": "Loshe is a hub of information about who's who aboard the Dream. Rumors around the docks go for about 100cr.",
+    "links": [
+      "prosperos-dream",
+      "loshe",
+      "station-law",
+      "teamsters-32819l"
+    ]
+  },
+  {
+    "id": "stellar-burn",
+    "name": "THE STELLAR BURN",
+    "subtitle": "District 02 // Bar and Club",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "LOC-STE-032",
+    "facts": {
+      "district": "02",
+      "bartender": "Sem",
+      "security": "Gundrones and Tempest Co. Probies"
+    },
+    "desc": "Dark, smoky, full of strobing lights and flashing lasers. The Stellar Burn is the place to unwind and do much of the station's “business.”",
+    "sections": [
+      {
+        "title": "Levels",
+        "items": [
+          "Sem's Bar (club level): run by {{sem|Jury “Sem” Semenov}}, who passes on a rumor to anyone who buys a drink. Going upstairs needs a retina scan from Sem.",
+          "Heaven (upper level): overlooks the bar and dance floor. Private booths with sonic muting.",
+          "The Ecstacy (lower level): {{indyl}}'s exclusive domain, where companionship can be bought. 100cr entry."
+        ]
+      }
+    ],
+    "body": [
+      {
+        "h": "Sem's Bar"
+      },
+      {
+        "table": {
+          "head": [
+            "Drink",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Chatter: adzuki beans, chat grubs, corn",
+              "15cr"
+            ],
+            [
+              "Moloko+: milk, synthemesc. Hallucinogen (Body Save or all rolls at [-] for 1d10 hours)",
+              "25cr"
+            ],
+            [
+              "Ambrosia: Midori, blue curacao, lime juice",
+              "20cr"
+            ],
+            [
+              "Victory Gin: sickly, oily smelling, acidic",
+              "12cr"
+            ],
+            [
+              "Vesper: three measures gin, one vodka, half Lillet. Shaken, lemon peel",
+              "30cr"
+            ],
+            [
+              "Cadre Cola: caffeinated cola",
+              "1cr"
+            ],
+            [
+              "Smokey: mescal margarita, dry",
+              "15cr"
+            ],
+            [
+              "Well drink: Bloody Mary, gin & tonic, Long Island, margarita, rum & coke...",
+              "10cr"
+            ],
+            [
+              "Call drink: your choice of brand",
+              "20-75cr"
+            ],
+            [
+              "Beer: can or bottle",
+              "5cr"
+            ]
+          ]
+        }
+      },
+      {
+        "p": "Body Saves for drunkenness: [+] after a few drinks, normal for a casual outing, [-] for a long night. [-] to all rolls while drunk. Lasts 1d10 hours."
+      },
+      {
+        "h": "Heaven"
+      },
+      {
+        "table": {
+          "head": [
+            "Service",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Sycorax: neon pink pill. Strong sense of euphoria for cybermod users",
+              "1kcr/pill"
+            ],
+            [
+              "Private VIP booth: complete sonic muting and privacy tinting",
+              "250cr"
+            ],
+            [
+              "Balcony access: semi-private booth overlooking the dance floor",
+              "50cr"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The Ecstacy"
+      },
+      {
+        "table": {
+          "head": [
+            "Service",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Cover charge",
+              "100cr"
+            ],
+            [
+              "Private dance: reduce 1d5 Stress [-]",
+              "20cr"
+            ],
+            [
+              "Hourly rate: an hour in a private room. Reduce 1d5 Stress [+]",
+              "100cr"
+            ],
+            [
+              "Overnight: companionship for an evening. Reduce 1d10 Stress",
+              "1,500cr"
+            ],
+            [
+              "XP slick: recording of time with a companion",
+              "40cr/hr your own, 5kcr/hr someone else's"
+            ]
+          ]
+        }
+      }
+    ],
+    "links": [
+      "prosperos-dream",
+      "sem",
+      "indyl",
+      "canyonheavy"
+    ]
+  },
+  {
+    "id": "chop-shop",
+    "name": "THE CHOP SHOP",
+    "subtitle": "District 03 // Cybermod Clinic",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "LOC-CHO-033",
+    "facts": {
+      "district": "03",
+      "proprietor": "The Babushka",
+      "appointments": "Through Zhenya",
+      "recovery": "100cr/day"
+    },
+    "desc": [
+      "Overflowing with trash and grime, barely kept up by its hoarder-cybersurgeon proprietor {{babushka|The Babushka}} and her holographic AI assistant, {{zhenya}}. The cluttered entrance squawks with holopets, mostly birds.",
+      "Appointments are made through Zhenya after a background check shows the patient is on good terms with {{yandee}} and their people. Being on the outs with Tempest Co. or Local 32819L is okay.",
+      "Installation rules are in the Field Manual: {{cybermods}}."
+    ],
+    "body": [
+      {
+        "h": "Cyberware"
+      },
+      {
+        "table": {
+          "head": [
+            "Mod",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Big Switch",
+              "18kcr",
+              "1",
+              "Change primary sexual characteristics. Takes 1 hour and a mental trigger."
+            ],
+            [
+              "Black Box",
+              "200kcr",
+              "1",
+              "Eidetic memory backup from installation onward; also stores data and slickware. Watch with an OGRE or project with a Holoprojector. Requires Slicksocket."
+            ],
+            [
+              "Cloakskin",
+              "200kcr",
+              "1",
+              "Near-invisibility for 5 minutes once per day. A Wound taken during use has a 30% chance to make it permanent."
+            ],
+            [
+              "Deadswitch",
+              "5kcr",
+              "1",
+              "Feign death for 2 weeks. Cumulative 5% chance each use that it's permanent. Requires Black Box."
+            ],
+            [
+              "Fangs",
+              "2kcr",
+              "0",
+              "Hollow cybernetic fangs. 2d10 DMG. Store up to 3 doses of poison, medicine or drugs."
+            ],
+            [
+              "Handcannon",
+              "6kcr+",
+              "Varies",
+              "Weapon concealed in a prosthetic limb. Slots and cost depend on the weapon."
+            ],
+            [
+              "Holoprojector",
+              "750cr",
+              "1",
+              "Project stored data (OGRE, body cam, Black Box, Slicksocket). Requires OGRE."
+            ],
+            [
+              "Hotswap",
+              "5kcr",
+              "0",
+              "Change cyberware in 1 turn."
+            ],
+            [
+              "Huntershot",
+              "4.5kcr",
+              "1",
+              "Holds 1 dart, fired on command, on death or unconsciousness. 2d10 DMG. Requires OGRE."
+            ],
+            [
+              "Little Switch",
+              "8kcr",
+              "0",
+              "Smooth or roughen your appearance. Takes 1 day and a mental trigger."
+            ],
+            [
+              "Loudmouth",
+              "500cr",
+              "0",
+              "Record and play back audio, up to flashbang volume."
+            ],
+            [
+              "Lumatat",
+              "200cr+",
+              "0",
+              "Cosmetic color-changing, animated or luminescent tattoos."
+            ],
+            [
+              "OGRE",
+              "24kcr",
+              "1",
+              "Ocular Graphic Rendering Engine: a HUD in the optic nerve."
+            ],
+            [
+              "Panic Button",
+              "10kcr",
+              "1",
+              "Detonates hidden explosives on trigger or death: everyone in Close Range Body Save or 3d10 DMG. 5% chance to go off if knocked unconscious."
+            ],
+            [
+              "Panzerfist",
+              "5mcr",
+              "3",
+              "Mini missile launcher in a prosthetic. Extreme Range, 2d10x10 DMG, 2 shots, Fire/Explosives [+]. Takes 2 rounds to fire. Without a Spinal Rig, Body Save [-] or be flung back. Requires Prosthetic."
+            ],
+            [
+              "Prosthetic",
+              "2kcr",
+              "0",
+              "Artificial hand, foot, arm or leg. Prosthetic organs at 10x cost."
+            ],
+            [
+              "Remote Uplink",
+              "2mcr",
+              "1",
+              "Once per day, encrypted broadcast of Black Box data to a secure backup site. Requires Black Box."
+            ],
+            [
+              "Retractable Nanoblade",
+              "80kcr",
+              "1",
+              "9-inch blade that cuts almost anything. 2d10 DMG."
+            ],
+            [
+              "Revenant Protocol",
+              "20kcr",
+              "1",
+              "If triggered within 2 rounds of death, keep fighting for 2d10 rounds. With no enemies left, targets are random."
+            ],
+            [
+              "Scapegoat System",
+              "10kcr",
+              "1",
+              "Gain 1 Charge per 10 DMG taken (max 3). Release by touch for 2d10 DMG."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Hardware"
+      },
+      {
+        "table": {
+          "head": [
+            "Mod",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Slicksocket",
+              "500cr",
+              "1",
+              "Cranial jack that lets slickware be installed."
+            ],
+            [
+              "Sockpuppet Weapon",
+              "1mcr+",
+              "1",
+              "Installed weapon that fires on its own once per round using your Combat. Requires Spinal Rig."
+            ],
+            [
+              "Spider Mount",
+              "250kcr",
+              "0",
+              "+1 slot. Install once. Requires Spinal Rig."
+            ],
+            [
+              "Spinal Rig",
+              "150kcr",
+              "1",
+              "Assisted heavy-lifting rig: +10 Strength (and 1 slot). Install once."
+            ],
+            [
+              "Subdermal Armor",
+              "5mcr",
+              "1",
+              "Rechargeable 5 AP layer under the skin. Takes 2 weeks to regrow if used."
+            ],
+            [
+              "Tattletale",
+              "2kcr",
+              "0",
+              "Detachable audio bug, traceable up to 100km to within 100m."
+            ],
+            [
+              "Terminal Jack",
+              "750cr",
+              "1",
+              "Interface with terminals, smartlink weapons and vehicles. Download data or upload from a Black Box."
+            ],
+            [
+              "Whiplash Injector",
+              "4mcr",
+              "1",
+              "Single use: restores 1 Wound on death. Body Save -1d10 [-] after."
+            ]
+          ]
+        }
+      },
+      {
+        "p": "Custom mods: any weapon, armor or equipment at 10x its base cost. Armor takes 1 slot per 2 AP; handguns 1 slot, rifles 2, anything larger 3+."
+      }
+    ],
+    "links": [
+      "prosperos-dream",
+      "babushka",
+      "zhenya",
+      "cybermods",
+      "ice-box",
+      "yandee"
+    ]
+  },
+  {
+    "id": "ice-box",
+    "name": "THE ICE BOX",
+    "subtitle": "District 04 // Slickbays and Resleeving",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "LOC-ICE-034",
+    "facts": {
+      "district": "04",
+      "legality": "HIGHLY ILLEGAL",
+      "sleeveViewings": "By invitation (Angus or The Babushka)"
+    },
+    "desc": [
+      "The Dream's slang for its highly illegal synthetic sleeving facility and Slickbay venue. Sleeves are vat-grown synthetic humans into which a person's memories can be installed, letting them live again in a new body.",
+      "Hundreds of human-sized Slickbay pods let users enter a virtual Slickworld for education, escape and pleasure, and install slickware while logged in. It can be addictive. Concerned families sometimes hire “Minders” to go into an addict's Slickworld and talk them back out."
+    ],
+    "sections": [
+      {
+        "title": "Known Areas",
+        "items": [
+          "The Slickbays: hundreds of pods. After a month of continuous use, damage taken in the Slickworld applies in real life, and some Slickworlds run with safety features off. People often die inside their self-made worlds.",
+          "The Runway: surgically lit catwalk where sleeves are paraded before purchase. Appointment only. Ask {{angus}} or {{babushka|The Babushka}} for an invite.",
+          "The NeMo Machine: the legendarily outlawed Neural Monitoring Machine, which downloads memories for upload into a sleeve.",
+          "The Cryovats: where sleeves are grown, strung up by their spines like fruit.",
+          "The Stacks: freezing data storage of uplinked sleeve backups and thousands of sleeves in cryostorage."
+        ]
+      }
+    ],
+    "body": [
+      {
+        "h": "Ice Box Services"
+      },
+      {
+        "table": {
+          "head": [
+            "Service",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "Reclamation Sleeve: built by memory-wiping prisoners. Re-roll stats. 10% chance of a random Skill; 10% chance of someone else's memories.",
+              "300kcr"
+            ],
+            [
+              "Model-A Series Sleeve: bulk issue, ten physical models (A1-A10). All Stats and Saves -5. Heavily discriminated against.",
+              "500kcr"
+            ],
+            [
+              "Atlas X Premium Sleeve: custom designed. +5 Strength, Speed and Body. Recovery 48 hours.",
+              "3mcr"
+            ],
+            [
+              "Narcissus-1 Sleeve: luxury. Spend 240 points between Strength, Intellect, Combat and Speed. Recovery 12 hours.",
+              "50mcr"
+            ],
+            [
+              "Sleeve Backup: memory download in the NeMo Machine. 24 hours. Sanity Save or forget the last 1d10 days; Critical Failure means a Panic Check and total amnesia.",
+              "50kcr"
+            ],
+            [
+              "Sleeve Storage",
+              "500cr/month"
+            ],
+            [
+              "Slickbay (1 hour): enough time to install a slick",
+              "5cr/hr"
+            ],
+            [
+              "Slickworld (1 month): DIY or join a Clan Server",
+              "100cr"
+            ]
+          ]
+        }
+      },
+      {
+        "p": "A new sleeve takes 24 hours to wake, has [-] on all rolls for a week, and adds +1 Minimum Stress, plus whatever the sleeve itself gives."
+      },
+      {
+        "h": "Slickware"
+      },
+      {
+        "table": {
+          "head": [
+            "Slick",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "God Mode",
+              "10kcr",
+              "1",
+              "[+] on Hacking Checks when jacked into a terminal. On failure, gain 2 Stress. Requires Terminal Jack."
+            ],
+            [
+              "Espernetic Feedback Loop",
+              "36kcr",
+              "1",
+              "Psionic attack on electronics (including androids and cybernetics): Sanity Save [+]; on success deal DMG equal to the roll. On failure take 1 DMG and 1 Stress."
+            ],
+            [
+              "Holopet",
+              "24kcr",
+              "0",
+              "Holographic AI pet within Close Range. +1 Stress relieved when Resting. Panic Check [-] if it's ever destroyed."
+            ],
+            [
+              "Looky-loo",
+              "550cr",
+              "0",
+              "Picks up all non-encrypted transmissions."
+            ],
+            [
+              "Machine Code",
+              "350kcr",
+              "4",
+              "Converse with powerful AI on its terms. Sanity Save: 1 Stress per hour on success, per minute on failure. Requires Black Box and Terminal Jack."
+            ],
+            [
+              "Sentinel System",
+              "120kcr",
+              "2",
+              "Doubles the effect of stimpaks, Rest and Medical Treatment."
+            ],
+            [
+              "Skillslick (Trained / Expert / Master)",
+              "50kcr / 500kcr / 1mcr",
+              "1 / 2 / 3",
+              "Gain the Skill while installed. Supply is very limited and closely guarded."
+            ],
+            [
+              "Twitch Booster",
+              "4kcr",
+              "1",
+              "[+] on Speed Checks for 3 rounds; take 1 DMG."
+            ],
+            [
+              "Vox Box",
+              "24kcr",
+              "1",
+              "Mimic any voice after 10 minutes of listening. Stores 3 voices. Requires Loudmouth."
+            ]
+          ]
+        }
+      },
+      {
+        "p": "All slickware requires a Slicksocket. Installation rules: {{cybermods}}."
+      }
+    ],
+    "links": [
+      "prosperos-dream",
+      "cybermods",
+      "chop-shop",
+      "angus",
+      "babushka",
+      "canyonheavy"
+    ]
+  },
+  {
+    "id": "the-farm",
+    "name": "THE FARM",
+    "subtitle": "District 05 // Food Supply and Holy Site",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "LOC-FAR-035",
+    "facts": {
+      "district": "05",
+      "operator": "Evangelical Solarian Church",
+      "highGardener": "Ukko/Ukka",
+      "landmark": "The Aarnivalkea"
+    },
+    "desc": [
+      "Run by the {{solarian-church|Evangelical Solarian Church}}, the Farm is the Dream's principal grower of food and an important holy site. Thousands of pilgrims come each year to see the Aarnivalkea, the first tree grown on the Dream: gargantuan, on a small artificial island in a giant man-made lake.",
+      "It is also a major producer of drugs for the {{golyanovo-bratva|Golyanovo II Bratva}}, and an easy place to buy them. The High Gardener, {{ukko-ukka|Ukko/Ukka}}, is close to {{yandee}}."
+    ],
+    "sections": [
+      {
+        "title": "Known Areas",
+        "items": [
+          "The Sanctuary: grand sunlit chapel. Ukko/Ukka leads guided meditations at “dawn” (0600), “high sun” (1200) and “sundown” (1800).",
+          "The Sun Market: bustling farmers' market of fruit, vegetables, drugs, arts and crafts.",
+          "The Gardens: silent meditation gardens with a statue of Tonatiuh, the “Fifth Sun.”",
+          "The Monastery: restricted to the Solarian Gardener Monks.",
+          "The Solarium: massive artificial sun room. Solarians or a 100cr donation. Reduce Stress by 1.",
+          "Farm One: immense zero-G hydroponic farm tended by cybernetic drone bees.",
+          "The Tree: the Aarnivalkea. Restricted to Gardener Monks or anyone who donates 5kcr."
+        ]
+      }
+    ],
+    "body": [
+      {
+        "h": "Drug Menu"
+      },
+      {
+        "table": {
+          "head": [
+            "Drug",
+            "Effect and comedown",
+            "Price"
+          ],
+          "rows": [
+            [
+              "Method",
+              "Complete eidetic memory for 2d10 min.",
+              "80cr"
+            ],
+            [
+              "Liquid Sword",
+              "[+] on Combat Checks for 1d5 turns. Take 2d10 DMG after.",
+              "200cr"
+            ],
+            [
+              "Daytona",
+              "An extra action for 1d10 turns. Speed -1d10 after.",
+              "150cr"
+            ],
+            [
+              "Triumph",
+              "[+] on the next 1d10 rolls. 1d5 Stress. Max Health permanently -1d5.",
+              "300cr"
+            ],
+            [
+              "Soma",
+              "No Stress gained for 1d10 hours. [-] on Speed Checks for 1d10 days. +1 Minimum Stress.",
+              "125cr"
+            ],
+            [
+              "Ruckus",
+              "+1d10 Strength. -1d10 Sanity.",
+              "100cr"
+            ],
+            [
+              "Seed",
+              "Gain a new Skill for 1d10 days; a random Skill's bonus drops by 5 (below 0 is forgotten).",
+              "350cr"
+            ],
+            [
+              "Stimspice",
+              "Read a target's mind for 1d10 minutes. Gain 1d5 Stress.",
+              "500cr"
+            ],
+            [
+              "Slug",
+              "Visit a virtual world shared by everyone on Slug at that moment. 1d10 hours. Sanity Save.",
+              "25cr"
+            ],
+            [
+              "Sycorax",
+              "Neon pink pill. Strong euphoria for cybermod users. Addictive. The Dream's cash crop.",
+              "750cr"
+            ]
+          ]
+        }
+      }
+    ],
+    "links": [
+      "prosperos-dream",
+      "solarian-church",
+      "ukko-ukka",
+      "golyanovo-bratva",
+      "yandee"
+    ]
+  },
+  {
+    "id": "canyonheavy",
+    "name": "CANYONHEAVY.MARKET",
+    "subtitle": "District 06 // Information Market",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "LOC-CAN-036",
+    "facts": {
+      "district": "06",
+      "sysadmin": "Angus",
+      "access": "Vetted clients only",
+      "firstContact": "Private booth, The Stellar Burn"
+    },
+    "desc": [
+      "An intergalactic haven for hackers, run by prodigy hacker {{angus}}. A renowned and feared information brokerage and hacking collective, close to the {{golyanovo-bratva|Golyanovo II Bratva}}.",
+      "Access is restricted to vetted clients, who are first met in a private booth at {{stellar-burn|The Stellar Burn}}. The zero-G Battlestations are full of hollering console cowboys drifting between terminals and commentating the current Clan Game. Angus always pays for good information."
+    ],
+    "body": [
+      {
+        "h": "Gear Sold Through CANYONHEAVY"
+      },
+      {
+        "table": {
+          "head": [
+            "Item",
+            "What it does",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "TrashKid",
+              "Portable device that generates believable iconography and attack patterns for a fictitious cyber-gang, leading investigators astray.",
+              "5kcr"
+            ],
+            [
+              "Splintermask",
+              "Transparent, flexible balaclava that broadcasts jagged noise-patterns, defeating conventional and IR cameras. Stressful to androids and AI.",
+              "3kcr"
+            ],
+            [
+              "Racketball",
+              "Bundle of transmitters, speakers and LEDs. Destroys delicate sensors within 30m and stuns standard sensors for 1d10 min.",
+              "4.5kcr"
+            ],
+            [
+              "Office Assistant",
+              "Case with blank android personality storage. A willing android's copy can take over an unwilling android's body (Sanity Save to resist).",
+              "55kcr"
+            ],
+            [
+              "Moebius Strip",
+              "Loops 30 seconds of selected camera footage while advancing the timestamp.",
+              "3.5kcr"
+            ],
+            [
+              "Doorstop",
+              "Siphon-circuit that hides a door's open/close signal from the network.",
+              "500cr"
+            ],
+            [
+              "Remote Autohacker",
+              "Radio-operated device for making a Hacking Check remotely. Long Range.",
+              "250kcr"
+            ],
+            [
+              "Slaveshot",
+              "Close Range dart gun that injects code into a cybermod for remote access within Long Range (Body Save to resist).",
+              "15kcr"
+            ],
+            [
+              "Socketsnake",
+              "Inert bundle of cables. Once connected, any further input makes it thrash, dealing 2d10 DMG to the user.",
+              "750cr"
+            ],
+            [
+              "Mommybird",
+              "Capacitor cylinder that drains a device's power and dumps it all back in. Takes 60 seconds.",
+              "75kcr"
+            ]
+          ]
+        }
+      }
+    ],
+    "links": [
+      "prosperos-dream",
+      "angus",
+      "stellar-burn",
+      "golyanovo-bratva",
+      "hacking"
+    ]
+  },
+  {
+    "id": "the-court",
+    "name": "THE COURT",
+    "subtitle": "District 07 // Trial by Combat",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "LOC-COU-037",
+    "facts": {
+      "district": "07",
+      "chiefAdjudicator": "Brunhildh",
+      "verdict": "Trial by combat",
+      "losers": "Death or The Choke"
+    },
+    "desc": [
+      "The Court of Prospero is the only law on a lawless station. Anyone caught breaking one of the Dream's few written laws, or its many unwritten ones, is thrown into the Holding Cells to await trial by combat in The Cage, an elevated, revolving, electrified stage. The winner goes free. The loser, if still alive, is sent to {{the-choke|The Choke}}.",
+      "Presided over by Chief Adjudicator {{brunhildh}} and her Executioners. Trials run several times a day, and betting on them is common. Many gamblers go bankrupt and are taken straight to the Holding Cells.",
+      "The Bench, a boxed balcony, is reserved for the Dream's power brokers: {{angus}}, {{reidmar}}, {{cutter|Cmdr. Cutter}}, {{ukko-ukka|Ukko/Ukka}} (who never attends) and {{yandee}}. It's the easiest place to find them."
+    ],
+    "sections": [
+      {
+        "title": "Getting Involved",
+        "items": [
+          "Seats: stadium 25cr/ticket, floor 500cr/ticket, boxed 15kcr/box (holds 20). Bets are taken by O2 credstick.",
+          "Advocates fight on behalf of the Accused. Prices start at 5kcr. A loss by submission or death means no pay (an Advocate's estate is still paid if they die in combat).",
+          "Public Defenders fight for those who can't afford an Advocate. 5kcr per win.",
+          "Executioners: donate 15kcr to the Golyanovo II Bratva and win 10 Advocate bouts, unless a sponsor arranges otherwise.",
+          "Accusers may fight their accused themselves, as Executioner.",
+          "Accused sometimes face beasts from The Pit."
+        ]
+      }
+    ],
+    "links": [
+      "prosperos-dream",
+      "brunhildh",
+      "the-choke",
+      "station-law",
+      "golyanovo-bratva"
+    ]
+  },
+  {
+    "id": "tempest-hq",
+    "name": "TEMPEST CO. HQ",
+    "subtitle": "District 08 // Mercenary Headquarters",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "LOC-TEM-038",
+    "facts": {
+      "district": "08",
+      "commander": "Cmdr. Race Cutter",
+      "visitorAccess": "Habitat level only"
+    },
+    "desc": "Headquarters of the {{tempest-company|Tempest Mercenary Company}}. A heavily fortified entry control point. Badged visitors can reach the client consultation offices and The Blue Rabbit bar; everywhere else is restricted to Rank 1 and above.",
+    "sections": [
+      {
+        "title": "Levels",
+        "items": [
+          "Level 1, Habitat: client consultation offices, barracks, clinic, mess, officers' quarters, recreation, quartermaster, trophy room, The Blue Rabbit bar.",
+          "Level 2, Operations: mission control, monitoring stations, analysts, archives. Extensive monitoring of the Dream's citizens. Checkpoints at the elevators.",
+          "Level 3, Commander's Mansion: Cutter's lavish penthouse, guarded by the Zirnitra, an elite Armored Trooper unit.",
+          "Sublevel A, Armament (R2+): armory, gunsmith, exosuit repair bays, shooting range, slickbay training suite.",
+          "Sublevels B and C: restricted to senior ranks. Reached by freight elevator."
+        ]
+      },
+      {
+        "title": "Joining",
+        "items": [
+          "Recruits do one job from the Tempest mission list and donate all the pay to the Company. Then they're Rank 1 Probies. See {{tempest-ranks}}.",
+          "Exosuit: DR 5, AP 13, [+] on Strength Checks, x2 O2 tanks. 40kcr."
+        ]
+      }
+    ],
+    "links": [
+      "tempest-company",
+      "cutter",
+      "tempest-ranks",
+      "prosperos-dream"
+    ]
+  },
+  {
+    "id": "doptown",
+    "name": "DOPTOWN",
+    "subtitle": "District 09 // Debtors' Town",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "LOC-DOP-039",
+    "facts": {
+      "district": "09",
+      "name": "“De-oxygenated people's town”",
+      "gate": "The Airlock (Tempest Armored Troopers)",
+      "entry": "Pass required to return"
+    },
+    "desc": [
+      "A hellish slum of suffocating people imprisoned for oxygen debt, inside {{the-choke|The Choke}}. Its inhabitants, called Chokers and Rebreathers, live in relative silence, afraid of wasting breath. Many children are born there anyway. It would take 50.4bcr to pay off the O2 debt of everyone living in the Choke.",
+      "It's reached through the Airlock, a heavily armed gate flanked by cement turret bunkers, then a 30-minute freight elevator ride down into cold, suffocating darkness. You can't get back into the Dream without a pass, and Doptownians who know you have one may kill for it."
+    ],
+    "sections": [
+      {
+        "title": "Known Areas",
+        "items": [
+          "The Airlock: guarded gate. Graffiti: “TAKE MY BREATH AWAY.”",
+          "The Auction: a silent market where Doptownians sell any service at cutthroat rates to pay down their O2 debt. Wealthy citizens come down, with bodyguards, to buy dirty work.",
+          "The Slums: sprawling, cramped, stinking of death. O2 beggars line the streets. Robbery is rampant.",
+          "The Lottery: scavenged O2 tanks handed out by lottery, one entry per person."
+        ]
+      }
+    ],
+    "links": [
+      "the-choke",
+      "prosperos-dream",
+      "station-law",
+      "ukko-ukka"
+    ]
+  },
+  {
+    "id": "the-choke",
+    "name": "THE CHOKE",
+    "subtitle": "District 10 // Quarantined Wasteland",
+    "status": "RESTRICTED",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "LOC-CHK-040",
+    "facts": {
+      "district": "10",
+      "population": "3.1m",
+      "oxygen": "BRING YOUR OWN",
+      "access": "UNAUTHORIZED"
+    },
+    "desc": [
+      "An abandoned, quarantined wasteland in the bowels of the Dream: a gigantic O2 debtors' prison, and the dreaded destination of those who lose at {{the-court|The Court}}. It houses {{doptown|Doptown}}.",
+      "Entering is against station law. The Choke is dark throughout, and it is BYO-O2: without your own oxygen, every roll is at [-] and you must make a Body Save once a day to stay conscious."
+    ],
+    "links": [
+      "doptown",
+      "the-court",
+      "station-law",
+      "prosperos-dream"
     ]
   }
 ]

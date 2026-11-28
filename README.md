@@ -47,6 +47,7 @@ images/crew/squint.png
   "name": "Arkady",
   "subtitle": "The First Diver",
   "status": "ACTIVE",               // free text shown above the name
+  "region": "the-deep",             // optional: an id from meta.regions; adds region filters to category lists
   "knowledge": "PARTIAL",           // KNOWN | PARTIAL | UNVERIFIED | CLASSIFIED
   "recordId": "CON-ARK-001",
   "flag": "UPDATED",                // optional: NEW | UPDATED | COMPROMISED
@@ -71,6 +72,7 @@ Text formatting inside any string:
 - `**bold**` for emphasis.
 
 Special fields:
+- `body`: blocks (as described for Field Manual entries below) can also be used on any record, e.g. a price list on a location.
 - `pinnedFlag`: a flag that never ages out (Monarch's COMPROMISED).
 - `special: "monarch"`: Monarch's flicker and AUTHORITY OVERRIDE treatment.
 - Rumors (`layout: "rumor"`) use `quote`. Field Manual entries (`layout: "reference"`) use `body` blocks: `{"h"}`, `{"p"}`, `{"list"}`, `{"table": {"head", "rows"}}`, `{"house", "title"}`.

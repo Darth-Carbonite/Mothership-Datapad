@@ -4,6 +4,7 @@
     "name": "Monarch",
     "subtitle": "Industrial AI // Ruler of THE DEEP",
     "status": "ACTIVE",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "pinnedFlag": "COMPROMISED",
     "recordId": "SYS-MON-000",
@@ -36,6 +37,7 @@
     "name": "Security Androids",
     "subtitle": "Budget-Tier Mass Production Units",
     "status": "ACTIVE",
+    "region": "the-deep",
     "knowledge": "KNOWN",
     "recordId": "ENT-AND-004",
     "facts": {
@@ -62,6 +64,7 @@
     "name": "Divers",
     "subtitle": "Voluntary Explorers of THE DEEP",
     "status": "COMMON",
+    "region": "the-deep",
     "knowledge": "KNOWN",
     "recordId": "ENT-DIV-005",
     "facts": {
@@ -88,6 +91,7 @@
     "name": "Ghosts in the Machine",
     "subtitle": "Unconfirmed Phenomenon",
     "status": "UNCONFIRMED",
+    "region": "the-deep",
     "knowledge": "UNVERIFIED",
     "recordId": "ENT-GHO-007",
     "facts": {
@@ -107,6 +111,7 @@
     "name": "The Minotaur",
     "subtitle": "Information-Encounter Entity",
     "status": "UNCONFIRMED",
+    "region": "the-deep",
     "knowledge": "UNVERIFIED",
     "recordId": "ENT-MIN-040",
     "facts": {

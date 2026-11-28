@@ -32,6 +32,7 @@ def strings(value):
 def main():
     errors = []
     meta = json.loads((ROOT / "data/meta.json").read_text())
+    regions = {r["id"] for r in meta.get("regions", [])}
     records = {}
     record_ids = {}
     for cat in meta["categories"]:
@@ -59,6 +60,8 @@ def main():
                 errors.append(f"{where}: flag without flagSession")
             if cat.get("layout") != "reference" and rec.get("knowledge") not in KNOWLEDGE:
                 errors.append(f"{where}: knowledge must be one of {sorted(KNOWLEDGE)}")
+            if rec.get("region") and rec["region"] not in regions:
+                errors.append(f"{where}: unknown region {rec['region']}")
             if cat.get("layout") == "rumor" and not rec.get("quote"):
                 errors.append(f"{where}: rumor without quote")
 

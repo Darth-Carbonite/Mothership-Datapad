@@ -4,6 +4,7 @@
     "name": "The Acheron",
     "subtitle": "Arkady's Shuttle",
     "status": "ACTIVE",
+    "region": "the-deep",
     "knowledge": "KNOWN",
     "recordId": "VES-ACH-201",
     "facts": {
@@ -24,6 +25,7 @@
     "name": "Troubleshooter Troopship",
     "subtitle": "Tianming Tactical Deployment Craft",
     "status": "REPOSSESSED",
+    "region": "the-system",
     "knowledge": "PARTIAL",
     "recordId": "VES-TRO-202",
     "facts": {
@@ -45,6 +47,7 @@
     "name": "Zhuangzi I-V",
     "subtitle": "Tianming Tactical Light Frigates",
     "status": "ACTIVE",
+    "region": "the-system",
     "knowledge": "PARTIAL",
     "recordId": "VES-ZHU-203",
     "facts": {

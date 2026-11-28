@@ -1,6 +1,6 @@
 # WARDEN Datapad
 
-Player-facing campaign site for a Mothership 1e campaign (Gradient Descent; A Pound of Flesh planned). Static HTML/CSS/JS on GitHub Pages, deployed from `main`. No build step.
+Player-facing campaign site for a Mothership 1e campaign (Gradient Descent and A Pound of Flesh, with house lore). Static HTML/CSS/JS on GitHub Pages, deployed from `main`. No build step.
 
 - **Everything in this repo is public to the players.** Never write Warden-only secrets into `data/`. Visual redaction (`[[REDACTED]]`) is presentation only, so a redacted secret must not be in the data at all.
 - After a session, use the `/datapad-update` skill (`.claude/skills/datapad-update/SKILL.md`). It has the secrets list and the update procedure.

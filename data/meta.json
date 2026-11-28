@@ -6,6 +6,20 @@
   "session": 13,
   "lastSync": "2026-11-28",
   "flagWindow": 1,
+  "regions": [
+    {
+      "id": "the-deep",
+      "label": "THE DEEP"
+    },
+    {
+      "id": "prosperos-dream",
+      "label": "PROSPERO'S DREAM"
+    },
+    {
+      "id": "the-system",
+      "label": "THE SYSTEM"
+    }
+  ],
   "intro": "The Crew's Ongoing Observations and Recordings.",
   "bootLines": [
     "Infomorph Loading",
@@ -27,14 +41,14 @@
       "label": "CONTACTS",
       "prefix": "CON",
       "file": "data/contacts.json",
-      "blurb": "People the crew has met or dealt with."
+      "blurb": "People the crew has met, dealt with, or heard of."
     },
     {
       "id": "entities",
       "label": "ENTITIES",
       "prefix": "ENT",
       "file": "data/entities.json",
-      "blurb": "Intelligences, machines, beings and populations of THE DEEP."
+      "blurb": "Intelligences, machines, beings and populations."
     },
     {
       "id": "corporations",
@@ -94,7 +108,7 @@
       "file": "data/rules.json",
       "layout": "reference",
       "images": false,
-      "blurb": "Player procedures: checks, Stress, wounds, the Bends, zero-G and hacking."
+      "blurb": "Player procedures: checks, Stress, wounds, the Bends, zero-G, hacking, station law, cybermods and Tempest ranks."
     }
   ]
 }

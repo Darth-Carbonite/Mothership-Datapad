@@ -4,6 +4,7 @@
     "name": "Kilroy's Interrogation",
     "subtitle": "Crew Detained for Questioning",
     "status": "ONGOING",
+    "region": "the-system",
     "knowledge": "PARTIAL",
     "recordId": "EVT-KIL-056",
     "facts": {
@@ -26,6 +27,7 @@
     "name": "Monarch's Offer",
     "subtitle": "Verbal Agreement",
     "status": "AGREED",
+    "region": "the-deep",
     "knowledge": "KNOWN",
     "recordId": "EVT-MON-055",
     "facts": {
@@ -47,6 +49,7 @@
     "name": "Troubleshooter Raid: Reception",
     "subtitle": "Hostile Engagement",
     "status": "SURVIVED",
+    "region": "the-deep",
     "knowledge": "KNOWN",
     "recordId": "EVT-REC-054",
     "facts": {
@@ -74,6 +77,7 @@
     "name": "Ghost Eater's Bargain",
     "subtitle": "Standing Arrangement",
     "status": "ACTIVE",
+    "region": "the-deep",
     "knowledge": "KNOWN",
     "recordId": "EVT-GHO-053",
     "facts": {
@@ -93,6 +97,7 @@
     "name": "The Divers' Betrayal",
     "subtitle": "Recovered Account",
     "status": "RESOLVED",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "EVT-BET-052",
     "facts": {
@@ -116,6 +121,7 @@
     "name": "The Sacrament",
     "subtitle": "Rite of the Chapel",
     "status": "PERFORMED",
+    "region": "the-deep",
     "knowledge": "KNOWN",
     "recordId": "EVT-SAC-051",
     "facts": {
@@ -137,6 +143,7 @@
     "name": "Noriko's Information Encounter",
     "subtitle": "Unresolved Event",
     "status": "UNRESOLVED",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "EVT-NOR-050",
     "facts": {

@@ -41,7 +41,21 @@ Where something exists but the crew doesn't know what it is, say UNKNOWN, or use
 - What Ghosts in the Machine are made from.
 - What happens on Floor 4 (the Human Emulation Labs' android children), until the crew goes there.
 
-When A Pound of Flesh content is added, extend this list with that module's secrets first (for example: who is secretly an android, true identities, Infiltrator and infection reveals).
+### A Pound of Flesh secrets: never write these unless the notes say the crew learned them
+The crew knows Prospero's Dream **by reputation only** until the notes say otherwise. Station records describe the Dream as it normally is.
+- Yandee is an android. Brunhildh's quarters (android charging unit, terminal, password).
+- Cutter's distrust of Yandee and his plot to overthrow them. Tempest's secret jobs (e.g. killing Novo Droogs).
+- Ukko/Ukka's Hunglung sympathy and meetings with Imogene Kane.
+- The three storylines and their Phases (Teamster strike and the Stratemeyer Syndicate, unrest in the Choke and the Hunglungs, the ACMD outbreak), until the crew hears of them. Add them as rumors or events only when they do.
+- Dr. Emil Bancali, Ariel, Caliban, Chokespawn, Husks, the Wire Man, the Rage of Caliban (Cell 4A), Specimen 869, ACMD and Infection Checks.
+- How Sycorax is made: the Aarnivalkea's secret cybermods, the fruit from The Burrows, Farm Two, the formula. Sycorax's game effects and mutation risk.
+- The Babushka's debt to Yandee, the photograph and Zhenya's past. Room 7. The Reaper Barn tunnel.
+- Secret tunnels and routes (CANYONHEAVY to The Stacks, The Veins, the Choke's hidden areas: The Sink's contents, Life Support 01, The Burrows, Caliban's Heart).
+- Loshe's experimental Jump-8 drive plans. Tempest Sublevels B and C contents. Yandee's spy in the Church.
+- Rumor-table entries and job lists, until the crew actually hears or takes them.
+
+### Regions
+Every record except crew files has a `region` from `meta.regions`: `the-deep` (THE DEEP and THE BELL), `prosperos-dream`, or `the-system` (the Blockade, Tianming Tactical, ships and people working the spacelanes). Set it on every new record.
 
 ## How to update
 

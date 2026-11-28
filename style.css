@@ -239,12 +239,23 @@ main { max-width: 1280px; width: 100%; padding: 24px 45px 35px; margin: 0 auto; 
 .house b { display: block; font: 12px var(--ui); letter-spacing: 1.8px; color: var(--warn); font-weight: 400; margin-bottom: 4px; }
 .house p { margin: 0; }
 
+/* Region filters */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: -4px 0 16px; }
+.filter {
+  border: 1px solid var(--line); background: #0b1010; padding: 6px 10px 5px;
+  font: 13px var(--ui); letter-spacing: 1.5px; color: #89938e;
+}
+.filter:hover { border-color: #56645d; color: #d1d7d2; }
+.filter.active { border-color: var(--accent); color: var(--accent); }
+.region-tag { color: #7d8a6a; }
+.ref-table td:first-child { white-space: normal; min-width: 90px; }
+
 /* Rumor cards */
 .rumor-quote { font: italic 16px var(--body); color: #b8c2bd; margin: 8px 0 0; line-height: 1.5; }
 
 /* ---------- Images ---------- */
 .image-frame {
-  position: relative; overflow: hidden; min-height: 340px; border: 1px solid #303a36;
+  position: relative; overflow: hidden; min-height: 340px; border: 1px solid #303a36; align-self: start;
   background: linear-gradient(rgba(7,10,10,.35), rgba(7,10,10,.55)),
               repeating-linear-gradient(0deg, #0c1110, #0c1110 2px, #0a0e0d 2px, #0a0e0d 4px);
 }

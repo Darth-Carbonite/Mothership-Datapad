@@ -4,47 +4,83 @@
     "name": "Tiny Purple Crystals",
     "subtitle": "Recovered Artifact",
     "status": "IN SAFEKEEPING",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "ART-PUR-022",
-    "facts": { "found": "FLOOR 1 // Betraying Diver's pack", "container": "Large plastic bag", "function": "UNKNOWN", "value": "UNKNOWN", "custodian": "Arkady (THE BELL)" },
+    "facts": {
+      "found": "FLOOR 1 // Betraying Diver's pack",
+      "container": "Large plastic bag",
+      "function": "UNKNOWN",
+      "value": "UNKNOWN",
+      "custodian": "Arkady (THE BELL)"
+    },
     "desc": [
       "A large plastic bag of tiny purple crystals, recovered from the backpack of the {{betraying-diver}}, which had a mine strapped to it. What they do is unknown.",
       "{{arkady}} is holding them for the crew aboard THE BELL so that {{kilroy}} doesn't find them."
     ],
     "deal": "{{ghost-eater}} is owed 15% of any profits from this Artifact under the {{ghost-eater-deal|Floor 4 arrangement}}.",
-    "links": ["betraying-diver", "arkady", "ghost-eater-deal", "ghost-eater", "floor-4", "divers-betrayal"]
+    "links": [
+      "betraying-diver",
+      "arkady",
+      "ghost-eater-deal",
+      "ghost-eater",
+      "floor-4",
+      "divers-betrayal"
+    ]
   },
   {
     "id": "verified-human-patch",
     "name": "“VERIFIED HUMAN” Patch",
     "subtitle": "CLOUDBANK Identification Artifact",
     "status": "CONFIRMED",
+    "region": "the-deep",
     "knowledge": "KNOWN",
     "recordId": "ART-HUM-020",
-    "facts": { "text": "CLOUDBANK SYNTHETIC PRODUCTION FACILITY VERIFIED HUMAN", "wearer": "Arkady", "origin": "UNKNOWN", "significance": "UNKNOWN" },
+    "facts": {
+      "text": "CLOUDBANK SYNTHETIC PRODUCTION FACILITY VERIFIED HUMAN",
+      "wearer": "Arkady",
+      "origin": "UNKNOWN",
+      "significance": "UNKNOWN"
+    },
     "desc": "A worn patch on {{arkady}}'s clothing. Its wording suggests a link between human identity and {{cloudbank-synthetics|CLOUDBANK}}'s synthetic production operations. What it implies is unknown.",
-    "links": ["arkady", "cloudbank-synthetics"]
+    "links": [
+      "arkady",
+      "cloudbank-synthetics"
+    ]
   },
   {
     "id": "golden-rat",
     "name": "Golden Rat Statue",
     "subtitle": "Kitchen Fixture // FLOOR 1",
     "status": "IN PLACE",
+    "region": "the-deep",
     "knowledge": "PARTIAL",
     "recordId": "ART-RAT-023",
-    "facts": { "location": "FLOOR 1 // Kitchen", "mechanism": "UNKNOWN" },
+    "facts": {
+      "location": "FLOOR 1 // Kitchen",
+      "mechanism": "UNKNOWN"
+    },
     "desc": "A small golden rat statue on the kitchen prep table. As long as it stays there, the plate beside it is regularly restocked with canned goods, cigarettes and magazines of ammunition. No one knows who or what restocks it.",
-    "links": ["floor-1"]
+    "links": [
+      "floor-1"
+    ]
   },
   {
     "id": "diy-retina-scanner",
     "name": "DIY Retina Scanner",
     "subtitle": "Unidentified Device // FLOOR 1",
     "status": "UNUSED",
+    "region": "the-deep",
     "knowledge": "UNVERIFIED",
     "recordId": "ART-RET-024",
-    "facts": { "location": "FLOOR 1 // Storage", "label": "“ACCESS”", "function": "[[REDACTED]]" },
+    "facts": {
+      "location": "FLOOR 1 // Storage",
+      "label": "“ACCESS”",
+      "function": "[[REDACTED]]"
+    },
     "desc": "A crude retina scanner patched into the Storage wall with thick cabling and duct tape. A label reads “ACCESS.” The crew has not used it.",
-    "links": ["floor-1"]
+    "links": [
+      "floor-1"
+    ]
   }
 ]
