@@ -1,0 +1,64 @@
+[
+  {
+    "id": "the-acheron",
+    "name": "The Acheron",
+    "subtitle": "Arkady's Shuttle",
+    "status": "ACTIVE",
+    "knowledge": "KNOWN",
+    "recordId": "VES-ACH-201",
+    "facts": {
+      "type": "Shuttle",
+      "owner": "Arkady",
+      "berth": "THE BELL // The Acheron dock",
+      "route": "THE BELL to THE DEEP"
+    },
+    "desc": "{{arkady}}'s shuttle, used to ferry passengers to and from THE DEEP. It docks in a combustion chamber of {{the-bell}} converted into a ragged docking bay. It took the crew to the Visitors Dock on Floor 1.",
+    "links": [
+      "arkady",
+      "the-bell",
+      "floor-1"
+    ]
+  },
+  {
+    "id": "troubleshooter-troopship",
+    "name": "Troubleshooter Troopship",
+    "subtitle": "Tianming Tactical Deployment Craft",
+    "status": "UNKNOWN",
+    "knowledge": "PARTIAL",
+    "recordId": "VES-TRO-202",
+    "facts": {
+      "type": "Troopship",
+      "operator": "Tianming Tactical",
+      "name": "UNKNOWN",
+      "currentLocation": "UNKNOWN"
+    },
+    "desc": "After the {{reception-raid}}, the crew escaped THE DEEP aboard the {{troubleshooters}}' own ship and flew it back to {{the-bell}}. Its current whereabouts are unknown.",
+    "links": [
+      "troubleshooters",
+      "tianming-tactical",
+      "reception-raid",
+      "the-bell"
+    ]
+  },
+  {
+    "id": "zhuangzi-frigates",
+    "name": "Zhuangzi I-V",
+    "subtitle": "Tianming Tactical Light Frigates",
+    "status": "ACTIVE",
+    "knowledge": "PARTIAL",
+    "recordId": "VES-ZHU-203",
+    "facts": {
+      "class": "Light Frigate",
+      "operator": "Tianming Tactical",
+      "count": "5",
+      "complement": "40 Troubleshooters, 4 officers, 4 crew",
+      "onStation": "1 to 5 in any given month"
+    },
+    "desc": "The five light frigates of {{tianming-tactical}} that enforce {{the-blockade}}. Each carries troopships for deploying its {{troubleshooters}}. Ships not on station are deployed elsewhere, undergoing maintenance, or held in reserve.",
+    "links": [
+      "tianming-tactical",
+      "the-blockade",
+      "troubleshooters"
+    ]
+  }
+]

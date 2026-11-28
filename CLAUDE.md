@@ -1,4 +1,4 @@
-# NEXUS Datapad
+# WARDEN Datapad
 
 Player-facing campaign site for a Mothership 1e campaign (Gradient Descent; A Pound of Flesh planned). Static HTML/CSS/JS on GitHub Pages, deployed from `main`. No build step.
 

@@ -1,31 +1,100 @@
 {
-  "systemName": "NEXUS",
-  "campaignTitle": "MOTHERSHIP DATAPAD",
-  "node": "07-31",
+  "systemName": "WARDEN",
+  "campaignTitle": "CREW DATAPAD",
+  "node": "08-29",
   "build": "1.0",
   "session": 13,
   "lastSync": "2026-11-28",
   "flagWindow": 1,
-  "intro": "Recovered field knowledge. Some records may be incomplete, corrupted, or deliberately falsified.",
+  "intro": "The Crew's Ongoing Observations and Recordings.",
   "bootLines": [
-    "CLOUDBANK FIELD NODE DETECTED",
-    "AUTHENTICATING DIVER...",
-    "PLAYER ACCESS TOKEN ACCEPTED",
-    "ARCHIVE LINK ESTABLISHED",
-    "MONARCH OVERSIGHT: CONFIRMED",
+    "Infomorph Loading",
+    "Authenticating Crewmember...",
+    "Crewmember Access Token Accepted",
+    "Datapad Link Established",
     "LOADING FIELD INTELLIGENCE..."
   ],
   "categories": [
-    { "id": "crew", "label": "CREW", "prefix": "CRW", "file": "data/crew.json", "blurb": "Active crew files." },
-    { "id": "personnel", "label": "PERSONNEL", "prefix": "PER", "file": "data/personnel.json", "blurb": "Individuals of interest encountered in the field." },
-    { "id": "entities", "label": "ENTITIES", "prefix": "ENT", "file": "data/entities.json", "blurb": "Intelligences, machines and populations of THE DEEP." },
-    { "id": "factions", "label": "FACTIONS", "prefix": "FAC", "file": "data/factions.json", "blurb": "Corporations, fleets and armed groups." },
-    { "id": "locations", "label": "LOCATIONS", "prefix": "LOC", "file": "data/locations.json", "blurb": "Stations, floors and zones, with area logs for explored ground." },
-    { "id": "artifacts", "label": "ARTIFACTS", "prefix": "ART", "file": "data/artifacts.json", "blurb": "Recovered objects and unidentified devices." },
-    { "id": "creatures", "label": "CREATURES", "prefix": "CRE", "file": "data/creatures.json", "blurb": "Unconfirmed lifeforms and anomalous beings." },
-    { "id": "events", "label": "EVENTS", "prefix": "EVT", "file": "data/events.json", "blurb": "Incidents, encounters and standing arrangements." },
-    { "id": "rumors", "label": "RUMORS", "prefix": "RUM", "file": "data/rumors.json", "layout": "rumor", "images": false, "blurb": "Talk heard at THE BELL. None of it is verified." },
-    { "id": "documents", "label": "DOCUMENTS", "prefix": "DOC", "file": "data/documents.json", "blurb": "Recovered texts, recordings and data fragments." },
-    { "id": "rules", "label": "FIELD MANUAL", "prefix": "REF", "file": "data/rules.json", "layout": "reference", "images": false, "blurb": "Player procedures: checks, Stress, wounds, the Bends, zero-G and hacking." }
+    {
+      "id": "crew",
+      "label": "CREW",
+      "prefix": "CRW",
+      "file": "data/crew.json",
+      "blurb": "Active crew files."
+    },
+    {
+      "id": "contacts",
+      "label": "CONTACTS",
+      "prefix": "CON",
+      "file": "data/contacts.json",
+      "blurb": "People the crew has met or dealt with."
+    },
+    {
+      "id": "entities",
+      "label": "ENTITIES",
+      "prefix": "ENT",
+      "file": "data/entities.json",
+      "blurb": "Intelligences, machines, beings and populations of THE DEEP."
+    },
+    {
+      "id": "corporations",
+      "label": "CORPORATIONS",
+      "prefix": "COR",
+      "file": "data/corporations.json",
+      "blurb": "Corporations, their contracts and their armed forces."
+    },
+    {
+      "id": "locations",
+      "label": "LOCATIONS",
+      "prefix": "LOC",
+      "file": "data/locations.json",
+      "blurb": "Stations, floors and zones, with area logs for explored ground."
+    },
+    {
+      "id": "vessels",
+      "label": "VESSELS",
+      "prefix": "VES",
+      "file": "data/vessels.json",
+      "blurb": "Ships and shuttles of note."
+    },
+    {
+      "id": "artifacts",
+      "label": "ARTIFACTS",
+      "prefix": "ART",
+      "file": "data/artifacts.json",
+      "blurb": "Recovered objects and unidentified devices."
+    },
+    {
+      "id": "events",
+      "label": "EVENTS",
+      "prefix": "EVT",
+      "file": "data/events.json",
+      "blurb": "Incidents, encounters and standing arrangements."
+    },
+    {
+      "id": "rumors",
+      "label": "RUMORS",
+      "prefix": "RUM",
+      "file": "data/rumors.json",
+      "layout": "rumor",
+      "images": false,
+      "blurb": "Talk heard at THE BELL. None of it is verified."
+    },
+    {
+      "id": "documents",
+      "label": "DOCUMENTS",
+      "prefix": "DOC",
+      "file": "data/documents.json",
+      "blurb": "Recovered texts, recordings and data fragments."
+    },
+    {
+      "id": "rules",
+      "label": "FIELD MANUAL",
+      "prefix": "REF",
+      "file": "data/rules.json",
+      "layout": "reference",
+      "images": false,
+      "blurb": "Player procedures: checks, Stress, wounds, the Bends, zero-G and hacking."
+    }
   ]
 }

@@ -6,21 +6,63 @@
     "status": "ACTIVE",
     "knowledge": "KNOWN",
     "recordId": "LOC-BEL-009",
-    "facts": { "type": "Retrofitted Thruster Station", "keeper": "Arkady", "gravity": "NONE (0G)", "lighting": "UNLIT" },
+    "facts": {
+      "type": "Retrofitted Thruster Station",
+      "keeper": "Arkady",
+      "gravity": "NONE (0G)",
+      "lighting": "UNLIT"
+    },
     "desc": [
       "An old rocket thruster cast off from THE DEEP some time ago and retrofitted into the one point of movement around THE DEEP despite {{the-blockade}}, which largely ignores it. Run by {{arkady}}.",
       "Entirely unlit and without gravity. The only lights in the darkness are floating LED “candles” that {{noriko}} tends. The space is huge, empty and dark, and groans as if the whole thing could collapse at any moment. It feels like an abandoned lighthouse on the edge of a barren sea."
     ],
     "rooms": [
-      { "code": "18A", "name": "Thrust Chamber Nozzle", "text": "Open to space, scorch-marked and tagged. Ships moor against the walls. Arkady hails new arrivals and spacewalks the docking umbilical out by hand." },
-      { "code": "18B", "name": "Lost & Found", "text": "Cramped, retrofitted shelving of scavenged gear sold at 10x markup. Plenty of vaccsuits, ammo and SMGs; any other weapon is very rare. Absolutely no EMP grenades. Arkady buys logic cores for 1kcr each and holds Artifacts for crews." },
-      { "code": "18C", "name": "The Acheron", "text": "A combustion chamber converted into a ragged docking bay for Arkady's shuttle, the Acheron, which ferries passengers to and from THE DEEP. A cluster of floating candles marks the way to the Chapel." },
-      { "code": "18D", "name": "Arkady's Bunk", "status": "PRIVATE", "text": "Caged quarters built into a decommissioned fuel pump." },
-      { "code": "18E", "name": "The Tank", "text": "A massive, echoing cylinder of oppressive darkness. A dozen bedrolls duct-taped to the far bulkhead: this is where visitors sleep." },
-      { "code": "18F", "name": "The Chapel", "text": "Dark except for the warm glow of candles. A fake whale skeleton hugs the ceiling; a crucifix with too many arms stands at the altar, and a secure tabernacle sits at the back. Noriko performs {{the-sacrament|the Sacrament}} here. Ghost Eater kneels here, praying." },
-      { "code": "18G", "name": "Garden of Utnapishtim", "text": "A gigantic green space dimly lit by fluorescents, with dozens of tiny shrines among the roots. Noriko spends most of her time here." }
+      {
+        "code": "18A",
+        "name": "Thrust Chamber Nozzle",
+        "text": "Open to space, scorch-marked and tagged. Ships moor against the walls. Arkady hails new arrivals and spacewalks the docking umbilical out by hand."
+      },
+      {
+        "code": "18B",
+        "name": "Lost & Found",
+        "text": "Cramped, retrofitted shelving of scavenged gear sold at 10x markup. Plenty of vaccsuits, ammo and SMGs; any other weapon is very rare. Absolutely no EMP grenades. Arkady buys logic cores for 1kcr each and holds Artifacts for crews."
+      },
+      {
+        "code": "18C",
+        "name": "The Acheron",
+        "text": "A combustion chamber converted into a ragged docking bay for Arkady's shuttle, {{the-acheron|the Acheron}}, which ferries passengers to and from THE DEEP. A cluster of floating candles marks the way to the Chapel."
+      },
+      {
+        "code": "18D",
+        "name": "Arkady's Bunk",
+        "status": "PRIVATE",
+        "text": "Caged quarters built into a decommissioned fuel pump."
+      },
+      {
+        "code": "18E",
+        "name": "The Tank",
+        "text": "A massive, echoing cylinder of oppressive darkness. A dozen bedrolls duct-taped to the far bulkhead: this is where visitors sleep."
+      },
+      {
+        "code": "18F",
+        "name": "The Chapel",
+        "text": "Dark except for the warm glow of candles. A fake whale skeleton hugs the ceiling; a crucifix with too many arms stands at the altar, and a secure tabernacle sits at the back. Noriko performs {{the-sacrament|the Sacrament}} here. Ghost Eater kneels here, praying."
+      },
+      {
+        "code": "18G",
+        "name": "Garden of Utnapishtim",
+        "text": "A gigantic green space dimly lit by fluorescents, with dozens of tiny shrines among the roots. Noriko spends most of her time here."
+      }
     ],
-    "links": ["arkady", "noriko", "ghost-eater", "the-blockade", "the-deep", "the-sacrament"]
+    "links": [
+      "arkady",
+      "noriko",
+      "ghost-eater",
+      "the-blockade",
+      "the-deep",
+      "the-sacrament",
+      "the-acheron"
+    ]
   },
   {
     "id": "the-deep",
@@ -29,26 +71,44 @@
     "status": "ACTIVE",
     "knowledge": "PARTIAL",
     "recordId": "LOC-DEP-010",
-    "facts": { "type": "Facility / Megastructure", "owner": "CLOUDBANK Synthetics", "ruler": "Monarch", "access": "DIVER ACCESS" },
+    "facts": {
+      "type": "Facility / Megastructure",
+      "owner": "CLOUDBANK Synthetics",
+      "ruler": "Monarch",
+      "access": "DIVER ACCESS"
+    },
     "desc": [
       "A gargantuan structure that served as both android factory and R&D lab for {{cloudbank-synthetics|CLOUDBANK Synthetics}}. A station-wide AI, {{monarch}}, was implemented to run it as a whole, optimizing processes and overseeing development. It is now cut off behind {{the-blockade}}.",
       "Much of the facility lacks artificial gravity. See {{zero-g}}."
     ],
     "sections": [
-      { "title": "Floor Directory", "items": [
-        "{{floor-1|Floor 1: Reception & Habitation}}: explored",
-        "{{floor-2|Floor 2: EDEN}}",
-        "{{floor-3|Floor 3: The Factory}} (sub-floors 3.1 to 3.7)",
-        "{{floor-4|Floor 4: Human Emulation Labs}}",
-        "{{floor-5|Floor 5: The AI Core}}",
-        "{{floor-6|Floor 6: Engineering & Support}}"
-      ] },
-      { "title": "Known Entrances", "items": [
-        "Visitors Dock, Floor 1: the standard entrance, where Arkady takes new crews. Used by the crew.",
-        "Escape Pod Bay, Floor 1: seen from Reception. Not yet explored."
-      ] }
+      {
+        "title": "Floor Directory",
+        "items": [
+          "{{floor-1|Floor 1: Reception & Habitation}}: explored",
+          "{{floor-2|Floor 2: EDEN}}",
+          "{{floor-3|Floor 3: The Factory}} (sub-floors 3.1 to 3.7)",
+          "{{floor-4|Floor 4: Human Emulation Labs}}",
+          "{{floor-5|Floor 5: The AI Core}}",
+          "{{floor-6|Floor 6: Engineering & Support}}"
+        ]
+      },
+      {
+        "title": "Known Entrances",
+        "items": [
+          "Visitors Dock, Floor 1: the standard entrance, where Arkady takes new crews. Used by the crew.",
+          "Escape Pod Bay, Floor 1: seen from Reception. Not yet explored."
+        ]
+      }
     ],
-    "links": ["monarch", "cloudbank-synthetics", "the-blockade", "floor-1", "arkady", "divers"]
+    "links": [
+      "monarch",
+      "cloudbank-synthetics",
+      "the-blockade",
+      "floor-1",
+      "arkady",
+      "divers"
+    ]
   },
   {
     "id": "floor-1",
@@ -57,28 +117,97 @@
     "status": "EXPLORED",
     "knowledge": "KNOWN",
     "recordId": "LOC-F01-013",
-    "facts": { "gravity": "WORKING", "atmosphere": "BREATHABLE", "lighting": "DIM BACKUP", "survey": "EXPLORED (EXCEPT LIFTS + POD BAY)" },
+    "facts": {
+      "gravity": "WORKING",
+      "atmosphere": "BREATHABLE",
+      "lighting": "DIM BACKUP",
+      "survey": "EXPLORED (EXCEPT LIFTS + POD BAY)"
+    },
     "desc": [
       "Lobbies and offices, still mostly intact. Entered through the Visitors Dock and explored by the crew, apart from the lifts and the Escape Pod Bay.",
       "A Troubleshooter squad hunted the crew down here. See {{reception-raid}}."
     ],
     "rooms": [
-      { "code": "22A", "name": "Visitors Dock", "text": "A claw-grip docking arm reaches into space and grasps approaching ships. The umbilical is rigid flesh-tone plastic covered in Diver graffiti. The airlock into Reception has to be cracked by hand." },
-      { "code": "22B", "name": "Reception", "text": "Wide open space. Filthy, once-luxurious carpet, scattered bullet casings, and a high-end modified pulse rifle. A bullet-riddled desk with a broken terminal. A corpse sways from the rafters, hung by an electrical extension cord. Graffiti: ‘ONE WAY OUT’." },
-      { "code": "22C", "name": "Lift to Floor 2", "status": "UNEXPLORED" },
-      { "code": "22D", "name": "Meeting Room A", "text": "Dingy plush carpet and luxury office chairs. The executive table has ‘FUCK OFF’ carved into it and is flipped towards the door. A patch-covered backpack held stimpaks, shotgun shells and a flashlight. The flashlight has since been destroyed." },
-      { "code": "22E", "name": "Meeting Room B", "text": "Utilitarian. A smashed plastic table and torn books strewn everywhere." },
-      { "code": "22F", "name": "Cafeteria", "text": "Empty except for wrappers and broken equipment between barricades of steel tables and chairs. Flickering fluorescent lights. Vinyl banner: “OVER 50 BILLION SYNTHETICS SOLD!! YOU MADE IT HAPPEN!”" },
-      { "code": "22G", "name": "Kitchen", "text": "A ransacked stainless-steel room. Jury-rigged burners make it serviceable. The {{golden-rat|Golden Rat}} statue sits on the prep table, and the plate beside it keeps being restocked." },
-      { "code": "23A", "name": "Security Checkpoint Bravo", "text": "A battle-scarred, scorched airlock chamber. A barred gate, damaged weapon detectors in the walls, and a bulletproof glass box with a 360° machine-gun turret, crewed by a {{androids|Security Android}} fused to the gun. It demands all weapons before it opens the gate." },
-      { "code": "23B", "name": "Cubicle Camp", "text": "Red emergency lighting over a makeshift Diver base camp. About 40 cubicles converted into shelters and tarp lean-tos around a smoldering campfire. Smells of burnt trash and smoke." },
-      { "code": "23C", "name": "Escape Pod Bay", "status": "UNEXPLORED" },
-      { "code": "23D", "name": "Lift to Floor 4/6", "status": "UNEXPLORED" },
-      { "code": "23E", "name": "Security Checkpoint Alpha", "text": "Blown apart and burnt. Fragmented bulletproof glass, a slagged machine gun, and a shredded Security Android with its logic core ripped out." },
-      { "code": "23F", "name": "Storage", "text": "Smashed chairs, broken shelves, a tangle of destroyed boxes. A {{diy-retina-scanner|DIY retina scanner}} is patched into the wall. Not used." },
-      { "code": "23G", "name": "Employee Rec Center", "text": "Scattered gym equipment and shattered mirrors. Smells like rust. The crew found the {{betrayed-diver}} unconscious in an equipment locker here." }
+      {
+        "code": "22A",
+        "name": "Visitors Dock",
+        "text": "A claw-grip docking arm reaches into space and grasps approaching ships. The umbilical is rigid flesh-tone plastic covered in Diver graffiti. The airlock into Reception has to be cracked by hand."
+      },
+      {
+        "code": "22B",
+        "name": "Reception",
+        "text": "Wide open space. Filthy, once-luxurious carpet, scattered bullet casings, and a high-end modified pulse rifle. A bullet-riddled desk with a broken terminal. A corpse sways from the rafters, hung by an electrical extension cord. Graffiti: ‘ONE WAY OUT’."
+      },
+      {
+        "code": "22C",
+        "name": "Lift to Floor 2",
+        "status": "UNEXPLORED"
+      },
+      {
+        "code": "22D",
+        "name": "Meeting Room A",
+        "text": "Dingy plush carpet and luxury office chairs. The executive table has ‘FUCK OFF’ carved into it and is flipped towards the door. A patch-covered backpack held stimpaks, shotgun shells and a flashlight. The flashlight has since been destroyed."
+      },
+      {
+        "code": "22E",
+        "name": "Meeting Room B",
+        "text": "Utilitarian. A smashed plastic table and torn books strewn everywhere."
+      },
+      {
+        "code": "22F",
+        "name": "Cafeteria",
+        "text": "Empty except for wrappers and broken equipment between barricades of steel tables and chairs. Flickering fluorescent lights. Vinyl banner: “OVER 50 BILLION SYNTHETICS SOLD!! YOU MADE IT HAPPEN!”"
+      },
+      {
+        "code": "22G",
+        "name": "Kitchen",
+        "text": "A ransacked stainless-steel room. Jury-rigged burners make it serviceable. The {{golden-rat|Golden Rat}} statue sits on the prep table, and the plate beside it keeps being restocked."
+      },
+      {
+        "code": "23A",
+        "name": "Security Checkpoint Bravo",
+        "text": "A battle-scarred, scorched airlock chamber. A barred gate, damaged weapon detectors in the walls, and a bulletproof glass box with a 360° machine-gun turret, crewed by a {{androids|Security Android}} fused to the gun. It demands all weapons before it opens the gate."
+      },
+      {
+        "code": "23B",
+        "name": "Cubicle Camp",
+        "text": "Red emergency lighting over a makeshift Diver base camp. About 40 cubicles converted into shelters and tarp lean-tos around a smoldering campfire. Smells of burnt trash and smoke."
+      },
+      {
+        "code": "23C",
+        "name": "Escape Pod Bay",
+        "status": "UNEXPLORED"
+      },
+      {
+        "code": "23D",
+        "name": "Lift to Floor 4/6",
+        "status": "UNEXPLORED"
+      },
+      {
+        "code": "23E",
+        "name": "Security Checkpoint Alpha",
+        "text": "Blown apart and burnt. Fragmented bulletproof glass, a slagged machine gun, and a shredded Security Android with its logic core ripped out."
+      },
+      {
+        "code": "23F",
+        "name": "Storage",
+        "text": "Smashed chairs, broken shelves, a tangle of destroyed boxes. A {{diy-retina-scanner|DIY retina scanner}} is patched into the wall. Not used."
+      },
+      {
+        "code": "23G",
+        "name": "Employee Rec Center",
+        "text": "Scattered gym equipment and shattered mirrors. Smells like rust. The crew found the {{betrayed-diver}} unconscious in an equipment locker here."
+      }
     ],
-    "links": ["the-deep", "reception-raid", "golden-rat", "diy-retina-scanner", "betrayed-diver", "androids", "troubleshooters"]
+    "links": [
+      "the-deep",
+      "reception-raid",
+      "golden-rat",
+      "diy-retina-scanner",
+      "betrayed-diver",
+      "androids",
+      "troubleshooters"
+    ]
   },
   {
     "id": "floor-2",
@@ -87,10 +216,23 @@
     "status": "UNKNOWN",
     "knowledge": "PARTIAL",
     "recordId": "LOC-EDE-012",
-    "facts": { "type": "Facility Floor", "knownGuide": "Noriko", "history": "PARTIALLY RECOVERED", "access": "Lift from Floor 1" },
+    "facts": {
+      "type": "Facility Floor",
+      "knownGuide": "Noriko",
+      "history": "PARTIALLY RECOVERED",
+      "access": "Lift from Floor 1"
+    },
     "desc": "A named floor of THE DEEP. {{noriko}} knows its history.",
-    "redactions": ["References to [[REDACTED]] remain classified.", "References to the [[REDACTED]] Androids remain unresolved."],
-    "links": ["noriko", "the-labyrinth", "the-deep", "floor-1"]
+    "redactions": [
+      "References to [[REDACTED]] remain classified.",
+      "References to the [[REDACTED]] Androids remain unresolved."
+    ],
+    "links": [
+      "noriko",
+      "the-labyrinth",
+      "the-deep",
+      "floor-1"
+    ]
   },
   {
     "id": "floor-3",
@@ -99,20 +241,31 @@
     "status": "UNEXPLORED",
     "knowledge": "PARTIAL",
     "recordId": "LOC-F03-014",
-    "facts": { "type": "Production Floor", "phases": "7", "hub": "Floor 3.1" },
+    "facts": {
+      "type": "Production Floor",
+      "phases": "7",
+      "hub": "Floor 3.1"
+    },
     "desc": "Where all of the android production takes place, split into seven phases.",
     "sections": [
-      { "title": "Sub-Floors", "items": [
-        "3.1 Maintenance Zone: the hub floor, which reaches most of the others.",
-        "3.2 Skeleton Works: titanium bones are forged and sculpted here.",
-        "3.3 Pseudoflesh Farms: run by Silus, a Sub-AI. Skin, muscle and flesh for androids are grown here.",
-        "3.4 Brain Construction: where android minds are built and their personalities stored. [[REDACTED]] are housed here as well.",
-        "3.5 Dis/Assembly: where the pieces from 3.2, 3.3 and 3.4 come together.",
-        "3.6 Storage: massive android storage and the freight elevator.",
-        "3.7 “Quality Assurance”: android testing and [[REDACTED]]."
-      ] }
+      {
+        "title": "Sub-Floors",
+        "items": [
+          "3.1 Maintenance Zone: the hub floor, which reaches most of the others.",
+          "3.2 Skeleton Works: titanium bones are forged and sculpted here.",
+          "3.3 Pseudoflesh Farms: run by Silus, a Sub-AI. Skin, muscle and flesh for androids are grown here.",
+          "3.4 Brain Construction: where android minds are built and their personalities stored. [[REDACTED]] are housed here as well.",
+          "3.5 Dis/Assembly: where the pieces from 3.2, 3.3 and 3.4 come together.",
+          "3.6 Storage: massive android storage and the freight elevator.",
+          "3.7 “Quality Assurance”: android testing and [[REDACTED]]."
+        ]
+      }
     ],
-    "links": ["the-deep", "cloudbank-synthetics", "androids"]
+    "links": [
+      "the-deep",
+      "cloudbank-synthetics",
+      "androids"
+    ]
   },
   {
     "id": "floor-4",
@@ -121,12 +274,21 @@
     "status": "UNEXPLORED",
     "knowledge": "PARTIAL",
     "recordId": "LOC-F04-015",
-    "facts": { "type": "R&D Laboratory", "designation": "HEL", "access": "Lift from Floor 1 (4/6)" },
+    "facts": {
+      "type": "R&D Laboratory",
+      "designation": "HEL",
+      "access": "Lift from Floor 1 (4/6)"
+    },
     "desc": [
       "An experimental R&D lab where android children are ruthlessly pitted against each other.",
       "According to {{ghost-eater}}, the secrets of Artifacts can be cracked here. See {{ghost-eater-deal}}."
     ],
-    "links": ["the-deep", "ghost-eater", "ghost-eater-deal", "tiny-purple-crystals"]
+    "links": [
+      "the-deep",
+      "ghost-eater",
+      "ghost-eater-deal",
+      "tiny-purple-crystals"
+    ]
   },
   {
     "id": "floor-5",
@@ -135,9 +297,16 @@
     "status": "UNKNOWN",
     "knowledge": "UNVERIFIED",
     "recordId": "LOC-F05-016",
-    "facts": { "type": "AI Core", "access": "UNKNOWN", "security": "GUARDED" },
+    "facts": {
+      "type": "AI Core",
+      "access": "UNKNOWN",
+      "security": "GUARDED"
+    },
     "desc": "Where {{monarch}}'s logic core is housed. Hidden and guarded.",
-    "links": ["monarch", "the-deep"]
+    "links": [
+      "monarch",
+      "the-deep"
+    ]
   },
   {
     "id": "floor-6",
@@ -146,9 +315,14 @@
     "status": "UNEXPLORED",
     "knowledge": "PARTIAL",
     "recordId": "LOC-F06-017",
-    "facts": { "type": "Engineering Floor", "access": "Lift from Floor 1 (4/6)" },
+    "facts": {
+      "type": "Engineering Floor",
+      "access": "Lift from Floor 1 (4/6)"
+    },
     "desc": "Shipping, receiving, power and thrust for THE DEEP.",
-    "links": ["the-deep"]
+    "links": [
+      "the-deep"
+    ]
   },
   {
     "id": "the-labyrinth",
@@ -157,8 +331,18 @@
     "status": "RESTRICTED",
     "knowledge": "PARTIAL",
     "recordId": "LOC-LAB-011",
-    "facts": { "type": "Unknown", "navigation": "UNSTABLE", "guide": "Noriko", "danger": "HIGH" },
+    "facts": {
+      "type": "Unknown",
+      "navigation": "UNSTABLE",
+      "guide": "Noriko",
+      "danger": "HIGH"
+    },
     "desc": "A confusing region where getting lost is a constant threat. {{noriko}} claims to know how to navigate it after her encounter with {{minotaur|the Minotaur}}.",
-    "links": ["noriko", "minotaur", "floor-2", "noriko-encounter"]
+    "links": [
+      "noriko",
+      "minotaur",
+      "floor-2",
+      "noriko-encounter"
+    ]
   }
 ]

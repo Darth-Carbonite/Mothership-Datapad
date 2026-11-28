@@ -4,11 +4,19 @@
     "name": "Arkady",
     "subtitle": "The First Diver",
     "status": "ACTIVE",
-    "knowledge": "PARTIAL",
-    "recordId": "PER-ARK-001",
-    "facts": { "role": "Retired Diver // Keeper of THE BELL", "location": "THE BELL", "clearance": "FIELD" },
+    "knowledge": "KNOWN",
+    "recordId": "CON-ARK-001",
+    "facts": {
+      "role": "Retired Diver // Keeper of THE BELL",
+      "location": "THE BELL",
+      "clearance": [
+        "The Bell",
+        "The Deep",
+        "The Blockade"
+      ]
+    },
     "desc": [
-      "Retired due to age and injury. Keeps the habitation module of {{the-bell}} orderly for Divers passing through. Hails every approaching ship and spacewalks the docking umbilical out to it himself, and ferries crews to THE DEEP aboard his shuttle, the Acheron.",
+      "Retired due to age and injury. Keeps the habitation module of {{the-bell}} orderly for Divers passing through. Hails every approaching ship and spacewalks the docking umbilical out to it himself, and ferries crews to THE DEEP aboard his shuttle, {{the-acheron|the Acheron}}.",
       "Slowly losing himself to {{the-bends|the Bends}}."
     ],
     "voice": "Gruff, drowsy, Russian accent.",
@@ -18,9 +26,23 @@
       "Buys logic cores for 1kcr each.",
       "Currently holding the crew's {{tiny-purple-crystals}} so {{kilroy}} doesn't find them."
     ],
-    "canTalkAbout": ["How to get around THE DEEP", "Where things generally are", "Who Monarch is", "How the facility came to be this way"],
-    "notes": ["Wears a patch reading: “CLOUDBANK SYNTHETIC PRODUCTION FACILITY VERIFIED HUMAN”. See {{verified-human-patch}}."],
-    "links": ["the-bell", "the-deep", "monarch", "cloudbank-synthetics", "verified-human-patch", "tiny-purple-crystals"]
+    "canTalkAbout": [
+      "How to get around THE DEEP",
+      "Where things generally are",
+      "Who Monarch is",
+      "How the facility came to be this way"
+    ],
+    "notes": [
+      "Wears a patch reading: “CLOUDBANK SYNTHETIC PRODUCTION FACILITY VERIFIED HUMAN”. See {{verified-human-patch}}."
+    ],
+    "links": [
+      "the-bell",
+      "the-deep",
+      "monarch",
+      "cloudbank-synthetics",
+      "verified-human-patch",
+      "tiny-purple-crystals"
+    ]
   },
   {
     "id": "noriko",
@@ -28,22 +50,35 @@
     "subtitle": "Witness of Something Great and Terrible",
     "status": "ACTIVE",
     "knowledge": "PARTIAL",
-    "recordId": "PER-NOR-002",
-    "facts": { "role": "Minotaur Devotee", "location": "THE BELL // THE CHAPEL", "clearance": "FIELD" },
+    "recordId": "CON-NOR-002",
+    "facts": {
+      "role": "Minotaur Devotee",
+      "location": "THE BELL // THE CHAPEL",
+      "clearance": "FIELD"
+    },
     "desc": [
       "No one is sure where she came from, but she had an information encounter with {{minotaur|the Minotaur}}, and since then it is almost all she talks about.",
       "Tends the floating LED candles that are the only light inside THE BELL. Spends most of her time in the Garden of Utnapishtim."
     ],
     "voice": "Cheery and bright.",
     "manner": "Earnestly friendly, despite an air of automatic suspicion.",
-    "offers": ["Performs {{the-sacrament|the Sacrament}} for crewmembers who visit her in the Chapel. The crew has undergone it."],
+    "offers": [
+      "Performs {{the-sacrament|the Sacrament}} for crewmembers who visit her in the Chapel. The crew has undergone it."
+    ],
     "canTalkAbout": [
       "How to navigate {{the-labyrinth|THE LABYRINTH}} without getting lost",
       "How to find the Minotaur",
       "The history of {{floor-2|FLOOR 2: EDEN}}",
       "The [[REDACTED]] and the [[REDACTED]] Androids"
     ],
-    "links": ["the-bell", "minotaur", "the-sacrament", "the-labyrinth", "floor-2", "noriko-encounter"]
+    "links": [
+      "the-bell",
+      "minotaur",
+      "the-sacrament",
+      "the-labyrinth",
+      "floor-2",
+      "noriko-encounter"
+    ]
   },
   {
     "id": "ghost-eater",
@@ -51,31 +86,56 @@
     "subtitle": "Haunted Cyborg Veteran Diver",
     "status": "ACTIVE",
     "knowledge": "PARTIAL",
-    "recordId": "PER-GHO-003",
-    "facts": { "role": "Veteran Diver", "location": "THE BELL // THE CHAPEL", "clearance": "UNKNOWN" },
+    "recordId": "CON-GHO-003",
+    "facts": {
+      "role": "Veteran Diver",
+      "location": "THE BELL // THE CHAPEL",
+      "clearance": "UNKNOWN"
+    },
     "desc": "More machine now than flesh. Clinging to their humanity with a firm grip. Often found kneeling in prayer in the Chapel aboard {{the-bell}}.",
     "voice": "Cyberware voicebox like a broken radio.",
     "manner": "Opaque black helmet hides iridescent, multifaceted cybereyes.",
     "wants": "{{ghosts-in-the-machine}} specimens. Pays with information on THE DEEP.",
     "deal": "Will show the crew how to crack the secrets of their Artifacts on {{floor-4|Floor 4}}, in exchange for 15% of any profits from those Artifacts. See {{ghost-eater-deal}}.",
-    "links": ["the-bell", "ghost-eater-deal", "ghosts-in-the-machine", "floor-4", "tiny-purple-crystals", "divers"]
+    "links": [
+      "the-bell",
+      "ghost-eater-deal",
+      "ghosts-in-the-machine",
+      "floor-4",
+      "tiny-purple-crystals",
+      "divers"
+    ]
   },
   {
     "id": "kilroy",
     "name": "Cmdr. Rachel Kilroy",
-    "subtitle": "Commander of the Troubleshooters",
+    "subtitle": "Troubleshooter Commander // Tianming Tactical",
     "status": "ACTIVE",
     "knowledge": "PARTIAL",
-    "recordId": "PER-KIL-004",
-    "facts": { "role": "Commanding Officer, Troubleshooters", "posting": "THE BLOCKADE", "objectives": "UNKNOWN" },
+    "recordId": "CON-KIL-004",
+    "facts": {
+      "role": "Commanding Officer, Troubleshooters",
+      "employer": "Tianming Tactical",
+      "posting": "THE BLOCKADE",
+      "objectives": "UNKNOWN"
+    },
     "desc": [
-      "Commander of the {{troubleshooters}}, the boarding force of {{the-blockade}}.",
+      "Commander of the {{troubleshooters}}, the boarding force {{tianming-tactical}} deploys to enforce {{the-blockade}}.",
       "After the crew escaped a Troubleshooter raid on Reception, her troops collected the crew from THE BELL and brought them in for questioning. The interrogation is ongoing. See {{kilroy-interrogation}}."
     ],
     "voice": "Serious, direct, slightly urgent.",
     "manner": "No bullshit.",
-    "notes": ["{{monarch}} has asked the crew to spy on her. See {{monarch-offer}}."],
-    "links": ["troubleshooters", "the-blockade", "kilroy-interrogation", "reception-raid", "monarch-offer"]
+    "notes": [
+      "{{monarch}} has asked the crew to spy on her. See {{monarch-offer}}."
+    ],
+    "links": [
+      "tianming-tactical",
+      "troubleshooters",
+      "the-blockade",
+      "kilroy-interrogation",
+      "reception-raid",
+      "monarch-offer"
+    ]
   },
   {
     "id": "betrayed-diver",
@@ -83,13 +143,22 @@
     "subtitle": "Diver Left for Dead",
     "status": "RELEASED",
     "knowledge": "PARTIAL",
-    "recordId": "PER-BET-005",
-    "facts": { "found": "FLOOR 1 // Employee Rec Center", "name": "UNKNOWN", "whereabouts": "UNKNOWN" },
+    "recordId": "CON-BET-005",
+    "facts": {
+      "found": "FLOOR 1 // Employee Rec Center",
+      "name": "UNKNOWN",
+      "whereabouts": "UNKNOWN"
+    },
     "desc": [
       "Found unconscious in an equipment locker in the Employee Rec Center, in a heavily patched vaccsuit with the helmet off.",
       "On waking, he said that he and his partner had found an Artifact, and that his partner knocked him out and left him for dead. The crew let him go."
     ],
-    "links": ["betraying-diver", "divers-betrayal", "floor-1", "divers"]
+    "links": [
+      "betraying-diver",
+      "divers-betrayal",
+      "floor-1",
+      "divers"
+    ]
   },
   {
     "id": "betraying-diver",
@@ -97,9 +166,18 @@
     "subtitle": "Partner of the Betrayed Diver",
     "status": "DECEASED",
     "knowledge": "PARTIAL",
-    "recordId": "PER-BET-006",
-    "facts": { "found": "FLOOR 1", "name": "UNKNOWN", "causeOfDeath": "UNKNOWN" },
+    "recordId": "CON-BET-006",
+    "facts": {
+      "found": "FLOOR 1",
+      "name": "UNKNOWN",
+      "causeOfDeath": "UNKNOWN"
+    },
     "desc": "The partner who knocked out the {{betrayed-diver}} and took their Artifact. The crew found the body with a backpack that had a mine strapped to it. Inside the pack: the {{tiny-purple-crystals}}.",
-    "links": ["betrayed-diver", "divers-betrayal", "tiny-purple-crystals", "floor-1"]
+    "links": [
+      "betrayed-diver",
+      "divers-betrayal",
+      "tiny-purple-crystals",
+      "floor-1"
+    ]
   }
 ]

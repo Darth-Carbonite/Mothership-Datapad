@@ -1,4 +1,4 @@
-# NEXUS Datapad v1.0
+# WARDEN Datapad v1.0
 
 Player-facing field database for our Mothership campaign, served by GitHub Pages from `main`.
 
@@ -18,12 +18,12 @@ Then review the pull request and merge. GitHub Pages redeploys automatically.
 Drop an image into `images/<category>/` named after the record's id:
 
 ```
-images/personnel/arkady.webp
+images/contacts/arkady.webp
 images/locations/the-bell.jpg
 images/crew/squint.png
 ```
 
-- The category is the folder name in the URL: `#/personnel/arkady` → `images/personnel/`, id `arkady`.
+- The category is the folder name in the URL: `#/contacts/arkady` → `images/contacts/`, id `arkady`.
 - `.webp`, `.jpg`, `.jpeg` and `.png` all work. Nothing else needs editing.
 - Images are shown grayscale with a scanline effect. Portrait or square crops around 600 px wide look best.
 - To use a different file name, set `"image": "images/whatever.webp"` on the record.
@@ -48,7 +48,7 @@ images/crew/squint.png
   "subtitle": "The First Diver",
   "status": "ACTIVE",               // free text shown above the name
   "knowledge": "PARTIAL",           // KNOWN | PARTIAL | UNVERIFIED | CLASSIFIED
-  "recordId": "PER-ARK-001",
+  "recordId": "CON-ARK-001",
   "flag": "UPDATED",                // optional: NEW | UPDATED | COMPROMISED
   "flagSession": 14,                // the session the flag belongs to
   "facts": { "role": "Retired Diver", "location": "THE BELL" },

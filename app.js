@@ -1,4 +1,4 @@
-/* NEXUS Datapad
+/* WARDEN Datapad
    Data lives in data/meta.json (settings + category list) and one JSON file per category.
    See README.md for the record format. */
 
@@ -46,9 +46,9 @@ async function getJSON(path) {
 }
 
 function applyMeta() {
-  $("#node").textContent = META.node || "07-31";
-  $("#brandName").textContent = META.systemName || "NEXUS";
-  $("#bootLogo").textContent = META.systemName || "NEXUS";
+  $("#node").textContent = META.node || "08-29";
+  $("#brandName").textContent = META.systemName || "WARDEN";
+  $("#bootLogo").textContent = META.bootLogo || "Loading Class: " + (META.systemName || "WARDEN");
   $("#session").textContent = "SESSION: " + (META.session ?? "--");
   $("#sync").textContent = "LAST SYNC: " + (META.lastSync || "UNKNOWN");
   $("#build").textContent = META.build || "1.0";
@@ -105,8 +105,8 @@ function find(id) { return all().find(x => x.id === id); }
 function setTitle(title, intro, label) {
   $("#title").textContent = title;
   $("#intro").textContent = intro;
-  $("#heroLabel").textContent = label || "FIELD DATABASE // AUTHORIZED ACCESS";
-  document.title = `${META.systemName || "NEXUS"} // ${title}`;
+  $("#heroLabel").textContent = label || "FIELD DATAPAD // CREWMEMBER";
+  document.title = `${META.systemName || "WARDEN"} // ${title}`;
 }
 
 function setBreadcrumb(parts) {
@@ -169,8 +169,8 @@ function card(x) {
 
 function overview() {
   setActiveNav("overview");
-  setBreadcrumb([["DATABASE", "#/"], ["OVERVIEW"]]);
-  setTitle(META.campaignTitle || "NEXUS INTELLIGENCE NETWORK", META.intro || "Recovered field knowledge.");
+  setBreadcrumb([["DATAPAD", "#/"], ["OVERVIEW"]]);
+  setTitle(META.campaignTitle || "FIELD CREW NETWORK", META.intro || "The Crew's Ongoing Observations and Recordings.");
   count.textContent = "";
   const recent = all().filter(flagOf).sort((a, b) => (b.flagSession ?? 999) - (a.flagSession ?? 999));
   content.innerHTML = `
@@ -197,8 +197,8 @@ function category(cat) {
   const c = CATS[cat];
   const recs = DATA[cat].map(x => ({ ...x, cat }));
   setActiveNav(cat);
-  setBreadcrumb([["DATABASE", "#/"], [c.label]]);
-  setTitle(c.label, c.blurb || `${recs.length} indexed record(s). Select an entry to access field intelligence.`);
+  setBreadcrumb([["DATAPAD", "#/"], [c.label]]);
+  setTitle(c.label, c.blurb || `${recs.length} indexed record(s). Select an entry to access the crew network.`);
   count.textContent = `${recs.length} RECORDS`;
   content.innerHTML = `<div class="section">${esc(c.label)} // INDEX</div><div class="grid">${recs.map(card).join("")}</div>`;
   window.scrollTo(0, 0);
@@ -275,12 +275,12 @@ function entry(cat, id) {
   const x = { ...raw, cat };
   const monarch = x.special === "monarch";
   setActiveNav(cat);
-  setBreadcrumb([["DATABASE", "#/"], [c.label, href(cat)], [x.name]]);
-  setTitle(c.label, c.layout === "reference" ? "REFERENCE FILE // PLAYER ACCESS" : "ARCHIVE RECORD // AUTHORIZED ACCESS");
+  setBreadcrumb([["DATAPAD", "#/"], [c.label, href(cat)], [x.name]]);
+  setTitle(c.label, c.layout === "reference" ? "REFERENCE FILE // PLAYER ACCESS" : "FIELD CREW NETWORK RECORD // AUTHORIZED ACCESS");
   count.textContent = "RECORD OPEN";
 
   const facts = Object.entries(x.facts || {}).map(([k, v]) =>
-    `<div class="fact"><small>${esc(labelFor(k))}</small><strong>${fmt(v)}</strong></div>`).join("");
+    `<div class="fact"><small>${esc(labelFor(k))}</small>${Array.isArray(v) ? `<ul>${v.map(i => `<li>${fmt(i)}</li>`).join("")}</ul>` : `<strong>${fmt(v)}</strong>`}</div>`).join("");
   const reds = (x.redactions || []).map(t => `<div class="redaction-line"><span class="redaction">${fmt(t)}</span></div>`).join("");
   const details = DETAIL_FIELDS.filter(([k]) => x[k]).map(([k, label]) => detailBlock(label, x[k])).join("")
     + (x.sections || []).map(s => detailBlock(s.title.toUpperCase(), s.items || s.text)).join("");
@@ -327,7 +327,7 @@ function doSearch(q) {
   if (!q) { route(); return; }
   const r = all().filter(x => JSON.stringify(x).toLowerCase().includes(q));
   setActiveNav("");
-  setBreadcrumb([["DATABASE", "#/"], ["SEARCH"]]);
+  setBreadcrumb([["DATAPAD", "#/"], ["SEARCH"]]);
   setTitle("SEARCH RESULTS", `${r.length} matching record(s).`);
   count.textContent = `${r.length} HITS`;
   content.innerHTML = `<div class="section">QUERY // ${esc(q.toUpperCase())}</div>` +

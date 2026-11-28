@@ -1,4 +1,4 @@
-/* NEXUS Datapad
+/* WARDEN Datapad
    Fonts: D-DIN and D-DIN Condensed by Datto, SIL Open Font License (fonts/OFL.txt).
    D-DIN Condensed = interface (headings, labels, badges, nav, IDs). D-DIN = reading text. */
 
@@ -177,6 +177,7 @@ main { max-width: 1280px; width: 100%; padding: 24px 45px 35px; margin: 0 auto; 
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; margin: 10px 0 22px; }
 .fact { border: 1px solid var(--line); padding: 10px; background: #0b0f0f; }
 .fact small { display: block; color: var(--muted); font: 12px var(--ui); letter-spacing: 1.5px; margin-bottom: 5px; }
+.fact ul { margin: 0; padding-left: 16px; font: 16px var(--ui); letter-spacing: 1px; color: #c4cdc7; line-height: 1.5; }
 .fact strong { font: 16px var(--ui); letter-spacing: 1px; font-weight: 400; color: #c4cdc7; }
 
 .detail { border-left: 2px solid #38423e; padding-left: 14px; margin: 15px 0; }
