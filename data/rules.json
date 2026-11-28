@@ -1,0 +1,1015 @@
+[
+  {
+    "id": "checks-and-saves",
+    "name": "Checks & Saves",
+    "subtitle": "Rolling Under on d100",
+    "recordId": "REF-CHK-090",
+    "desc": "Source: Player's Survival Guide pp.17-19.",
+    "body": [
+      {
+        "h": "The Roll"
+      },
+      {
+        "list": [
+          "**Stat Check**: roll d100 under the relevant Stat (Strength, Speed, Intellect, Combat) when you act and failure would cost a lot.",
+          "**Save**: roll d100 under the relevant Save (Sanity, Fear, Body) to resist danger or trauma.",
+          "Any failed Check or Save: gain 1 Stress.",
+          "**90-99 always fails.**",
+          "Skills add +10 (Trained), +15 (Expert) or +20 (Master) before you roll."
+        ]
+      },
+      {
+        "h": "Criticals"
+      },
+      {
+        "list": [
+          "Any doubles (00, 11, 22 ... 99) is a Critical.",
+          "Critical Success: something very good happens.",
+          "Critical Failure: something bad happens, and you must make a {{stress-and-panic|Panic Check}}."
+        ]
+      },
+      {
+        "h": "Advantage and Disadvantage"
+      },
+      {
+        "p": "**[+]** roll twice and keep the best. **[-]** roll twice and keep the worst. Works on any roll, including Damage and Panic. [+] and [-] cancel out."
+      }
+    ]
+  },
+  {
+    "id": "stress-and-panic",
+    "name": "Stress & Panic",
+    "subtitle": "Stress, Rest and the Panic Table",
+    "recordId": "REF-STR-091",
+    "desc": "Source: Player's Survival Guide pp.20-21.",
+    "body": [
+      {
+        "h": "Stress"
+      },
+      {
+        "list": [
+          "Gain 1 Stress per failed Check or Save. Some places and entities inflict Stress too.",
+          "Maximum Stress is 20. Stress above 20 reduces the most relevant Stat or Save instead.",
+          "**Rest Save**: in a relatively safe place, roll your worst Save. On a success, reduce Stress by the ones digit rolled. On a failure, gain 1 Stress. Leisure (drinking, prayer, and so on) gives [+]."
+        ]
+      },
+      {
+        "h": "Panic Check"
+      },
+      {
+        "p": "Roll d20. Roll **greater than** your current Stress to keep it together. Roll equal to or under it and you Panic: look up the number rolled below. You always make one on a Critical Failure. The Warden may call for one when a crewmember dies, when facing something horrifying, or when all hope is lost."
+      },
+      {
+        "table": {
+          "head": [
+            "d20",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1",
+              "ADRENALINE RUSH. [+] on all rolls for 2d10 min. Reduce Stress by 1d5."
+            ],
+            [
+              "2",
+              "NERVOUS. Gain 1 Stress."
+            ],
+            [
+              "3",
+              "JUMPY. Gain 1 Stress. All Close crewmembers gain 2 Stress."
+            ],
+            [
+              "4",
+              "OVERWHELMED. [-] on all rolls for 1d10 min. Minimum Stress +1."
+            ],
+            [
+              "5",
+              "COWARD. Condition: Fear Save to engage in violence, otherwise flee."
+            ],
+            [
+              "6",
+              "FRIGHTENED. Condition: when encountering what frightened you, Fear Save [-] or gain 1d5 Stress."
+            ],
+            [
+              "7",
+              "NIGHTMARES. Condition: [-] on Rest Saves."
+            ],
+            [
+              "8",
+              "LOSS OF CONFIDENCE. Condition: choose one Skill and lose its bonus."
+            ],
+            [
+              "9",
+              "DEFLATED. Condition: whenever a Close crewmember fails a Save, gain 1 Stress."
+            ],
+            [
+              "10",
+              "DOOMED. Condition: all Critical Successes become Critical Failures."
+            ],
+            [
+              "11",
+              "SUSPICIOUS. For a week, whenever someone joins the crew, Fear Save or gain 1 Stress."
+            ],
+            [
+              "12",
+              "HAUNTED. Condition: something visits you at night, in dreams, at the corner of your eye... and soon makes demands."
+            ],
+            [
+              "13",
+              "DEATH WISH. For 24 hrs, on meeting a stranger or known enemy, Sanity Save or attack them immediately."
+            ],
+            [
+              "14",
+              "PROPHETIC VISION. Intense hallucination of an impending terror. Minimum Stress +2."
+            ],
+            [
+              "15",
+              "CATATONIC. Unresponsive for 2d10 min. Reduce Stress by 1d10."
+            ],
+            [
+              "16",
+              "RAGE. [+] on all Damage rolls for 1d10 hrs. All crewmembers gain 1 Stress."
+            ],
+            [
+              "17",
+              "SPIRALING. Condition: Panic Checks at [-]."
+            ],
+            [
+              "18",
+              "COMPOUNDING PROBLEMS. Roll twice on this table. Minimum Stress +1."
+            ],
+            [
+              "19",
+              "HEART ATTACK / SHORT CIRCUIT (androids). Max Wounds -1. [-] on all rolls for 1d10 hrs. Minimum Stress +1."
+            ],
+            [
+              "20",
+              "RETIRE. Roll up a new character."
+            ]
+          ]
+        }
+      },
+      {
+        "p": "Conditions last until treated."
+      }
+    ]
+  },
+  {
+    "id": "combat",
+    "name": "Combat",
+    "subtitle": "Rounds, Range, Damage and Armor",
+    "recordId": "REF-CBT-092",
+    "desc": "Source: Player's Survival Guide pp.26-28.",
+    "body": [
+      {
+        "h": "Rounds"
+      },
+      {
+        "list": [
+          "A round is about 10 seconds. Everyone declares, everyone commits, and the Warden resolves all actions at once.",
+          "Each round: move within Close Range and do one thing (attack, reload, bandage, open an airlock, use a terminal...). If you only run, you can move within Long Range.",
+          "Surprise: Fear Save. Those who fail can't react until next round."
+        ]
+      },
+      {
+        "table": {
+          "head": [
+            "Range",
+            "Distance"
+          ],
+          "rows": [
+            [
+              "Adjacent",
+              "Under 1m. It can touch you."
+            ],
+            [
+              "Close",
+              "About 5-10m. It can get to you."
+            ],
+            [
+              "Long",
+              "About 20-100m. You can shoot it."
+            ],
+            [
+              "Extreme",
+              "Over 100m. You can hear them scream."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Attacks and Armor"
+      },
+      {
+        "list": [
+          "Attack: Combat Check. On a success, roll Damage and subtract it from the target's Health. On a failure, the situation gets worse and you gain 1 Stress.",
+          "**Armor (AP)**: ignore any hit whose Damage is less than AP. A hit equal to or above AP destroys the armor, and the remaining Damage goes through.",
+          "**Anti-Armor (AA)** weapons ignore and destroy armor.",
+          "**Damage Reduction (DR)** is always subtracted first.",
+          "Cover works like armor: Insignificant AP 5, Light AP 10, Heavy AP 20 and DR 5."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wounds-and-death",
+    "name": "Wounds, Death & Healing",
+    "subtitle": "When Health Runs Out",
+    "recordId": "REF-WND-093",
+    "desc": "Source: Player's Survival Guide pp.28-29, 32, 34.",
+    "body": [
+      {
+        "h": "Wounds"
+      },
+      {
+        "list": [
+          "At 0 Health, gain a Wound and roll d10 on the Wounds Table for the damage type. Then reset Health to max, minus any leftover Damage.",
+          "Reaching your Max Wounds triggers a Death Save.",
+          "**Bleeding**: 1 Damage per round per point, cumulative. Ignores armor and DR. Lasts until stopped."
+        ]
+      },
+      {
+        "table": {
+          "head": [
+            "d10",
+            "Severity"
+          ],
+          "rows": [
+            [
+              "0",
+              "Flesh Wound"
+            ],
+            [
+              "1-4",
+              "Minor Injury"
+            ],
+            [
+              "5-6",
+              "Major Injury"
+            ],
+            [
+              "7-8",
+              "Lethal Injury: Death Save in 1d10 rounds unless treated"
+            ],
+            [
+              "9",
+              "Fatal Injury: Death Save"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Death Save"
+      },
+      {
+        "p": "The Warden rolls it hidden. Someone has to spend a turn checking vitals to find out the result."
+      },
+      {
+        "h": "Healing"
+      },
+      {
+        "list": [
+          "Short-term: once per day, after 6+ hours of rest, make a Body Save. On a success, Health resets to max. Wounds remain.",
+          "Wounds, Conditions and lost Stats need medical treatment (medpods, surgery, therapy)."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-bends",
+    "name": "The Bends",
+    "subtitle": "Prolonged Exposure to THE DEEP",
+    "recordId": "REF-BND-094",
+    "desc": "A condition that comes from prolonged exposure to THE DEEP and its denizens. It causes humans to believe they are androids with implanted memories. {{arkady}} is slowly losing himself to it.",
+    "body": [
+      {
+        "h": "Your Bends Score"
+      },
+      {
+        "list": [
+          "Gained the first time you enter THE DEEP. It starts at 5, or 0 if you still have your original Trinket from character creation.",
+          "+1d10 every time you enter THE DEEP, and for every 24 hours you stay inside.",
+          "-1d5 for every week spent away from THE DEEP.",
+          "It can never drop below 5, unless you have never lost your original Trinket. **Don't lose it.**"
+        ]
+      },
+      {
+        "h": "Bends Checks"
+      },
+      {
+        "p": "The Warden may call for a Bends Check. Roll d100. If you roll **under** your Bends score, something happens."
+      },
+      {
+        "h": "Relief"
+      },
+      {
+        "p": "{{the-sacrament|The Sacrament}}, performed by {{noriko}} in the Chapel aboard THE BELL, can heal up to 1d10 Bends at a time, at the cost of an equal amount of Stress."
+      }
+    ]
+  },
+  {
+    "id": "zero-g",
+    "name": "Zero-G",
+    "subtitle": "Moving Without Gravity",
+    "recordId": "REF-ZRG-095",
+    "desc": "Much of THE DEEP lacks artificial gravity, and THE BELL has none at all.",
+    "body": [
+      {
+        "list": [
+          "Rolls are only needed when the stakes are high.",
+          "Anyone with the Zero-G Skill moves freely. Anyone without it has [-].",
+          "Momentum doesn't go anywhere. It has to be cancelled.",
+          "Up and down are relative: think “towards the floor” and “towards the ceiling.”",
+          "In a pinch, pressurized gas can be used to speed up or slow down."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hacking",
+    "name": "Hacking",
+    "subtitle": "Doors, Terminals and Networks",
+    "recordId": "REF-HCK-096",
+    "desc": "Source: Player's Survival Guide and the Hacker's Handbook. Hacking is an Expert Skill (+15); it requires Computers.",
+    "body": [
+      {
+        "h": "Simple Hacks"
+      },
+      {
+        "p": "A single door, airlock or terminal is one Intellect (Hacking) Check. Success opens it."
+      },
+      {
+        "h": "Networks"
+      },
+      {
+        "p": "Bigger targets are Networks of connected Nodes (access points, data storage, routers, firewalls, infrastructure controls, uplinks, terminals). The Warden tells you each node's Security level."
+      },
+      {
+        "table": {
+          "head": [
+            "Security",
+            "To get in"
+          ],
+          "rows": [
+            [
+              "Unsecured",
+              "Free. No check."
+            ],
+            [
+              "Secured",
+              "Hacking Check."
+            ],
+            [
+              "Hardened",
+              "Hacking Check at [-]."
+            ],
+            [
+              "Encrypted",
+              "Can't be hacked. You need the Private Encryption Key (PEK) of a user with access."
+            ]
+          ]
+        }
+      },
+      {
+        "p": "A failed Hacking Check makes the network respond. Responses range from warnings and lockouts to blackouts and armed response teams."
+      },
+      {
+        "h": "User Accounts"
+      },
+      {
+        "p": "Stolen or extorted credentials (password, ID badge, PEK) skip the Hacking Check but are limited to that account's permissions: Guest, Employee, Admin or Super User. Crewmembers without Hacking can still help this way."
+      },
+      {
+        "house": "A deck's or wristcomm's Software Slots are how many single-use programs (CoyBoy, Icebreaker, Keylogger, Maze, Ripper2, Xmap) you can have installed on it at once.",
+        "title": "HOUSE RULE // SOFTWARE SLOTS"
+      },
+      {
+        "house": "Hacking a node, using a piece of software, or bypassing security takes 1 round (about 10 seconds). Items with a listed duration (Snatcher 1d10 rounds, Keylogger 1d5 rounds, Ripper2 3d10 rounds) use that instead.",
+        "title": "HOUSE RULE // TIME PER ACTION"
+      }
+    ]
+  },
+  {
+    "id": "station-law",
+    "name": "Station Law & Fees",
+    "subtitle": "Prospero's Dream",
+    "region": "prosperos-dream",
+    "recordId": "REF-STA-097",
+    "desc": "Source: A Pound of Flesh p.4 and inside cover. See {{prosperos-dream}}.",
+    "body": [
+      {
+        "h": "Arrival"
+      },
+      {
+        "list": [
+          "Class-III or smaller ships enter the Dry Dock. Class-IV or larger moor at the piers and are shuttled in.",
+          "Your manifest must be up to date. Discrepancies can mean invasive searches, impounding, or arrest.",
+          "Disembarking crews go through a Clean Room: a Q-Team strip-searches and sprays you with disinfectant (4 Stress).",
+          "You get an O2 credstick: wallet, passport and locator. Preload it with credits. Debts, purchases, taxes and fees are deducted automatically, daily.",
+          "If you only want to refuel, you don't pay the docking fee, but you can't disembark."
+        ]
+      },
+      {
+        "h": "The Laws"
+      },
+      {
+        "list": [
+          "Have your O2 credstick on you at all times. Your movements are tracked.",
+          "**Contraband**: laser cutters, explosives, signal jammers, contagious bioweapons, EMP tech. The list is subject to change.",
+          "You can keep non-hull-piercing weapons. Anything else goes in a rented locker, keyed to your fingerprint. Don't lose it.",
+          "Don't enter unauthorized areas, particularly {{the-choke|The Choke}}."
+        ]
+      },
+      {
+        "p": "Everything else is left to the parties involved, and street justice is pervasive. Breaches of the Dream's laws are handled by {{tempest-company|Tempest Company}} and {{the-court|The Court}}. Anyone who can't pay the fees or gets arrested is sent to The Court for trial by combat. Losing means death or The Choke."
+      },
+      {
+        "h": "Fees"
+      },
+      {
+        "table": {
+          "head": [
+            "Item",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "Docking fee",
+              "1kcr, plus 10kcr/week"
+            ],
+            [
+              "Impounded ship",
+              "Ship Class x 1kcr per day impounded"
+            ],
+            [
+              "Oxygen tax",
+              "10cr/day/person. 50cr/day/person during major events (like a big night at The Court)"
+            ],
+            [
+              "Seller's license",
+              "2kcr. Without it you can only buy, not sell"
+            ],
+            [
+              "Weapon locker",
+              "1cr/day/weapon. All hull-breaching weapons must be locked up"
+            ],
+            [
+              "Bribes",
+              "Minor: 2d10 x 10cr. Major: 2d10 x 10kcr"
+            ],
+            [
+              "Refueling",
+              "1d5 x the Shipbreaker's Toolkit price, re-rolled monthly"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "cybermods",
+    "name": "Cybermods",
+    "subtitle": "Cyberware, Slickware, Overclocking and Reaping",
+    "region": "prosperos-dream",
+    "recordId": "REF-CYB-098",
+    "desc": "Source: A Pound of Flesh pp.16-19. Catalogs and prices: {{chop-shop|The Chop Shop}} and {{ice-box|The Ice Box}}.",
+    "body": [
+      {
+        "h": "Slots"
+      },
+      {
+        "list": [
+          "**Cyberware** is hardware installed in your body. You have 1 slot per 10 points of Strength (rounded down).",
+          "**Slickware** is software installed in your brain through a Slicksocket. You have 1 slot per 10 points of Intellect (rounded down).",
+          "Installing more than you have slots makes you Overclocked (below)."
+        ]
+      },
+      {
+        "h": "Installing"
+      },
+      {
+        "list": [
+          "**Cyberware** at a professional clinic: Body Save [+]. Failure: installed, but take Xd10 DMG (X = slots) and roll a Malfunction. Critical Failure: your body rejects it; roll a Mutation and make a Panic Check. Critical Success: also reduce Stress by 1d5.",
+          "**Slickware** at a professional Slickbay: Sanity Save [+]. Failure: installed, but gain Stress equal to its slots. Critical Failure: lose Sanity equal to its slots, roll a Malfunction, and make a Panic Check. Critical Success: also reduce Stress by 1d5.",
+          "**Amateur installation**: the Save is at [-], but you can add the installer's relevant Skill.",
+          "**Recovery**: 1 week per slot (doubled for amateur installs), with [-] on all actions meanwhile.",
+          "**Custom mods**: any weapon, armor or equipment at 10x its base cost. Armor takes 1 slot per 2 AP. Handguns 1 slot, rifles 2, larger 3+."
+        ]
+      },
+      {
+        "h": "Malfunctions (d100)"
+      },
+      {
+        "table": {
+          "head": [
+            "d100",
+            "Malfunction"
+          ],
+          "rows": [
+            [
+              "00-14",
+              "Loud. Squeaks, rings or hums near-constantly. +1 Minimum Stress."
+            ],
+            [
+              "15-29",
+              "Ghastly. People are unnerved by you and stare. +2 Minimum Stress."
+            ],
+            [
+              "30-44",
+              "Irritating. Itches, twitches, chills. Stress reduction is halved."
+            ],
+            [
+              "45-59",
+              "Painful. Chronic pain. Health restoration is halved."
+            ],
+            [
+              "60-74",
+              "Sickly. Body Save reduced by 1d5."
+            ],
+            [
+              "75-89",
+              "Fragile. Breaks down whenever you critically fail a Body Save. Repair costs 10% of base cost."
+            ],
+            [
+              "90",
+              "Knockoff. Whatever the mod does is halved."
+            ],
+            [
+              "91",
+              "Complicated. Come back for another session and pay 10% of base price to get it working."
+            ],
+            [
+              "92",
+              "Finicky. Needs 1d10kcr of repairs every 1d10 months."
+            ],
+            [
+              "93",
+              "Poor Fit. Takes one more slot than it should."
+            ],
+            [
+              "94",
+              "Traumatizing. Forget a random Skill."
+            ],
+            [
+              "95",
+              "Interference. Disrupts working electronics in Close Range."
+            ],
+            [
+              "96",
+              "Underpowered. Needs a permanent 1-slot battery pack (2kcr)."
+            ],
+            [
+              "97",
+              "Poorly Designed. Breaks down permanently in 2d10 days."
+            ],
+            [
+              "98",
+              "Mutation. Roll a random Mutation."
+            ],
+            [
+              "99",
+              "Lemon. Roll twice and combine."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Cybermod Panic Table (d20)"
+      },
+      {
+        "p": "The Warden may use this instead of the normal Panic Table when your mods are involved."
+      },
+      {
+        "table": {
+          "head": [
+            "d20",
+            "Result"
+          ],
+          "rows": [
+            [
+              "1",
+              "Endorphin Flood. Reduce 1d5 Stress."
+            ],
+            [
+              "2",
+              "Biofeedback. Regain 2d10 Health."
+            ],
+            [
+              "3",
+              "Uplift. Gain a random Skill for 1d10 days."
+            ],
+            [
+              "4-5",
+              "Glitch. Sanity Save or 1d5 Stress."
+            ],
+            [
+              "6-7",
+              "Out of Batteries. All mods stop working unless hooked to a power source."
+            ],
+            [
+              "8-9",
+              "Power Surge. Take Xd10 DMG (X = slots installed)."
+            ],
+            [
+              "10-11",
+              "Shutdown. A random mod stops working until repaired."
+            ],
+            [
+              "12-13",
+              "Reboot. Forget the last 1d10 days."
+            ],
+            [
+              "14-15",
+              "Immune Response. Reduce your total slots by 1."
+            ],
+            [
+              "16-17",
+              "Overload. A random mod explodes for Xd10 DMG (X = its slots)."
+            ],
+            [
+              "18",
+              "Mindwipe. Forget a random Skill."
+            ],
+            [
+              "19",
+              "Loss of Humanity. Fear Saves made in your presence are at [-]."
+            ],
+            [
+              "20",
+              "I, Robot. In 1d10 rounds the mod takes over and the Warden controls you."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Overclocking"
+      },
+      {
+        "p": "Each mod beyond your slot limit (including slots lost when a Stat drops) raises your Overclock Level by 1. Effects are cumulative. Overclocked mods cost 2x and their installation Body Saves are at [-]. Removing the mod lowers the level again."
+      },
+      {
+        "table": {
+          "head": [
+            "Level",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "1",
+              "+1 Minimum Stress."
+            ],
+            [
+              "2",
+              "Unnerving: gain the Android Trauma Response (others near you have [-] on Fear Saves). Androids give everyone around them 1 Stress whenever they fail a Fear Save."
+            ],
+            [
+              "3",
+              "+2 Minimum Stress."
+            ],
+            [
+              "4",
+              "Removed: no more Fear Saves, and no Panic Checks for seeing others die or Panic, or for hopelessness."
+            ],
+            [
+              "5",
+              "Less than human. The machine is in control. The Warden takes over your character."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Reaping"
+      },
+      {
+        "p": "Mods can be bought, sold and stolen. Removing one from a living, willing host takes an Intellect Check (Surgery, Jury-Rigging or Cybernetics) from the reaper and a Body Save from the host. One failure: the mod comes out, but the host takes Xd10 DMG (X = its slots). Both fail: Xd10 DMG and the mod stays. A Critical Failure on either means a Cybermod Panic Check. Only 15% of people killed in combat have reapable mods, unless extreme care is taken. Reaper fences pay 25% of list price."
+      }
+    ]
+  },
+  {
+    "id": "tempest-ranks",
+    "name": "Tempest Co. Ranks",
+    "subtitle": "Joining and Rising in Tempest Company",
+    "region": "prosperos-dream",
+    "recordId": "REF-TMP-099",
+    "desc": "Source: A Pound of Flesh pp.28-29. See {{tempest-company}} and {{tempest-hq}}.",
+    "body": [
+      {
+        "h": "Joining"
+      },
+      {
+        "p": "Take one job from the Tempest Co. mission list (at [-]), complete it, and donate all the credits earned to the Company. You're then a Rank 1 Probie with full standing."
+      },
+      {
+        "h": "Promotion and Demotion"
+      },
+      {
+        "list": [
+          "To rank up, complete a number of missions equal to the next rank (R5 to R6 takes 6 successful missions).",
+          "You're demoted after failing missions equal to your current rank, or losing soldiers equal to 3x your rank.",
+          "Members kick back 10% of all credits earned to the Company as dues.",
+          "Missions are assigned from the Tempest mission table (1d10 + your rank)."
+        ]
+      },
+      {
+        "table": {
+          "head": [
+            "Rank",
+            "Title",
+            "Salary",
+            "Benefits (cumulative)"
+          ],
+          "rows": [
+            [
+              "R0",
+              "Recruit: do 1 job and donate all the pay",
+              "1kcr",
+              "None."
+            ],
+            [
+              "R1",
+              "Probie: assigned to a fireteam with an R6+ CO",
+              "1.5kcr",
+              "Mission table access at [-]."
+            ],
+            [
+              "R2-R5",
+              "Operator: full-fledged member",
+              "2kcr",
+              "+100cr monthly salary per rank. Mission table access."
+            ],
+            [
+              "R6-R7",
+              "Squad Leader: leads 1 squad (2 fireteams of 5)",
+              "3kcr",
+              "+1 Expert Skill. Mercs you hire gain +10 Loyalty."
+            ],
+            [
+              "R8-R9",
+              "Armored Trooper: elite drop soldiers and deep recon",
+              "5kcr",
+              "Exosuit. +1 Expert Skill. Always in high demand."
+            ],
+            [
+              "R10",
+              "Platoon Commander: leads 3 squads and a Troopship",
+              "6kcr",
+              "Command Skill. Hire Mercs at 75% off. Assign missions to R2 squads for profit."
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "id": "living-on-the-dream",
+    "name": "Living on the Dream",
+    "subtitle": "Cost of Living and Establishments",
+    "region": "prosperos-dream",
+    "recordId": "REF-LIV-100",
+    "desc": "Source: A Pound of Flesh pp.42-43. The Dream is a giant metropolis with hundreds of establishments. Directions from strangers cost 10cr, a day of oxygen.",
+    "body": [
+      {
+        "h": "Basic Living Expenses"
+      },
+      {
+        "table": {
+          "head": [
+            "Lifestyle",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "Squalor",
+              "10cr/day. Tempest Co. will throw you in The Choke if they find you."
+            ],
+            [
+              "Borderline",
+              "50cr/day. Can eat, breathe, sleep."
+            ],
+            [
+              "Citizen",
+              "100cr/day. Move about comfortably."
+            ],
+            [
+              "Decadent",
+              "300cr/day. Go wherever you want, do whatever you want."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Establishments"
+      },
+      {
+        "table": {
+          "head": [
+            "Establishment",
+            "Prices and notes"
+          ],
+          "rows": [
+            [
+              "Biovend",
+              "1cr/dose. Body Save or 1 DMG."
+            ],
+            [
+              "Ramen House",
+              "2cr/bowl. Open 24 hours."
+            ],
+            [
+              "Chai Room",
+              "5cr/cup. +50cr for hallucinogenic tea (Body Save [-])."
+            ],
+            [
+              "Teamster Bar",
+              "1cr draft beer. Union card required."
+            ],
+            [
+              "Burger Joint",
+              "20cr combo meal. Only real meat on the station."
+            ],
+            [
+              "Gay Bar",
+              "30cr cover. Body Save [-] or a hangover in the morning."
+            ],
+            [
+              "Cabaret",
+              "200cr cover plus drinks. Shows run 1-2 hours."
+            ],
+            [
+              "Mahjong Club",
+              "500cr buy-in. No androids allowed."
+            ],
+            [
+              "Holocade",
+              "10cr/hour. Win tickets for prizes."
+            ],
+            [
+              "Solarian Garden",
+              "10cr suggested donation. Reduce 1 Stress (max 1/month)."
+            ],
+            [
+              "Drag Show",
+              "35cr cover. 2d100cr in tips."
+            ],
+            [
+              "Slickbooth",
+              "10cr/minute or 50cr/hour. Install slicks, visit Slickworlds."
+            ],
+            [
+              "Street Surgeon",
+              "[+] on Rest Saves, but failure causes 2d10 DMG."
+            ],
+            [
+              "Mod Repair",
+              "Minor repair 10% of list price; major 25%."
+            ],
+            [
+              "Plastic Surgeon",
+              "Most surgeries 5kcr. Body Save or 1d5 Stress."
+            ],
+            [
+              "Acupuncturist",
+              "100cr. Reduce 1 Stress (max 1/month)."
+            ],
+            [
+              "Reaper Fence",
+              "Buys reaped mods for 25% of list price."
+            ],
+            [
+              "Sleeve Storage",
+              "500cr/month."
+            ],
+            [
+              "Ration Line",
+              "1 free ration/day. The line takes 1d5 hours."
+            ],
+            [
+              "Pawn Shop",
+              "Buys items at 1d5 x 10% of list price."
+            ],
+            [
+              "Outfitter",
+              "Clothing and standard equipment."
+            ],
+            [
+              "Armory",
+              "30% chance a given weapon is in stock."
+            ],
+            [
+              "Mining Supplies",
+              "Laser cutters, survey kits, etc. 20% Union discount."
+            ],
+            [
+              "Android Rental",
+              "500cr/week. One Trained Skill."
+            ],
+            [
+              "Hostel",
+              "1cr/night. Expect trouble."
+            ],
+            [
+              "Capsule Hotel",
+              "100cr/night. Rest Saves at [-]."
+            ],
+            [
+              "Arco-op",
+              "500cr/month plus 20 hours of co-op work a week."
+            ],
+            [
+              "Apartment",
+              "1d5kcr/month to rent; 1d10 x 100kcr to buy."
+            ],
+            [
+              "Penthouse",
+              "10kcr/month; 1d10mcr to buy. Rest Saves at [+]."
+            ],
+            [
+              "I-Ching Oracle",
+              "90cr. Sanity Save: success grants 1 free re-roll this session."
+            ],
+            [
+              "Lumatat Shop",
+              "500cr/hour. Spot 1d10 hours; full sleeve 50 hours; back 90 hours."
+            ],
+            [
+              "Palm Reader",
+              "25cr. Sanity Save: success grants 1 re-roll this session."
+            ],
+            [
+              "Bathhouse",
+              "100cr/month membership. Reduce 1d5 Stress (max 1/month)."
+            ],
+            [
+              "Solarian Shrine",
+              "1cr offering. 1%: [+] on one roll in the next 24 hours."
+            ],
+            [
+              "Novo Bar",
+              "Golyanovo II Bratva hangout. Droogs only."
+            ],
+            [
+              "Strip Club",
+              "50cr cover, 20cr lap dance. Reduce Stress by 1 (max 1/month)."
+            ],
+            [
+              "Opium Den",
+              "1kcr/hit. Reduce Stress by 1d10 (max 1/month). Highly addictive."
+            ],
+            [
+              "Fight Club",
+              "10cr cover, 200cr/month. You fight on your first night: Body Save or 2d10 DMG."
+            ],
+            [
+              "BDSM Dungeon",
+              "75cr cover. Dress code enforced."
+            ],
+            [
+              "Freak Show",
+              "100cr cover. Rare and strange cybernetic mutations."
+            ],
+            [
+              "Shooting Range",
+              "200cr/month. Combat Check: success grants [+] on 1d5 future Combat Checks (max 1/month)."
+            ],
+            [
+              "Piloting Slicksim",
+              "2kcr/month. Each month counts as two months of Piloting training."
+            ],
+            [
+              "Boxing Gym",
+              "50cr/month. Strength Check: success grants [+] on 1d5 future Strength Checks (max 1/month)."
+            ],
+            [
+              "Teamster Certification",
+              "6 months of Union jobs at 2kcr/month earns a Union card."
+            ],
+            [
+              "Meditation Center",
+              "10cr suggested donation. 1d10 Stress relieved on first visit, 1 after that (max 1/month)."
+            ],
+            [
+              "Shinken-Ri Dojo",
+              "6 years of training and 250kcr of materials earns the Master Skill “God Fist.”"
+            ],
+            [
+              "Tempest Outpost",
+              "Tempest R0 Recruits in training."
+            ],
+            [
+              "Shuttle Dock",
+              "Quick travel across the station. 50cr a ride."
+            ],
+            [
+              "Fuel Depot",
+              "Massive fuel reserves, piped to the Dry Dock. 20% discount for Teamsters."
+            ],
+            [
+              "Warp Core Vault",
+              "Warp cores 50kcr each; each fuels a single Jump."
+            ]
+          ]
+        }
+      }
+    ]
+  }
+]

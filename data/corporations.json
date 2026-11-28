@@ -1,0 +1,245 @@
+[
+  {
+    "id": "cloudbank-synthetics",
+    "name": "CLOUDBANK Synthetics",
+    "subtitle": "Synthetic Production Corporation",
+    "status": "ACTIVE",
+    "region": "the-deep",
+    "knowledge": "PARTIAL",
+    "recordId": "COR-CLO-030",
+    "facts": {
+      "type": "Synthetic Production Corporation",
+      "facility": "THE DEEP",
+      "operationalStatus": "UNKNOWN"
+    },
+    "desc": [
+      "The corporation that built {{the-deep|THE DEEP}}, formerly the CLOUDBANK Synthetics Production Facility: an android factory and R&D lab. {{monarch}} is its Industrial AI and the “Ruler” of THE DEEP.",
+      "A vinyl banner in the Floor 1 cafeteria still reads: “OVER 50 BILLION SYNTHETICS SOLD!! YOU MADE IT HAPPEN!”"
+    ],
+    "links": [
+      "monarch",
+      "androids",
+      "the-deep",
+      "verified-human-patch"
+    ]
+  },
+  {
+    "id": "tianming-tactical",
+    "name": "Tianming Tactical",
+    "subtitle": "Mercenary Corporation // Blockade Contractor",
+    "status": "ACTIVE",
+    "region": "the-system",
+    "knowledge": "PARTIAL",
+    "recordId": "COR-TIA-033",
+    "facts": {
+      "type": "Mercenary Company",
+      "abbreviation": "TT",
+      "client": "CSPF Quarantine Board",
+      "contract": "Eight years",
+      "headquarters": "Off-system",
+      "fleet": "5 light frigates (Zhuangzi I-V)",
+      "rival": "Tempest Company"
+    },
+    "desc": [
+      "The mercenary company maintaining {{the-blockade}} under an eight-year contract with the CSPF Quarantine Board. Its headquarters operates from a distant system and manages multiple contracts. This mission is not their top priority.",
+      "TT operates five light frigates, the {{zhuangzi-frigates|Zhuangzi I through V}}. Each carries 40 {{troubleshooters}}, 4 officers and 4 crew, plus troopships for deployment. In any given month, between one and five ships are on active station. The rest are deployed elsewhere, undergoing maintenance, or held in reserve due to budget constraints. Blockade strength varies from 40 to 200 Troubleshooters.",
+      "Tianming Tactical essentially controls spacelane security for the system that contains THE DEEP and Prospero's Dream.",
+      "A known rival of {{tempest-company|Tempest Company}}, which runs security aboard Prospero's Dream. Relations between the two are tense."
+    ],
+    "sections": [
+      {
+        "title": "Known Personnel",
+        "items": [
+          "{{kilroy}}: commander of the Troubleshooters"
+        ]
+      }
+    ],
+    "links": [
+      "the-blockade",
+      "troubleshooters",
+      "kilroy",
+      "zhuangzi-frigates",
+      "troubleshooter-troopship",
+      "tempest-company"
+    ]
+  },
+  {
+    "id": "the-blockade",
+    "name": "The Blockade",
+    "subtitle": "Tianming Tactical // Quarantine Cordon",
+    "status": "ACTIVE",
+    "region": "the-system",
+    "knowledge": "PARTIAL",
+    "recordId": "COR-BLO-031",
+    "facts": {
+      "type": "Interdiction Cordon",
+      "contractor": "Tianming Tactical",
+      "client": "CSPF Quarantine Board",
+      "patrol": "Outer rings of the system",
+      "reputation": "CORRUPT"
+    },
+    "desc": [
+      "{{tianming-tactical}}'s frigates patrol the outer rings of the system with one aim: stop movement to and from THE DEEP by any means necessary. Approaching ships are hailed and told to turn around. Runners are chased and fired upon.",
+      "It is a low-priority, budget-constrained contract, and the cordon is riddled with loopholes and corruption. It largely ignores {{the-bell}}."
+    ],
+    "tip": "Word at THE BELL: getting in can be bought. Getting out costs an Artifact, or several million credits.",
+    "links": [
+      "tianming-tactical",
+      "troubleshooters",
+      "kilroy",
+      "zhuangzi-frigates",
+      "the-bell",
+      "the-deep"
+    ]
+  },
+  {
+    "id": "troubleshooters",
+    "name": "Troubleshooters",
+    "subtitle": "Tianming Tactical // Boarding Force",
+    "status": "HOSTILE",
+    "region": "the-system",
+    "knowledge": "PARTIAL",
+    "recordId": "COR-TRO-032",
+    "facts": {
+      "type": "Mercenary Boarding Force",
+      "employer": "Tianming Tactical",
+      "commander": "Cmdr. Rachel Kilroy",
+      "squad": "10-person fireteams",
+      "mission": "[[REDACTED]]"
+    },
+    "desc": [
+      "The Marines to the Blockade's Navy: {{tianming-tactical}}'s boarding force, sent to board THE DEEP itself. Each Zhuangzi frigate carries 40 of them. During raids they fire on all targets, human or otherwise, with no questions asked. As far as they are concerned, any human inside THE DEEP is in breach of the Blockade.",
+      "They wear all-black exosuits. Their voices are amplified and distorted, and their visors shine red in the dark.",
+      "A squad hunted the crew down in Reception. The crew barely survived and escaped back to {{the-bell}} aboard a {{troubleshooter-troopship|Troubleshooter troopship}}. A day later, more Troubleshooters came to the Bell to bring the crew to {{kilroy}}."
+    ],
+    "sections": [
+      {
+        "title": "Observed Loadout",
+        "items": [
+          "Smart rifles",
+          "Combat shotguns",
+          "Pulse rifles",
+          "SMGs and revolvers",
+          "Troopships"
+        ]
+      }
+    ],
+    "links": [
+      "tianming-tactical",
+      "kilroy",
+      "the-blockade",
+      "troubleshooter-troopship",
+      "reception-raid",
+      "kilroy-interrogation",
+      "floor-1"
+    ]
+  },
+  {
+    "id": "golyanovo-bratva",
+    "name": "Golyanovo II Bratva",
+    "subtitle": "“The Novos” // “Yandee's People”",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "COR-GOL-034",
+    "facts": {
+      "type": "Criminal Syndicate",
+      "vor": "Yandee",
+      "muscle": "Tempest Company",
+      "trade": "Sycorax"
+    },
+    "desc": [
+      "The powerful criminal syndicate that operates {{prosperos-dream|Prospero's Dream}}, headed by {{yandee}} and backed by the {{tempest-company|Tempest Mercenary Company}}. Its fortune is the drug Sycorax, supplied by the {{solarian-church|Solarian Church}} and distributed by {{teamsters-32819l|Teamsters Local 32819L}}.",
+      "Its members are Novo Droogs. Novo bars around the station are for Droogs only."
+    ],
+    "links": [
+      "yandee",
+      "tempest-company",
+      "brunhildh",
+      "solarian-church",
+      "teamsters-32819l",
+      "canyonheavy",
+      "prosperos-dream"
+    ]
+  },
+  {
+    "id": "tempest-company",
+    "name": "Tempest Company",
+    "subtitle": "Mercenary Company // Security of Prospero's Dream",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "COR-TEM-035",
+    "facts": {
+      "type": "Mercenary Company",
+      "parent": "Czernobog Private Military Corporation",
+      "commander": "Cmdr. Race Cutter",
+      "strength": "7 platoons: 36 officers, 54 Armored Troopers, 350 Operators, 906 Probies, 85 admin",
+      "rival": "Tianming Tactical"
+    },
+    "desc": [
+      "A detachment of the Czernobog Private Military Corporation, and the muscle of the {{golyanovo-bratva|Golyanovo II Bratva}}. Led by {{cutter|Cmdr. Race Cutter}}. Tempest handles security aboard the Dream: it guards the Sycorax trade, keeps order in the Choke, and eliminates {{yandee}}'s enemies across the sector.",
+      "A known rival of {{tianming-tactical}}. TT controls the system's spacelanes and Tempest controls the station, and relations between them are tense.",
+      "Joining and ranks: {{tempest-ranks}}. Headquarters: {{tempest-hq}}."
+    ],
+    "links": [
+      "cutter",
+      "tempest-hq",
+      "tempest-ranks",
+      "golyanovo-bratva",
+      "tianming-tactical",
+      "prosperos-dream"
+    ]
+  },
+  {
+    "id": "solarian-church",
+    "name": "Evangelical Solarian Church",
+    "subtitle": "Invictus Sol // The Dawn of the Unconquered Sun",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "COR-SOL-036",
+    "facts": {
+      "type": "Religion",
+      "abbreviation": "ESC",
+      "highGardener": "Ukko/Ukka",
+      "seat": "The Farm"
+    },
+    "desc": [
+      "A polytheistic, star-worshipping religion built on the belief that all energy in the universe comes from stars, and that sun worship is the oldest human religion and the one that best ties humanity to its roots. Solarians practice solar astrology, sunbathing meditation, extensive training in agriculture and hydroponics, and the giving of seeds to the poor.",
+      "Anyone can join by accepting a bindi burned into their skull, called a “Sun Spot,” and then growing and keeping a small garden at home, aboard ship or otherwise.",
+      "The Church runs {{the-farm|The Farm}} and supplies Sycorax to the {{golyanovo-bratva|Golyanovo II Bratva}}. Small Solarian gardens and shrines dot the station."
+    ],
+    "tip": "Solarian Morning Prayer: “Let light shine on the afflicted / cast mercy upon the deep / feed the hungry / ransom our prisoners / raise up the sick / banish the dark places.”",
+    "links": [
+      "ukko-ukka",
+      "the-farm",
+      "golyanovo-bratva",
+      "prosperos-dream"
+    ]
+  },
+  {
+    "id": "teamsters-32819l",
+    "name": "Teamsters Local 32819L",
+    "subtitle": "Union // Freight and Engineering",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "PARTIAL",
+    "recordId": "COR-TEA-037",
+    "facts": {
+      "type": "Labor Union",
+      "rep": "Reidmar",
+      "motto": "“No gods, no masters.”"
+    },
+    "desc": [
+      "The union that distributes the Bratva's Sycorax and runs many of the engineering facilities that keep the Dream going. Its union rep is the legendary pilot {{reidmar}}.",
+      "Union card holders drink 1cr draft beer at Teamster bars and get 20% off at fuel depots and mining suppliers. Six months of Union jobs at 2kcr/month earns a card."
+    ],
+    "links": [
+      "reidmar",
+      "loshe",
+      "golyanovo-bratva",
+      "prosperos-dream"
+    ]
+  }
+]

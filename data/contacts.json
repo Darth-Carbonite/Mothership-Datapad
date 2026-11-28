@@ -1,0 +1,421 @@
+[
+  {
+    "id": "arkady",
+    "name": "Arkady",
+    "subtitle": "The First Diver",
+    "status": "ACTIVE",
+    "region": "the-deep",
+    "knowledge": "KNOWN",
+    "recordId": "CON-ARK-001",
+    "facts": {
+      "role": "Retired Diver // Keeper of THE BELL",
+      "location": "THE BELL",
+      "clearance": [
+        "The Bell",
+        "The Deep",
+        "The Blockade"
+      ]
+    },
+    "desc": [
+      "Retired due to age and injury. Keeps the habitation module of {{the-bell}} orderly for Divers passing through. Hails every approaching ship and spacewalks the docking umbilical out to it himself, and ferries crews to THE DEEP aboard his shuttle, {{the-acheron|the Acheron}}.",
+      "Slowly losing himself to {{the-bends|the Bends}}."
+    ],
+    "voice": "Gruff, drowsy, Russian accent.",
+    "manner": "Paternalistic, charismatic. Prone to fits of obsession and paranoia regarding {{monarch}}.",
+    "offers": [
+      "Runs the Lost & Found aboard THE BELL: scavenged gear at 10x markup.",
+      "Buys logic cores for 1kcr each.",
+      "Currently holding the crew's {{tiny-purple-crystals}} so {{kilroy}} doesn't find them."
+    ],
+    "canTalkAbout": [
+      "How to get around THE DEEP",
+      "Where things generally are",
+      "Who Monarch is",
+      "How the facility came to be this way"
+    ],
+    "notes": [
+      "Wears a patch reading: “CLOUDBANK SYNTHETIC PRODUCTION FACILITY VERIFIED HUMAN”. See {{verified-human-patch}}."
+    ],
+    "links": [
+      "the-bell",
+      "the-deep",
+      "monarch",
+      "cloudbank-synthetics",
+      "verified-human-patch",
+      "tiny-purple-crystals"
+    ]
+  },
+  {
+    "id": "noriko",
+    "name": "Noriko",
+    "subtitle": "Witness of Something Great and Terrible",
+    "status": "ACTIVE",
+    "region": "the-deep",
+    "knowledge": "PARTIAL",
+    "recordId": "CON-NOR-002",
+    "facts": {
+      "role": "Minotaur Devotee",
+      "location": "THE BELL // THE CHAPEL",
+      "clearance": "FIELD"
+    },
+    "desc": [
+      "No one is sure where she came from, but she had an information encounter with {{minotaur|the Minotaur}}, and since then it is almost all she talks about.",
+      "Tends the floating LED candles that are the only light inside THE BELL. Spends most of her time in the Garden of Utnapishtim."
+    ],
+    "voice": "Cheery and bright.",
+    "manner": "Earnestly friendly, despite an air of automatic suspicion.",
+    "offers": [
+      "Performs {{the-sacrament|the Sacrament}} for crewmembers who visit her in the Chapel. The crew has undergone it."
+    ],
+    "canTalkAbout": [
+      "How to navigate {{the-labyrinth|THE LABYRINTH}} without getting lost",
+      "How to find the Minotaur",
+      "The history of {{floor-2|FLOOR 2: EDEN}}",
+      "The [[REDACTED]] and the [[REDACTED]] Androids"
+    ],
+    "links": [
+      "the-bell",
+      "minotaur",
+      "the-sacrament",
+      "the-labyrinth",
+      "floor-2",
+      "noriko-encounter"
+    ]
+  },
+  {
+    "id": "ghost-eater",
+    "name": "Ghost Eater",
+    "subtitle": "Haunted Cyborg Veteran Diver",
+    "status": "ACTIVE",
+    "region": "the-deep",
+    "knowledge": "PARTIAL",
+    "recordId": "CON-GHO-003",
+    "facts": {
+      "role": "Veteran Diver",
+      "location": "THE BELL // THE CHAPEL",
+      "clearance": "UNKNOWN"
+    },
+    "desc": "More machine now than flesh. Clinging to their humanity with a firm grip. Often found kneeling in prayer in the Chapel aboard {{the-bell}}.",
+    "voice": "Cyberware voicebox like a broken radio.",
+    "manner": "Opaque black helmet hides iridescent, multifaceted cybereyes.",
+    "wants": "{{ghosts-in-the-machine}} specimens. Pays with information on THE DEEP.",
+    "deal": "Will show the crew how to crack the secrets of their Artifacts on {{floor-4|Floor 4}}, in exchange for 15% of any profits from those Artifacts. See {{ghost-eater-deal}}.",
+    "links": [
+      "the-bell",
+      "ghost-eater-deal",
+      "ghosts-in-the-machine",
+      "floor-4",
+      "tiny-purple-crystals",
+      "divers"
+    ]
+  },
+  {
+    "id": "kilroy",
+    "name": "Cmdr. Rachel Kilroy",
+    "subtitle": "Troubleshooter Commander // Tianming Tactical",
+    "status": "ACTIVE",
+    "region": "the-system",
+    "knowledge": "PARTIAL",
+    "recordId": "CON-KIL-004",
+    "facts": {
+      "role": "Commanding Officer, Troubleshooters",
+      "employer": "Tianming Tactical",
+      "posting": "THE BLOCKADE",
+      "objectives": "UNKNOWN"
+    },
+    "desc": [
+      "Commander of the {{troubleshooters}}, the boarding force {{tianming-tactical}} deploys to enforce {{the-blockade}}.",
+      "After the crew escaped a Troubleshooter raid on Reception, her troops collected the crew from THE BELL and brought them in for questioning. The interrogation is ongoing. See {{kilroy-interrogation}}."
+    ],
+    "voice": "Serious, direct, slightly urgent.",
+    "manner": "No bullshit.",
+    "notes": [
+      "{{monarch}} has asked the crew to spy on her. See {{monarch-offer}}."
+    ],
+    "links": [
+      "tianming-tactical",
+      "troubleshooters",
+      "the-blockade",
+      "kilroy-interrogation",
+      "reception-raid",
+      "monarch-offer"
+    ]
+  },
+  {
+    "id": "betrayed-diver",
+    "name": "The Betrayed Diver",
+    "subtitle": "Diver Left for Dead",
+    "status": "RELEASED",
+    "region": "the-deep",
+    "knowledge": "PARTIAL",
+    "recordId": "CON-BET-005",
+    "facts": {
+      "found": "FLOOR 1 // Employee Rec Center",
+      "name": "UNKNOWN",
+      "whereabouts": "UNKNOWN"
+    },
+    "desc": [
+      "Found unconscious in an equipment locker in the Employee Rec Center, in a heavily patched vaccsuit with the helmet off.",
+      "On waking, he said that he and his partner had found an Artifact, and that his partner knocked him out and left him for dead. The crew let him go."
+    ],
+    "links": [
+      "betraying-diver",
+      "divers-betrayal",
+      "floor-1",
+      "divers"
+    ]
+  },
+  {
+    "id": "betraying-diver",
+    "name": "The Betraying Diver",
+    "subtitle": "Partner of the Betrayed Diver",
+    "status": "DECEASED",
+    "region": "the-deep",
+    "knowledge": "PARTIAL",
+    "recordId": "CON-BET-006",
+    "facts": {
+      "found": "FLOOR 1",
+      "name": "UNKNOWN",
+      "causeOfDeath": "UNKNOWN"
+    },
+    "desc": "The partner who knocked out the {{betrayed-diver}} and took their Artifact. The crew found the body with a backpack that had a mine strapped to it. Inside the pack: the {{tiny-purple-crystals}}.",
+    "links": [
+      "betrayed-diver",
+      "divers-betrayal",
+      "tiny-purple-crystals",
+      "floor-1"
+    ]
+  },
+  {
+    "id": "yandee",
+    "name": "Yandee",
+    "subtitle": "Vor of the Golyanovo II Bratva",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-YAN-007",
+    "facts": {
+      "role": "Vor (boss)",
+      "organization": "Golyanovo II Bratva",
+      "station": "Prospero's Dream"
+    },
+    "desc": "Head of the {{golyanovo-bratva|Golyanovo II Bratva}}, the syndicate that runs Prospero's Dream. Rose through the ranks of the Bratva's empire by discovering the lucrative Sycorax trade. Backed by {{tempest-company|Tempest Company}}.",
+    "manner": "Methodical.",
+    "links": [
+      "golyanovo-bratva",
+      "tempest-company",
+      "brunhildh",
+      "the-court",
+      "prosperos-dream"
+    ]
+  },
+  {
+    "id": "cutter",
+    "name": "Cmdr. Race Cutter",
+    "subtitle": "Commander of Tempest Company",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-CUT-008",
+    "facts": {
+      "role": "Commander",
+      "organization": "Tempest Company",
+      "base": "Tempest Co. HQ"
+    },
+    "desc": "Established his command as a privateer during the Corp Wars. Widely feared as a salt-the-earth tactician. Tempest Company is the security arm of the Golyanovo II Bratva.",
+    "voice": "Unrelenting.",
+    "links": [
+      "tempest-company",
+      "tempest-hq",
+      "yandee",
+      "the-court"
+    ]
+  },
+  {
+    "id": "brunhildh",
+    "name": "Brunhildh",
+    "subtitle": "Chief Adjudicator of The Court",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-BRU-009",
+    "facts": {
+      "role": "Chief Adjudicator",
+      "organization": "The Court",
+      "weapon": "Modded antique blunderbuss"
+    },
+    "desc": "Retired bounty hunter who oversees {{the-court|The Court}}. {{yandee}}'s fanatic right hand and a feared interrogator. Settled on the Dream for the combat. Carries a modded antique blunderbuss said to be worth 2mcr.",
+    "links": [
+      "the-court",
+      "yandee",
+      "golyanovo-bratva"
+    ]
+  },
+  {
+    "id": "angus",
+    "name": "Angus",
+    "subtitle": "Sysadmin of CANYONHEAVY.market",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-ANG-010",
+    "facts": {
+      "role": "Databroker",
+      "organization": "CANYONHEAVY.market",
+      "aliases": "Ang-Hause, @NG, angryhoss, AnGoose"
+    },
+    "desc": [
+      "Prodigy hacker who runs the sector's most powerful data brokerage, {{canyonheavy|CANYONHEAVY.market}}. Uncle, shepherd and talent agent to its hackers: equipment and talent are bought through him, and anyone who hurts his flock meets swift revenge. Loyal to {{yandee}}.",
+      "Always pays for good information, and always has a lead on work, for a finder's fee of up to 10kcr. Said to know everything about everyone."
+    ],
+    "voice": "Chatty, manic.",
+    "links": [
+      "canyonheavy",
+      "yandee",
+      "the-court",
+      "ice-box"
+    ]
+  },
+  {
+    "id": "reidmar",
+    "name": "Reidmar",
+    "subtitle": "Union Rep, Teamsters Local 32819L",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-REI-011",
+    "facts": {
+      "role": "Union representative",
+      "organization": "Teamsters Local 32819L",
+      "reputation": "Legendary pilot"
+    },
+    "desc": "Union loyalist with a gruff exterior, notoriously impatient. A legendary pilot. Distributes Sycorax to fund Local 32819L's corporate lobbying.",
+    "voice": "Rough.",
+    "links": [
+      "teamsters-32819l",
+      "the-court",
+      "loshe"
+    ]
+  },
+  {
+    "id": "ukko-ukka",
+    "name": "Ukko/Ukka",
+    "subtitle": "High Gardener of Invictus Sol",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-UKK-012",
+    "facts": {
+      "role": "High Gardener",
+      "organization": "Evangelical Solarian Church",
+      "base": "The Farm"
+    },
+    "desc": "Born in {{doptown|Doptown}}, paid off their birth debt, joined the Solarians as a chemist and rose quickly to High Gardener. Leads the guided meditations at The Farm's Sanctuary and donates massive amounts of O2 to the Choke. Coughs.",
+    "links": [
+      "solarian-church",
+      "the-farm",
+      "doptown",
+      "yandee"
+    ]
+  },
+  {
+    "id": "loshe",
+    "name": "Loshe",
+    "subtitle": "Dockmaster",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-LOS-013",
+    "facts": {
+      "role": "Dockmaster",
+      "base": "Dry Dock",
+      "augmentation": "Four-armed exoskeleton"
+    },
+    "desc": "Personally oversees every ship that comes into the {{pd-dry-dock|Dry Dock}}, which makes him a hub of information about who's who aboard the Dream. Wears a four-armed exoskeleton. Protective of the Union and despises corruption.",
+    "voice": "Calm. Always smokes cigars. Drinks Cadre Cola.",
+    "wants": "To keep the dock running smoothly and without injury.",
+    "links": [
+      "pd-dry-dock",
+      "teamsters-32819l",
+      "reidmar"
+    ]
+  },
+  {
+    "id": "sem",
+    "name": "Sem",
+    "subtitle": "Bartender, The Stellar Burn",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-SEM-014",
+    "facts": {
+      "fullName": "Jury Semenov",
+      "base": "Sem's Bar",
+      "augmentation": "Retina scanner in palm"
+    },
+    "desc": "Runs the club level of {{stellar-burn|The Stellar Burn}} and is usually found behind the bar. Buy a drink and Sem will pass on a rumor. Anyone heading up to a private booth in Heaven has their retinas scanned by a cybermod in Sem's palm.",
+    "links": [
+      "stellar-burn",
+      "indyl"
+    ]
+  },
+  {
+    "id": "babushka",
+    "name": "The Babushka",
+    "subtitle": "Cybersurgeon, The Chop Shop",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-BAB-015",
+    "facts": {
+      "role": "Cybersurgeon",
+      "base": "The Chop Shop",
+      "assistant": "Zhenya"
+    },
+    "desc": "Legendary cybersurgeon and hoarder. Intensely private and clinically removed from her patients, but generally has a good heart. Spends close to 20 hours a day in surgery and rarely speaks, letting {{zhenya}} do most of the talking.",
+    "links": [
+      "chop-shop",
+      "zhenya",
+      "cybermods",
+      "ice-box"
+    ]
+  },
+  {
+    "id": "zhenya",
+    "name": "Zhenya",
+    "subtitle": "Holographic AI Assistant",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-ZHE-016",
+    "facts": {
+      "type": "Holographic AI",
+      "form": "A small child",
+      "base": "The Chop Shop"
+    },
+    "desc": "{{babushka|The Babushka}}'s holographic AI assistant, in the form of a small child. Greets visitors, schedules appointments, runs the background checks, and handles all the bedside manner.",
+    "links": [
+      "babushka",
+      "chop-shop"
+    ]
+  },
+  {
+    "id": "indyl",
+    "name": "Indyl",
+    "subtitle": "Procurer, The Ecstacy",
+    "status": "ACTIVE",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-IND-017",
+    "facts": {
+      "role": "Procurer",
+      "base": "The Ecstacy",
+      "bodyguards": "Seraphs of Virtue"
+    },
+    "desc": "Runs The Ecstacy beneath {{stellar-burn|The Stellar Burn}}. Tall and graceful, covered in esoteric motion-tattoos, and staunchly protective of their workers. Indyl's bodyguards, the Seraphs of Virtue, are highly skilled assassins with an 85% clearance rate, available for 2mcr per target.",
+    "links": [
+      "stellar-burn",
+      "sem"
+    ]
+  }
+]
