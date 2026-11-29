@@ -468,7 +468,7 @@
     "subtitle": "Cyberware, Slickware, Overclocking and Reaping",
     "region": "prosperos-dream",
     "recordId": "REF-CYB-098",
-    "desc": "Source: A Pound of Flesh pp.16-19. Catalogs and prices: {{chop-shop|The Chop Shop}} and {{ice-box|The Ice Box}}.",
+    "desc": "Source: A Pound of Flesh pp.16-19. Catalogs and prices: {{cybermod-catalog|Cybermods}} and {{slickware-catalog|Slickware}}.",
     "body": [
       {
         "h": "Slots"
@@ -679,6 +679,10 @@
       {
         "p": "Mods can be bought, sold and stolen. Removing one from a living, willing host takes an Intellect Check (Surgery, Jury-Rigging or Cybernetics) from the reaper and a Body Save from the host. One failure: the mod comes out, but the host takes Xd10 DMG (X = its slots). Both fail: Xd10 DMG and the mod stays. A Critical Failure on either means a Cybermod Panic Check. Only 15% of people killed in combat have reapable mods, unless extreme care is taken. Reaper fences pay 25% of list price."
       }
+    ],
+    "links": [
+      "cybermod-catalog",
+      "slickware-catalog"
     ]
   },
   {

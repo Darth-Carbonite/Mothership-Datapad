@@ -70,6 +70,7 @@ Every record except crew files has a `region` from `meta.regions`: `the-deep` (T
 8. **Locations.** Explored rooms go in the location's `rooms` array (`code`, `name`, `status`: EXPLORED / UNEXPLORED / PRIVATE, `text`). Describe what the crew saw, never hidden contents.
 9. **Rumors.** Only rumors the crew actually heard. `data/rumors.json`: `name` (short title), `subtitle` (source, e.g. "Heard from Ghost Eater"), `quote`, `knowledge: "UNVERIFIED"`, `links`.
 10. **Gear.** Weapons, armor, equipment and hacking gear go in `data/gear.json` (WEAPONS & EQUIPMENT): catalog tables for standard gear, and one record per custom named weapon.
+10. **Augmentations.** Cybermods (cyberware and hardware) and slickware go in `data/augmentations.json` (AUGMENTATIONS): the `cybermod-catalog` and `slickware-catalog` records. Clinics and vendors (The Chop Shop, The Ice Box) link to these catalogs instead of listing mods themselves.
 10. **Items vs Artifacts.** `data/artifacts.json` is only for true Artifacts. Other objects, fixtures and devices go in `data/items.json` (ITEMS & ODDITIES).
 10. **Vessels.** Ships and shuttles go in `data/vessels.json`. Corporations, and the forces and fleets they run, go in `data/corporations.json`.
 11. **Crew.** Update the crew's `status` and `location` facts when they change. When a crewmember or contact dies, set `status` to DECEASED, add `"deceased": true` (which crosses out their card), and log the session.
