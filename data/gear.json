@@ -426,7 +426,7 @@
     "knowledge": "KNOWN",
     "recordId": "GEA-ARM-403",
     "image": false,
-    "desc": "Damage below a suit's AP is ignored; a hit equal to or above it destroys the armor and the rest goes through. See {{combat}}.",
+    "desc": "Damage below a suit's AP is ignored; a hit equal to or above it destroys the armor and the rest goes through. See {{combat}}. Upgrade modules: {{armor-upgrades}}. Slots, charges and repair: {{armor-slots-repair}}.",
     "body": [
       {
         "table": {
@@ -436,6 +436,7 @@
             "AP",
             "O2",
             "Speed",
+            "Slots",
             "Special"
           ],
           "rows": [
@@ -445,6 +446,25 @@
               "1",
               "None",
               "Normal",
+              "0",
+              "—"
+            ],
+            [
+              "Fatigues: Durable military field clothing.",
+              "150cr",
+              "2",
+              "None",
+              "Normal",
+              "0",
+              "—"
+            ],
+            [
+              "Heavy Duty Work Clothes: Reinforced coveralls for industrial work.",
+              "150cr",
+              "2",
+              "None",
+              "Normal",
+              "0",
               "—"
             ],
             [
@@ -453,7 +473,26 @@
               "3",
               "12 hrs",
               "[-]",
+              "1",
               "Includes short-range comms, headlamp, and radiation shielding. Decompression within 1d5 rounds if punctured."
+            ],
+            [
+              "Diver Rig: Standard kit for the Divers of THE BELL.",
+              "6kcr",
+              "4",
+              "6 hrs",
+              "Normal",
+              "1",
+              "Includes mag-boots, a 50m tether winch, headlamp, short-range comms, and a personal locator paired to your dive partner."
+            ],
+            [
+              "Stealth Scout Suit (“Nightjar”): Featherweight infiltration suit.",
+              "22kcr",
+              "4",
+              "1 hr",
+              "Normal",
+              "1",
+              "Built-in Thermal Masking and Sound Dampers (see {{armor-upgrades}}), burst-only comms, and an infrared headlamp. If the suit is destroyed, its masking fails with it."
             ],
             [
               "Hazard Suit: Environmental protection while exploring unknown planets.",
@@ -461,7 +500,26 @@
               "5",
               "1 hr",
               "Normal",
+              "1",
               "Includes air filter, extreme heat/cold protection, hydration reclamation (1L of water lasts 4 days), short-range comms, headlamp, and radiation shielding."
+            ],
+            [
+              "Executive Weave: Armor tailored to pass as Corporate Attire.",
+              "8kcr",
+              "5",
+              "None",
+              "Normal",
+              "1",
+              "A pat-down or casual scan won't spot it. Concealable modules only: a one-handed Weapon Hardpoint at most, no Arm Shield."
+            ],
+            [
+              "Teamster Hardsuit: Heavy EVA work suit.",
+              "15kcr",
+              "6",
+              "12 hrs",
+              "[-]",
+              "2",
+              "Self-sealing: punctures don't cause decompression, only destroying the suit does. Includes mag-boots, radiation shielding, extreme heat/cold protection, and built-in Assorted Tools. Half price for {{teamsters-32819l|Teamsters Local 32819L}} members. Damage Reduction: 1."
             ],
             [
               "Standard Battle Dress: Lightly-plated armor worn by most marines.",
@@ -469,7 +527,17 @@
               "7",
               "None",
               "Normal",
+              "1",
               "Includes short-range comms."
+            ],
+            [
+              "Chitin Carapace: Grown bio-armor that bonds to its wearer.",
+              "30kcr",
+              "8",
+              "None",
+              "Normal",
+              "0",
+              "Black market only. Sanity Save when it first bonds. If destroyed, it regrows in 2 weeks as long as the wearer eats double rations. Removing it deals 1d10 DMG."
             ],
             [
               "Advanced Battle Dress: Heavy armor for marines deployed in high combat offworld engagements.",
@@ -477,15 +545,328 @@
               "10",
               "1 hr",
               "[-]",
+              "2",
               "Includes short-range comms, body cam, headlamp, HUD, exoskeletal weave (Strength Checks [+]), and radiation shielding. Damage Reduction: 3."
+            ],
+            [
+              "Master Battle Dress: Top-tier marine armor.",
+              "45kcr",
+              "12",
+              "2 hrs",
+              "[-]",
+              "3",
+              "Includes short-range comms, body cam, headlamp, HUD, exoskeletal weave (Strength Checks [+]), radiation shielding, vacuum sealing, and mag-boots. Sold only at Class B or better ports. Damage Reduction: 4."
             ]
           ]
         }
+      },
+      {
+        "house": "The five suits from the Player's Survival Guide (Standard Crew Attire, Vaccsuit, Hazard Suit, Standard and Advanced Battle Dress) are book gear. Fatigues and Heavy Duty Work Clothes come from the PSG loadouts, with house prices. Every other suit, and every suit's upgrade slots, is a house addition.",
+        "title": "HOUSE RULE // NEW ARMOR"
+      },
+      {
+        "h": "Faction Armor"
+      },
+      {
+        "p": "Not sold on the open market. Requires standing with the faction; see {{armor-slots-repair}}."
+      },
+      {
+        "table": {
+          "head": [
+            "Armor",
+            "Requires",
+            "Cost",
+            "AP",
+            "O2",
+            "Speed",
+            "Slots",
+            "Special"
+          ],
+          "rows": [
+            [
+              "Troubleshooter Exosuit: The all-black armor of {{troubleshooters|Tianming's Troubleshooters}}.",
+              "{{tianming-tactical|Tianming Tactical}}: Trusted",
+              "Loaned (20kcr deposit). Never sold.",
+              "10",
+              "x2 tanks (24 hrs, 8 under stress)",
+              "[-]",
+              "1",
+              "Amplified, distorted voice and red visor. [+] on Strength Checks. Combat +10. Blockade IFF: Tianming ships and Troubleshooter squads read the wearer as friendly until it's revoked. Tianming tracking locator; removing it kills the IFF (Hacking Check). Tempest Company treats the wearer as a rival, and Divers at THE BELL react badly. Damage Reduction: 3."
+            ],
+            [
+              "Tempest Co. Operator Plate: Storm-pattern plate issued to Operators.",
+              "{{tempest-ranks|Tempest Co.}} R2+ (Operator)",
+              "5kcr (quartermaster, members only)",
+              "8",
+              "None",
+              "Normal",
+              "1",
+              "Includes short-range comms, body cam, HUD, and Tempest IFF. On Prospero's Dream the colors carry authority: civilians defer to the wearer, but Chokers turn hostile. Damage Reduction: 1."
+            ],
+            [
+              "Tempest Co. Armored Trooper Exosuit: Heavy exosuit of Tempest's elite drop soldiers.",
+              "{{tempest-ranks|Tempest Co.}} R8+ (Armored Trooper)",
+              "Issued at rank (40kcr list)",
+              "13",
+              "x2 tanks (24 hrs, 8 under stress)",
+              "[-]",
+              "2",
+              "[+] on Strength Checks. Free repairs and module fitting in the Sublevel A exosuit repair bays at {{tempest-hq}}. Damage Reduction: 5."
+            ]
+          ]
+        }
+      },
+      {
+        "p": "Tempest Co. R6+ (Squad Leader) members can buy Master Battle Dress from the quartermaster at 25% off."
+      },
+      {
+        "house": "Troubleshooter Exosuit stats come from Gradient Descent, and Armored Trooper Exosuit stats from A Pound of Flesh. Speed, upgrade slots, the IFF and locator, the Operator Plate, and the loan and discount terms are house additions.",
+        "title": "HOUSE RULE // FACTION ARMOR"
       }
     ],
     "links": [
       "combat",
+      "armor-upgrades",
+      "armor-slots-repair",
       "standard-weapons",
+      "equipment-catalog",
+      "tianming-tactical",
+      "troubleshooters",
+      "tempest-ranks"
+    ],
+    "flag": "UPDATED",
+    "flagSession": 13
+  },
+  {
+    "id": "armor-upgrades",
+    "name": "Armor Upgrades",
+    "subtitle": "Upgrade Modules Catalog",
+    "status": "CATALOG",
+    "knowledge": "KNOWN",
+    "recordId": "GEA-UPG-406",
+    "flag": "NEW",
+    "flagSession": 13,
+    "image": false,
+    "desc": "Modules that fit into a suit's upgrade slots. ⚡ modules spend charges. Suits and slot counts: {{armor-catalog}}. Installing, charges and repair: {{armor-slots-repair}}.",
+    "body": [
+      {
+        "h": "Power & Life Support"
+      },
+      {
+        "table": {
+          "head": [
+            "Module",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Power Cell",
+              "1kcr",
+              "1",
+              "Holds 3 charges for ⚡ modules. Up to 2 per suit."
+            ],
+            [
+              "Integrated Rebreather",
+              "1.5kcr",
+              "1",
+              "Filters toxic air with no time limit and allows 20 minutes underwater. Can connect to an oxygen tank. No help in vacuum unless the suit is sealed."
+            ],
+            [
+              "Sealed Lining",
+              "3kcr",
+              "1",
+              "Makes an unsealed suit vacuum-rated with 1 hr of O2, or adds 4 hrs to a sealed suit. Its O2 tank is explosive."
+            ],
+            [
+              "Environmental Package",
+              "2kcr",
+              "1",
+              "Extreme heat/cold protection, radiation shielding, and hydration reclamation."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Medical"
+      },
+      {
+        "table": {
+          "head": [
+            "Module",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Trauma System ⚡",
+              "4kcr",
+              "1",
+              "Spend a charge (no action): the suit stops all Bleeding or restores 1d10 Health. Doesn't heal Wounds. Restock with a First Aid Kit (75cr) after 3 uses."
+            ],
+            [
+              "Stim Dispenser",
+              "2kcr",
+              "1",
+              "Holds 2 Stimpaks (bought separately). Inject one with no action, or automatically if you're knocked unconscious. Overdose rules still apply."
+            ],
+            [
+              "Steady Dose ⚡",
+              "5kcr (drug refill 200cr)",
+              "1",
+              "Spend a charge before a Panic Check to roll it with [+]. Afterward, Intellect Checks are at [-] for 1d10 minutes. Available at the Warden's discretion."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Protection"
+      },
+      {
+        "table": {
+          "head": [
+            "Module",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Impact Foam (single use)",
+              "3kcr (refill 1kcr)",
+              "1",
+              "When a single hit would destroy the suit, the foam bursts: ignore that hit's Damage and the armor survives. You're encased until you pass a Strength Check [-] or someone cuts you out (1 round). Against Anti-Armor (AA) hits it only halves the Damage, and the suit is still destroyed. No effect on Bleeding or attacks that deal Wounds directly."
+            ],
+            [
+              "Ablative Plating (single use)",
+              "1.5kcr (refit 500cr)",
+              "1",
+              "When a hit would destroy the suit, the plates shatter instead: the suit survives at −2 AP until repaired, but leftover Damage still goes through."
+            ],
+            [
+              "Arm Shield",
+              "1kcr",
+              "1",
+              "Fold-out forearm shield. Counts as Insignificant Cover (AP 5) against ranged attacks from the front. No two-handed weapons while it's deployed."
+            ],
+            [
+              "Shock Plating ⚡",
+              "3kcr",
+              "1",
+              "Spend a charge when grappled or hit in melee: the attacker makes a Body Save or is stunned for 1 round."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Weapons"
+      },
+      {
+        "table": {
+          "head": [
+            "Module",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Weapon Hardpoint",
+              "2kcr + weapon",
+              "1 / 2 / 3",
+              "Mounts a one-handed weapon (1 slot), a rifle-sized weapon (2 slots), or a heavy weapon such as a GPMG or Laser Cutter (3 slots; needs exo-weave). Hands stay free and the weapon can't be knocked away. Doesn't grant extra attacks."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Stealth & Sensors"
+      },
+      {
+        "table": {
+          "head": [
+            "Module",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Thermal Masking",
+              "6kcr",
+              "1",
+              "Invisible to infrared goggles and thermal sensors. Bioscanners only detect you at Close Range."
+            ],
+            [
+              "Sound Dampers",
+              "3kcr",
+              "1",
+              "[+] on whatever roll the Warden calls for to move quietly or set an ambush."
+            ],
+            [
+              "Optic Camo ⚡",
+              "60kcr",
+              "1",
+              "Spend a charge: near-invisibility for about 1 minute while moving at a walk. Ends if you attack, run or take Damage, and taking Damage also shorts it out for 1d10 hours. Smoke, rain and spray reveal your outline."
+            ],
+            [
+              "Signal Ghost",
+              "5kcr",
+              "1",
+              "The suit gives off no radio or IFF signal, so trackers and locators can't follow you. Comms are limited to short bursts. With a Hacking Check, it can broadcast a stolen IFF."
+            ],
+            [
+              "Sensor Package ⚡",
+              "4kcr",
+              "1",
+              "Passively detects motion at Close Range, but not what's moving. Spend a charge to extend it to Long Range for 1 minute."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Mobility & Strength"
+      },
+      {
+        "table": {
+          "head": [
+            "Module",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Exo-Weave Servos",
+              "6kcr",
+              "1",
+              "[+] on Strength Checks. Already built into Advanced and Master Battle Dress and the exosuits; doesn't stack with them."
+            ],
+            [
+              "Mag-Clamps",
+              "700cr",
+              "1",
+              "Built-in mag-boots that stay locked even if you're unconscious."
+            ],
+            [
+              "Maneuvering Thrusters ⚡",
+              "8kcr",
+              "1",
+              "In zero-G, spend a charge to cancel your momentum or cross Close Range without a roll."
+            ]
+          ]
+        }
+      },
+      {
+        "house": "Every module on this page is a house addition.",
+        "title": "HOUSE RULE // ARMOR UPGRADES"
+      }
+    ],
+    "links": [
+      "armor-catalog",
+      "armor-slots-repair",
       "equipment-catalog"
     ]
   },

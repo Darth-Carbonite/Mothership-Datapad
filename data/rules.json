@@ -212,7 +212,109 @@
     ],
     "links": [
       "standard-weapons",
-      "armor-catalog"
+      "armor-catalog",
+      "armor-slots-repair",
+      "armor-upgrades"
+    ]
+  },
+  {
+    "id": "armor-slots-repair",
+    "name": "Armor Slots & Repair",
+    "subtitle": "Upgrade Slots, Charges, Salvage and Repair",
+    "recordId": "REF-ARM-101",
+    "flag": "NEW",
+    "flagSession": 13,
+    "desc": "House rules for the suits in {{armor-catalog}} and the modules in {{armor-upgrades}}. How armor stops Damage: {{combat}}.",
+    "body": [
+      {
+        "h": "Upgrade Slots"
+      },
+      {
+        "table": {
+          "head": [
+            "Suit",
+            "Slots"
+          ],
+          "rows": [
+            [
+              "Clothing (Crew Attire, Fatigues, Heavy Duty Work Clothes)",
+              "0"
+            ],
+            [
+              "Chitin Carapace",
+              "0"
+            ],
+            [
+              "Vaccsuit, Hazard Suit, Diver Rig, Executive Weave, Stealth Scout Suit",
+              "1"
+            ],
+            [
+              "Standard Battle Dress",
+              "1"
+            ],
+            [
+              "Troubleshooter Exosuit, Tempest Co. Operator Plate",
+              "1"
+            ],
+            [
+              "Advanced Battle Dress, Teamster Hardsuit",
+              "2"
+            ],
+            [
+              "Tempest Co. Armored Trooper Exosuit",
+              "2"
+            ],
+            [
+              "Master Battle Dress",
+              "3"
+            ]
+          ]
+        }
+      },
+      {
+        "house": "Swapping a module takes 10 minutes with Assorted Tools, and no roll. Under pressure (in combat, in the dark, in zero-G), make an Intellect Check; Mechanical Repair or Jury-Rigging applies. On a failure the module is installed but fails the first time it's used.",
+        "title": "HOUSE RULE // INSTALLING MODULES"
+      },
+      {
+        "house": "Accessories don't take slots: comms, headlamp, body cam, HUD, personal locator and flashlight. Each module fits once per suit, except Power Cells (up to 2) and Weapon Hardpoints.",
+        "title": "HOUSE RULE // WHAT TAKES A SLOT"
+      },
+      {
+        "house": "⚡ modules spend charges. Each holds 1 charge of its own. A Power Cell adds 3 charges that any ⚡ module can draw on. Charges recharge in 1 hour on ship or station power, or 6 hours on solar.",
+        "title": "HOUSE RULE // CHARGES"
+      },
+      {
+        "h": "Damage, Salvage and Repair"
+      },
+      {
+        "house": "When a suit is destroyed, every module in it goes dead. To salvage a module into another suit, roll 1d10 for it: on 0-2 it's slag.",
+        "title": "HOUSE RULE // DESTROYED SUITS"
+      },
+      {
+        "house": "An armorer rebuilds a destroyed suit for 25% of its list price in 1d5 days. A damaged suit (for example, after Ablative Plating) is restored to full AP for 10% of its list price in 1 day. Tempest Co. Armored Troopers get repairs free at {{tempest-hq}}.",
+        "title": "HOUSE RULE // REPAIR"
+      },
+      {
+        "house": "With Assorted Tools and 1 hour, make an Intellect Check (Jury-Rigging or Mechanical Repair) to patch a destroyed suit back to half its AP (round down) until it's properly repaired. On a failure, the suit is beyond field repair. Vaccsuits still use Patch Kits (AP 1).",
+        "title": "HOUSE RULE // FIELD REPAIR"
+      },
+      {
+        "h": "Faction Standing"
+      },
+      {
+        "house": "Standing with {{tianming-tactical}} runs Hostile → Tolerated → Contracted → Trusted. Crews move up by completing Tianming contracts, handing over valuable intel, or earning a vouch from {{kilroy|Cmdr. Kilroy}}. A Troubleshooter Exosuit requires Trusted.",
+        "title": "HOUSE RULE // TIANMING STANDING"
+      },
+      {
+        "p": "Standing with Tempest Co. is rank. See {{tempest-ranks}}."
+      }
+    ],
+    "links": [
+      "armor-catalog",
+      "armor-upgrades",
+      "combat",
+      "tempest-ranks",
+      "tianming-tactical"
     ]
   },
   {
@@ -743,7 +845,7 @@
               "R8-R9",
               "Armored Trooper: elite drop soldiers and deep recon",
               "5kcr",
-              "Exosuit. +1 Expert Skill. Always in high demand."
+              "Exosuit (see {{armor-catalog}}). +1 Expert Skill. Always in high demand."
             ],
             [
               "R10",
@@ -754,6 +856,9 @@
           ]
         }
       }
+    ],
+    "links": [
+      "armor-catalog"
     ]
   },
   {
