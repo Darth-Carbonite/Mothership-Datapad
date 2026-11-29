@@ -116,6 +116,13 @@
       "blurb": "Catalogs of weapons, armor, equipment and hacking gear at list price, plus custom weapons."
     },
     {
+      "id": "augmentations",
+      "label": "AUGMENTATIONS",
+      "prefix": "AUG",
+      "file": "data/augmentations.json",
+      "blurb": "Catalogs of cybermods and slickware at list price."
+    },
+    {
       "id": "rules",
       "label": "FIELD MANUAL",
       "prefix": "REF",
