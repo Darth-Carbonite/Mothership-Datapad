@@ -425,7 +425,7 @@
   {
     "id": "dr-webber",
     "name": "Doctor Webber",
-    "subtitle": "Figure from Early's Past",
+    "subtitle": "Scientist",
     "status": "UNKNOWN",
     "region": "the-deep",
     "knowledge": "UNVERIFIED",
@@ -436,7 +436,7 @@
       "lastTrace": "THE DEEP // Reception records"
     },
     "desc": [
-      "A shadowy figure from {{early}}'s past, and someone he would very much like to locate.",
+      "A scientist who may be an authority on {{early}}'s condition. Early would very much like to locate her.",
       "Her current whereabouts are unknown. Records found in Reception on {{floor-1|Floor 1}} of THE DEEP suggest she visited the facility often.",
       "{{monarch}} claims to know more about her, and has offered that information in return for the crew's help. See {{monarch-offer}}."
     ],

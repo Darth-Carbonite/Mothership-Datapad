@@ -1,0 +1,310 @@
+[
+  {
+    "id": "cybermod-catalog",
+    "name": "Cybermods",
+    "subtitle": "Cyberware and Hardware Catalog",
+    "status": "CATALOG",
+    "region": "prosperos-dream",
+    "knowledge": "KNOWN",
+    "recordId": "AUG-CYB-501",
+    "image": false,
+    "desc": "Cyberware and hardware mods at list price, as installed and repaired at {{chop-shop|The Chop Shop}} on {{prosperos-dream|Prospero's Dream}}. Installation rules: {{cybermods}}. Software for the brain is under {{slickware-catalog|Slickware}}.",
+    "body": [
+      {
+        "h": "Cyberware"
+      },
+      {
+        "table": {
+          "head": [
+            "Mod",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Big Switch",
+              "18kcr",
+              "1",
+              "Change primary sexual characteristics. Takes 1 hour and a mental trigger."
+            ],
+            [
+              "Black Box",
+              "200kcr",
+              "1",
+              "Eidetic memory backup from installation onward; also stores data and slickware. Watch with an OGRE or project with a Holoprojector. Requires Slicksocket."
+            ],
+            [
+              "Cloakskin",
+              "200kcr",
+              "1",
+              "Near-invisibility for 5 minutes once per day. A Wound taken during use has a 30% chance to make it permanent."
+            ],
+            [
+              "Deadswitch",
+              "5kcr",
+              "1",
+              "Feign death for 2 weeks. Cumulative 5% chance each use that it's permanent. Requires Black Box."
+            ],
+            [
+              "Fangs",
+              "2kcr",
+              "0",
+              "Hollow cybernetic fangs. 2d10 DMG. Store up to 3 doses of poison, medicine or drugs."
+            ],
+            [
+              "Handcannon",
+              "6kcr+",
+              "Varies",
+              "Weapon concealed in a prosthetic limb. Slots and cost depend on the weapon."
+            ],
+            [
+              "Holoprojector",
+              "750cr",
+              "1",
+              "Project stored data (OGRE, body cam, Black Box, Slicksocket). Requires OGRE."
+            ],
+            [
+              "Hotswap",
+              "5kcr",
+              "0",
+              "Change cyberware in 1 turn."
+            ],
+            [
+              "Huntershot",
+              "4.5kcr",
+              "1",
+              "Holds 1 dart, fired on command, on death or unconsciousness. 2d10 DMG. Requires OGRE."
+            ],
+            [
+              "Little Switch",
+              "8kcr",
+              "0",
+              "Smooth or roughen your appearance. Takes 1 day and a mental trigger."
+            ],
+            [
+              "Loudmouth",
+              "500cr",
+              "0",
+              "Record and play back audio, up to flashbang volume."
+            ],
+            [
+              "Lumatat",
+              "200cr+",
+              "0",
+              "Cosmetic color-changing, animated or luminescent tattoos."
+            ],
+            [
+              "OGRE",
+              "24kcr",
+              "1",
+              "Ocular Graphic Rendering Engine: a HUD in the optic nerve."
+            ],
+            [
+              "Panic Button",
+              "10kcr",
+              "1",
+              "Detonates hidden explosives on trigger or death: everyone in Close Range Body Save or 3d10 DMG. 5% chance to go off if knocked unconscious."
+            ],
+            [
+              "Panzerfist",
+              "5mcr",
+              "3",
+              "Mini missile launcher in a prosthetic. Extreme Range, 2d10x10 DMG, 2 shots, Fire/Explosives [+]. Takes 2 rounds to fire. Without a Spinal Rig, Body Save [-] or be flung back. Requires Prosthetic."
+            ],
+            [
+              "Prosthetic",
+              "2kcr",
+              "0",
+              "Artificial hand, foot, arm or leg. Prosthetic organs at 10x cost."
+            ],
+            [
+              "Remote Uplink",
+              "2mcr",
+              "1",
+              "Once per day, encrypted broadcast of Black Box data to a secure backup site. Requires Black Box."
+            ],
+            [
+              "Retractable Nanoblade",
+              "80kcr",
+              "1",
+              "9-inch blade that cuts almost anything. 2d10 DMG."
+            ],
+            [
+              "Revenant Protocol",
+              "20kcr",
+              "1",
+              "If triggered within 2 rounds of death, keep fighting for 2d10 rounds. With no enemies left, targets are random."
+            ],
+            [
+              "Scapegoat System",
+              "10kcr",
+              "1",
+              "Gain 1 Charge per 10 DMG taken (max 3). Release by touch for 2d10 DMG."
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Hardware"
+      },
+      {
+        "table": {
+          "head": [
+            "Mod",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Slicksocket",
+              "500cr",
+              "1",
+              "Cranial jack that lets slickware be installed."
+            ],
+            [
+              "Sockpuppet Weapon",
+              "1mcr+",
+              "1",
+              "Installed weapon that fires on its own once per round using your Combat. Requires Spinal Rig."
+            ],
+            [
+              "Spider Mount",
+              "250kcr",
+              "0",
+              "+1 slot. Install once. Requires Spinal Rig."
+            ],
+            [
+              "Spinal Rig",
+              "150kcr",
+              "1",
+              "Assisted heavy-lifting rig: +10 Strength (and 1 slot). Install once."
+            ],
+            [
+              "Subdermal Armor",
+              "5mcr",
+              "1",
+              "Rechargeable 5 AP layer under the skin. Takes 2 weeks to regrow if used."
+            ],
+            [
+              "Tattletale",
+              "2kcr",
+              "0",
+              "Detachable audio bug, traceable up to 100km to within 100m."
+            ],
+            [
+              "Terminal Jack",
+              "750cr",
+              "1",
+              "Interface with terminals, smartlink weapons and vehicles. Download data or upload from a Black Box."
+            ],
+            [
+              "Whiplash Injector",
+              "4mcr",
+              "1",
+              "Single use: restores 1 Wound on death. Body Save -1d10 [-] after."
+            ]
+          ]
+        }
+      },
+      {
+        "p": "Custom mods: any weapon, armor or equipment at 10x its base cost. Armor takes 1 slot per 2 AP; handguns 1 slot, rifles 2, anything larger 3+."
+      }
+    ],
+    "links": [
+      "chop-shop",
+      "slickware-catalog",
+      "cybermods",
+      "babushka",
+      "zhenya"
+    ]
+  },
+  {
+    "id": "slickware-catalog",
+    "name": "Slickware",
+    "subtitle": "Slickware Catalog",
+    "status": "CATALOG",
+    "region": "prosperos-dream",
+    "knowledge": "KNOWN",
+    "recordId": "AUG-SLI-502",
+    "image": false,
+    "desc": "Slicks at list price: software installed in the brain through a Slicksocket, available in the Slickbays at {{ice-box|The Ice Box}} on {{prosperos-dream|Prospero's Dream}}. The Slicksocket itself is listed under {{cybermod-catalog|Cybermods}}.",
+    "body": [
+      {
+        "table": {
+          "head": [
+            "Slick",
+            "Cost",
+            "Slots",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "God Mode",
+              "10kcr",
+              "1",
+              "[+] on Hacking Checks when jacked into a terminal. On failure, gain 2 Stress. Requires Terminal Jack."
+            ],
+            [
+              "Espernetic Feedback Loop",
+              "36kcr",
+              "1",
+              "Psionic attack on electronics (including androids and cybernetics): Sanity Save [+]; on success deal DMG equal to the roll. On failure take 1 DMG and 1 Stress."
+            ],
+            [
+              "Holopet",
+              "24kcr",
+              "0",
+              "Holographic AI pet within Close Range. +1 Stress relieved when Resting. Panic Check [-] if it's ever destroyed."
+            ],
+            [
+              "Looky-loo",
+              "550cr",
+              "0",
+              "Picks up all non-encrypted transmissions."
+            ],
+            [
+              "Machine Code",
+              "350kcr",
+              "4",
+              "Converse with powerful AI on its terms. Sanity Save: 1 Stress per hour on success, per minute on failure. Requires Black Box and Terminal Jack."
+            ],
+            [
+              "Sentinel System",
+              "120kcr",
+              "2",
+              "Doubles the effect of stimpaks, Rest and Medical Treatment."
+            ],
+            [
+              "Skillslick (Trained / Expert / Master)",
+              "50kcr / 500kcr / 1mcr",
+              "1 / 2 / 3",
+              "Gain the Skill while installed. Supply is very limited and closely guarded."
+            ],
+            [
+              "Twitch Booster",
+              "4kcr",
+              "1",
+              "[+] on Speed Checks for 3 rounds; take 1 DMG."
+            ],
+            [
+              "Vox Box",
+              "24kcr",
+              "1",
+              "Mimic any voice after 10 minutes of listening. Stores 3 voices. Requires Loudmouth."
+            ]
+          ]
+        }
+      },
+      {
+        "p": "All slickware requires a Slicksocket. Installation rules: {{cybermods}}."
+      }
+    ],
+    "links": [
+      "ice-box",
+      "cybermod-catalog",
+      "cybermods"
+    ]
+  }
+]
