@@ -29,15 +29,39 @@ images/crew/squint.png
 - To use a different file name, set `"image": "images/whatever.webp"` on the record.
 - With no image, the record shows a NO VISUAL RECORD frame.
 
+## Adding audio
+
+Any record can carry playable audio: a recovered recording, a band's track, a voice message. Upload the file into `audio/<category>/`, then add an `audio` field to the record:
+
+```json
+"audio": "audio/documents/black-box-recording.mp3"
+```
+
+For a title, a short note, or more than one track, use objects in a list:
+
+```json
+"audio": [
+  { "src": "audio/locations/stellar-burn-house-band.mp3", "title": "House Band // Set 1", "note": "Recorded at the bar." },
+  { "src": "audio/locations/stellar-burn-closing.mp3", "title": "Closing Time" }
+]
+```
+
+- The record shows an AUDIO LOG section with a player, and its index card gets an AUDIO badge. Only one track plays at a time, and nothing plays until a player presses play.
+- Use `.mp3` (plays everywhere). `.m4a`, `.ogg`, `.opus` and `.wav` also work in most browsers.
+- GitHub's web uploader takes files up to 25 MB. A few minutes of MP3 is about 5 MB.
+- Audio is as public as everything else here: anyone with the link can play and download it. Only upload music you have the right to share.
+- `tools/check-data.py` reports any `audio` path that points at a missing file.
+
 ## Files
 
 | Path | What it is |
 |---|---|
 | `data/meta.json` | Session number, last sync date, flag window, boot lines, and the category list (label, ID prefix, file, layout). |
 | `data/<category>.json` | One array of records per category. Categories with no records are hidden. |
-| `tools/check-data.py` | Validates the data: parsing, unique IDs, and that every link resolves. |
+| `tools/check-data.py` | Validates the data: parsing, unique IDs, that every link resolves, and that audio files exist. |
 | `fonts/` | D-DIN and D-DIN Condensed (SIL Open Font License, `fonts/OFL.txt`). |
 | `images/<category>/` | Record images (see above). |
+| `audio/<category>/` | Record audio (see above). |
 
 ## Record format
 
@@ -59,6 +83,7 @@ images/crew/squint.png
   "sections": [{ "title": "Anything Else", "items": ["..."] }],
   "redactions": ["A line shown as a redaction strip, with [[REDACTED]] bars."],
   "rooms": [{ "code": "18B", "name": "Lost & Found", "status": "EXPLORED", "text": "..." }],
+  "audio": "audio/contacts/arkady-message.mp3",  // or a list of {"src", "title", "note"}
   "log": [{ "session": 14, "text": "What changed." }],
   "links": ["the-bell", "monarch"]
 }

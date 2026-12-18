@@ -88,3 +88,7 @@ Every record except crew files has a `region` from `meta.regions`: `the-deep` (T
 ## Images
 
 Images aren't part of this skill. The Warden adds them by hand: `images/<category>/<record-id>.webp` (or .jpg/.png). See README.md.
+
+## Audio
+
+The Warden uploads audio files by hand into `audio/<category>/`. When asked to attach one, set the record's `audio` field to its path (or a list of `{"src", "title", "note"}`), and only for files already in the repo. See README.md.
