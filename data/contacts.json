@@ -446,5 +446,47 @@
       "monarch-offer",
       "floor-1"
     ]
+  },
+  {
+    "id": "ellery",
+    "name": "Ellery",
+    "subtitle": "Author of the Slickpod Message",
+    "status": "UNKNOWN",
+    "region": "prosperos-dream",
+    "knowledge": "UNVERIFIED",
+    "recordId": "CON-ELL-019",
+    "flag": "NEW",
+    "flagSession": 13,
+    "facts": {
+      "whereabouts": "UNKNOWN",
+      "lastTrace": "THE ICE BOX // Slickbays",
+      "priorContact": "SUSPECTED"
+    },
+    "desc": [
+      "Left a message etched into the back of a Slickbay pod in {{ice-box|The Ice Box}}. The crew suspects they have met Ellery before, though no one can place where.",
+      "Hacking into the pod turned up an audio file Ellery left behind."
+    ],
+    "sections": [
+      {
+        "title": "Message Etched Into a Slickpod",
+        "text": "“I don't know what I am, but I know that she made me for a purpose which I never wanted. I will hide somewhere she can't find me. Hovering on the borders of my waking mind, I hear her voice inside me. The voices of everyone she has copied. I am glad that I can go beyond. Time after time. If anyone sees this, leave me to make my myths. Everyone and everything is safer if she can't have me.”"
+      }
+    ],
+    "audio": [
+      {
+        "src": "audio/contacts/ellery-twilight.mp3",
+        "title": "Twilight",
+        "note": "Recovered by hacking into the slickpod."
+      }
+    ],
+    "log": [
+      {
+        "session": 13,
+        "text": "Message found etched into the back of a slickpod in The Ice Box. Hacking the pod recovered an audio file."
+      }
+    ],
+    "links": [
+      "ice-box"
+    ]
   }
 ]
