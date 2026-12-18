@@ -16,6 +16,8 @@ const count = $("#count");
 const breadcrumbs = $("#breadcrumbs");
 
 const IMAGE_EXTENSIONS = ["webp", "jpg", "jpeg", "png"];
+const ICON_PLAY = `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>`;
+const ICON_PAUSE = `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/></svg>`;
 const DETAIL_FIELDS = [
   ["voice", "VOICE"], ["manner", "MANNER"], ["wants", "WANTS"], ["offers", "OFFERS"],
   ["deal", "STANDING ARRANGEMENT"], ["canTalkAbout", "CAN TALK ABOUT"], ["tip", "FIELD TIP"], ["notes", "NOTES"]
@@ -137,7 +139,7 @@ function badge(text, cls = "") { return `<span class="badge ${cls}">${esc(text)}
 function badges(x) {
   const f = flagOf(x);
   const k = x.knowledge || (CATS[x.cat]?.layout === "reference" ? "REFERENCE" : "UNKNOWN");
-  return badge(k, KNOWLEDGE_CLASS[k]) + (f ? badge(f, FLAG_CLASS[f]) : "");
+  return badge(k, KNOWLEDGE_CLASS[k]) + (f ? badge(f, FLAG_CLASS[f]) : "") + (tracksOf(x).length ? badge("AUDIO", "audio") : "");
 }
 
 /* ---------- Views ---------- */
@@ -259,6 +261,78 @@ function roomsBlock(rooms) {
   }).join("")}</div>`;
 }
 
+/* Audio: "audio" is a path, one {src, title, note} object, or a list of either. */
+function tracksOf(x) {
+  const a = x.audio;
+  if (!a) return [];
+  return (Array.isArray(a) ? a : [a]).map(t => typeof t === "string" ? { src: t } : t).filter(t => t && t.src);
+}
+
+function audioBlock(x) {
+  const tracks = tracksOf(x);
+  if (!tracks.length) return "";
+  return `<div class="section">AUDIO LOG</div><div class="tracks">${tracks.map((t, i) => {
+    const title = t.title || (tracks.length > 1 ? `${x.name} // Track ${i + 1}` : x.name);
+    return `<div class="track">
+      <button class="track-play" type="button" aria-label="Play ${esc(title)}">${ICON_PLAY}</button>
+      <div class="track-main">
+        <div class="track-head"><span class="track-title">${esc(title)}</span><span class="track-time">--:-- / --:--</span></div>
+        ${t.note ? `<div class="track-note">${fmt(t.note)}</div>` : ""}
+        <input class="track-seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Seek ${esc(title)}" disabled>
+        <div class="track-error">SIGNAL LOST // AUDIO FILE NOT FOUND</div>
+      </div>
+      <audio preload="metadata" src="${esc(t.src)}"></audio>
+    </div>`;
+  }).join("")}</div>`;
+}
+
+function clock(sec) {
+  if (!isFinite(sec)) return "--:--";
+  sec = Math.max(0, Math.floor(sec));
+  return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${String(sec % 60).padStart(2, "0")}`;
+}
+
+/* Hook up the players in a rendered record. Only one track plays at a time. */
+function wireAudio(root) {
+  root.querySelectorAll(".track").forEach(el => {
+    const audio = el.querySelector("audio");
+    const btn = el.querySelector(".track-play");
+    const seek = el.querySelector(".track-seek");
+    const time = el.querySelector(".track-time");
+    const title = el.querySelector(".track-title").textContent;
+    let seeking = false;
+    const show = () => {
+      time.textContent = `${clock(audio.currentTime)} / ${clock(audio.duration)}`;
+      if (!seeking && audio.duration) seek.value = Math.round(audio.currentTime / audio.duration * 1000);
+    };
+    const playing = on => {
+      el.classList.toggle("playing", on);
+      btn.innerHTML = on ? ICON_PAUSE : ICON_PLAY;
+      btn.setAttribute("aria-label", `${on ? "Pause" : "Play"} ${title}`);
+    };
+    btn.addEventListener("click", () => {
+      if (audio.paused) {
+        document.querySelectorAll(".track audio").forEach(o => { if (o !== audio) o.pause(); });
+        audio.play().catch(() => {});
+      } else audio.pause();
+    });
+    audio.addEventListener("loadedmetadata", () => { seek.disabled = false; show(); });
+    audio.addEventListener("timeupdate", show);
+    audio.addEventListener("play", () => playing(true));
+    audio.addEventListener("pause", () => playing(false));
+    audio.addEventListener("ended", () => { playing(false); audio.currentTime = 0; show(); });
+    audio.addEventListener("error", () => { el.classList.add("missing"); btn.disabled = true; seek.disabled = true; });
+    seek.addEventListener("input", () => {
+      seeking = true;
+      if (audio.duration) time.textContent = `${clock(seek.value / 1000 * audio.duration)} / ${clock(audio.duration)}`;
+    });
+    seek.addEventListener("change", () => {
+      seeking = false;
+      if (audio.duration) audio.currentTime = seek.value / 1000 * audio.duration;
+    });
+  });
+}
+
 function logBlock(log) {
   if (!log || !log.length) return "";
   return `<div class="section">FIELD LOG</div><div class="log">${log.map(l =>
@@ -302,13 +376,14 @@ function entry(cat, id) {
 
   let main;
   if (c.layout === "reference") {
-    main = `${paragraphs(x.desc)}${refBody(x.body)}`;
+    main = `${paragraphs(x.desc)}${audioBlock(x)}${refBody(x.body)}`;
   } else {
     main = `
       ${facts ? `<div class="facts">${facts}</div>` : ""}
       ${c.layout === "rumor" ? `<p class="rumor-quote">“${fmt(x.quote)}”</p>` : ""}
       <div class="section">FIELD NOTES</div>
       ${paragraphs(x.desc)}${reds}${details}
+      ${audioBlock(x)}
       ${x.body ? refBody(x.body) : ""}
       ${roomsBlock(x.rooms)}
       ${logBlock(x.log)}`;
@@ -332,6 +407,7 @@ function entry(cat, id) {
       ${image}
     </div>
   </article>`;
+  wireAudio(content);
   window.scrollTo(0, 0);
 }
 

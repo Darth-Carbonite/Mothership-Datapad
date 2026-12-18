@@ -3,7 +3,7 @@
 
 Checks: every file parses, record ids and recordIds are unique, every
 `links` entry and every {{id}} reference points at a real record, and
-required fields are present. Run from the repo root:
+required fields are present, and audio files exist. Run from the repo root:
 
     python3 tools/check-data.py
 """
@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REF = re.compile(r"\{\{([a-z0-9-]+)(?:\|[^}]+)?\}\}")
 FLAGS = {"NEW", "UPDATED", "COMPROMISED"}
 KNOWLEDGE = {"KNOWN", "PARTIAL", "UNVERIFIED", "CLASSIFIED"}
+AUDIO_EXTENSIONS = {".mp3", ".m4a", ".ogg", ".opus", ".wav"}
 
 
 def strings(value):
@@ -64,6 +65,15 @@ def main():
                 errors.append(f"{where}: unknown region {rec['region']}")
             if cat.get("layout") == "rumor" and not rec.get("quote"):
                 errors.append(f"{where}: rumor without quote")
+            audio = rec.get("audio")
+            for track in (audio if isinstance(audio, list) else [audio] if audio else []):
+                src = track if isinstance(track, str) else (track or {}).get("src") if isinstance(track, dict) else None
+                if not src:
+                    errors.append(f"{where}: audio entry without src")
+                elif not (ROOT / src).is_file():
+                    errors.append(f"{where}: audio file {src} not found")
+                elif Path(src).suffix.lower() not in AUDIO_EXTENSIONS:
+                    errors.append(f"{where}: audio {src} should be one of {sorted(AUDIO_EXTENSIONS)}")
 
     for rid, (file, rec, _) in records.items():
         for link in rec.get("links", []):
