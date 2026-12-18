@@ -698,7 +698,7 @@
       {
         "title": "Known Areas",
         "items": [
-          "The Slickbays: hundreds of pods. After a month of continuous use, damage taken in the Slickworld applies in real life, and some Slickworlds run with safety features off. People often die inside their self-made worlds.",
+          "The Slickbays: hundreds of pods. After a month of continuous use, damage taken in the Slickworld applies in real life, and some Slickworlds run with safety features off. People often die inside their self-made worlds. A message from {{ellery}} was found etched into the back of one pod.",
           "The Runway: appointment only. Ask {{angus}} or {{babushka|The Babushka}} for an invite.",
           "Other areas: [[REDACTED]]."
         ]
@@ -761,7 +761,16 @@
       "chop-shop",
       "angus",
       "babushka",
-      "canyonheavy"
+      "canyonheavy",
+      "ellery"
+    ],
+    "flag": "UPDATED",
+    "flagSession": 13,
+    "log": [
+      {
+        "session": 13,
+        "text": "The crew found a message from Ellery etched into the back of a slickpod."
+      }
     ]
   },
   {
